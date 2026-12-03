@@ -54,17 +54,9 @@ export function PlaceTemplate({ p }: { p: Place }) {
           <Link href="/contact" className="rounded-full bg-blue-600 px-8 py-3.5 font-semibold text-white hover:bg-blue-500">Demander un devis gratuit</Link>
           <a href={whatsappLink(msg)} className="rounded-full bg-[#25D366] px-8 py-3.5 font-semibold text-white">WhatsApp</a>
         </div>
-        <div className="mx-auto mt-12 max-w-6xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-brand via-blue-600 to-emerald-500 p-8 sm:p-14">
-          <div className="mx-auto max-w-sm rounded-3xl bg-white p-5 text-left shadow-2xl">
-            <p className="font-semibold">Votre entreprise · {p.name}</p>
-            <p className="mt-1 flex items-center gap-1 text-sm text-slate-600">4,8 <span className="flex text-amber-500">{[0, 1, 2, 3, 4].map((i) => <Icon key={i} name="star" className="w-4 h-4" />)}</span> avis clients</p>
-            <div className="mt-4 flex gap-2 text-xs font-medium">
-              <span className="rounded-full bg-brand px-3 py-1.5 text-white">Itinéraire</span>
-              <span className="rounded-full bg-sky-100 px-3 py-1.5 text-brand">Appeler</span>
-              <span className="rounded-full bg-emerald-100 px-3 py-1.5 text-emerald-800">WhatsApp</span>
-            </div>
-            <div className="mt-4 rounded-xl bg-slate-50 p-3 text-sm text-slate-600">Illustration : fiche Google Maps type {p.inName}.</div>
-          </div>
+        <div className="mx-auto mt-12 max-w-6xl overflow-hidden rounded-[2.5rem]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="h-auto w-full min-h-[22rem] object-cover object-center sm:min-h-0" fetchPriority="high" />
         </div>
       </section>
 
