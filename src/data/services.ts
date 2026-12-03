@@ -9,7 +9,7 @@ export type ServicePage = {
 
 export const SERVICE_PAGES: Record<string, ServicePage> = {
   "referencement-google-seo": {
-    slug: "referencement-google-seo", metaTitle: "Référencement Google SEO en Côte d'Ivoire", metaDesc: "Consultant SEO à Abidjan : audit, contenu et netlinking pour passer en première page de Google en Côte d'Ivoire et en Afrique de l'Ouest.",
+    slug: "referencement-google-seo", metaTitle: "Consultant SEO Abidjan : référencement Google", metaDesc: "Consultant SEO freelance à Abidjan : audit, optimisation du site, contenus et SEO local pour apparaître en première page de Google en Côte d'Ivoire.",
     tag: "Référencement Google (SEO)", h1: "Passez en première page de Google, durablement",
     intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. J'optimise votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Demander un devis SEO",
     features: [
@@ -34,7 +34,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "creation-site-web": {
-    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan", metaDesc: "Création de sites web rapides, mobile first et optimisés SEO à Abidjan. Site vitrine, e-commerce et sur mesure pour entreprises ivoiriennes.",
+    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan, rapide et SEO", metaDesc: "Création de site web rapide sur mobile et optimisé SEO à Abidjan : vitrine ou boutique en ligne avec Mobile Money et WhatsApp, prêt pour Google.",
     tag: "Création de sites web", h1: "Un site web rapide, beau et pensé pour Google",
     intro: "Votre site est votre meilleur commercial, ouvert 24 h sur 24. Je le conçois mobile first, léger et prêt pour le référencement dès le premier jour.", cta: "Demander un devis de site web",
     features: [
@@ -59,7 +59,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "developpement-logiciel": {
-    slug: "developpement-logiciel", metaTitle: "Développement de logiciels sur mesure en CI", metaDesc: "Développement de logiciels et applications web sur mesure à Abidjan : gestion, facturation, stocks et automatisation pour entreprises africaines.",
+    slug: "developpement-logiciel", metaTitle: "Développement logiciel sur mesure à Abidjan", metaDesc: "Développement de logiciels et d'applications web sur mesure à Abidjan : gestion, facturation, stocks, commandes et automatisation.",
     tag: "Développement de logiciels", h1: "Des logiciels sur mesure qui font gagner du temps",
     intro: "Facturation, stocks, rendez-vous, suivi de livraisons : j'automatise les tâches répétitives de votre entreprise avec des outils adaptés à la réalité du terrain africain.", cta: "Parler de mon projet logiciel",
     features: [
@@ -84,7 +84,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "google-business-profile": {
-    slug: "google-business-profile", metaTitle: "Google Business Profile à Abidjan | Fiche Maps", metaDesc: "Création et optimisation de votre fiche Google Business Profile à Abidjan et en Côte d'Ivoire : apparaissez sur Google Maps et attirez des clients.",
+    slug: "google-business-profile", metaTitle: "Fiche Google Maps à Abidjan : création et SEO", metaDesc: "Création et optimisation de votre fiche Google Business Profile à Abidjan : apparaissez sur Google Maps, recevez plus d'appels, d'itinéraires et d'avis.",
     tag: "Google Business Profile", h1: "Apparaissez sur Google Maps et attirez les clients proches de vous",
     intro: "Votre fiche d'établissement Google est souvent la première image de votre entreprise. Je la crée, la vérifie et l'optimise pour que les clients vous trouvent, vous appellent et viennent vous voir.", cta: "Optimiser ma fiche Google",
     features: [
@@ -109,7 +109,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "google-search-console": {
-    slug: "google-search-console", metaTitle: "Google Search Console : configuration et suivi", metaDesc: "Configuration de Google Search Console, sitemap, indexation et corrections d'erreurs pour améliorer votre référencement en Côte d'Ivoire.",
+    slug: "google-search-console", metaTitle: "Google Search Console : installation et suivi SEO", metaDesc: "Installation de Google Search Console, envoi du sitemap, correction des erreurs d'indexation et suivi mensuel pour améliorer votre référencement Google.",
     tag: "Google Search Console", h1: "Pilotez votre référencement avec Google Search Console",
     intro: "Search Console est l'outil gratuit de Google qui montre comment votre site est vu. Je le configure, corrige les erreurs d'indexation et transforme les données en actions concrètes.", cta: "Configurer Search Console",
     features: [
@@ -134,7 +134,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "google-merchant-center": {
-    slug: "google-merchant-center", metaTitle: "Google Merchant Center : vendez sur Google", metaDesc: "Configuration de Google Merchant Center et flux produits pour afficher votre boutique en ligne sur Google Shopping en Côte d'Ivoire.",
+    slug: "google-merchant-center", metaTitle: "Google Merchant Center : flux produits Shopping", metaDesc: "Configuration de Google Merchant Center et du flux produits pour afficher votre boutique en ligne dans Google Shopping, selon l'éligibilité de votre pays.",
     tag: "Google Merchant Center", h1: "Affichez vos produits directement dans Google",
     intro: "Avec Google Merchant Center, vos produits apparaissent avec photo, prix et stock dans les résultats de recherche. Je configure votre compte et votre flux produits pour vendre davantage en ligne.", cta: "Connecter ma boutique à Google",
     features: [
@@ -156,6 +156,32 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { q: "Quels pays sont pris en charge ?", a: "La couverture varie selon les pays. Je vérifie l'éligibilité de votre marché avant de commencer." },
       { q: "Faut-il une boutique en ligne ?", a: "Oui, avec des pages produits, prix et conditions de livraison clairs." },
       { q: "Pourquoi mes produits sont-ils refusés ?", a: "Données manquantes ou non conformes. Je diagnostique et corrige les refus." },
+    ],
+  },
+  "google-ads": {
+    slug: "google-ads", metaTitle: "Gestion Google Ads à Abidjan : campagnes Search", metaDesc: "Création et gestion de campagnes Google Ads à Abidjan : annonces Search et Maps, budget maîtrisé, suivi des appels, messages WhatsApp et demandes de devis.",
+    tag: "Google Ads", h1: "Apparaissez en haut de Google dès que vos clients vous cherchent",
+    intro: "Avec Google Ads, votre annonce s'affiche au moment précis où une personne cherche ce que vous proposez. Je crée, règle et suis vos campagnes pour que chaque franc dépensé serve à générer des appels, des messages et des demandes de devis.", cta: "Demander un devis Google Ads",
+    features: [
+      { title: "Campagnes sur les bonnes recherches", text: "Mots-clés à forte intention d'achat, ville et quartiers ciblés, mots exclus pour éviter les clics inutiles." },
+      { title: "Annonces claires et pages adaptées", text: "Textes d'annonces précis et page d'arrivée rapide sur mobile, avec appel et WhatsApp visibles." },
+      { title: "Budget maîtrisé", text: "Plafond quotidien, enchères suivies et ajustées chaque semaine selon les résultats réels." },
+      { title: "Mesure des conversions", text: "Appels, clics WhatsApp et formulaires suivis avec Google Tag Manager et Google Analytics." },
+    ],
+    benefits: [
+      { title: "Des résultats rapides", text: "Contrairement au référencement naturel, une campagne peut générer des visites dès sa mise en ligne." },
+      { title: "Un ciblage local précis", text: "Vous choisissez la ville, les horaires et les recherches sur lesquelles vos annonces apparaissent." },
+      { title: "Un coût que vous pilotez", text: "Vous fixez le budget, vous voyez ce qui est dépensé et ce que cela rapporte, et vous arrêtez quand vous voulez." },
+    ],
+    result: { quote: "Les annonces ciblent uniquement notre ville et les recherches de devis. Nous recevons des demandes plus qualifiées avec le même budget.", author: "Scénario illustratif · Dirigeant d'une entreprise de services, Abidjan", stat: "demandes plus qualifiées" },
+    insights: { title: "Comprenez ce que rapporte chaque annonce", text: "Je suis les clics, les appels, les messages WhatsApp et les demandes de devis pour savoir quelles annonces valent leur coût.", stats: [{ v: "Budget", l: "plafonné et suivi chaque semaine" }, { v: "Local", l: "Abidjan, Côte d'Ivoire et Afrique de l'Ouest" }] },
+    steps: [{ title: "Cadrer", text: "Objectif, budget, zone et offre à promouvoir." }, { title: "Lancer", text: "Campagne, annonces, mesure des conversions et page d'arrivée." }, { title: "Optimiser", text: "Mots-clés, enchères et annonces ajustés chaque semaine." }],
+    faq: [
+      { q: "Combien dois-je dépenser en publicité Google Ads ?", a: "Le budget dépend de votre secteur, de votre ville et de la concurrence. Je vous propose un montant de départ raisonnable, que nous ajustons selon les résultats. Mes honoraires de gestion sont distincts du budget publicitaire versé à Google." },
+      { q: "Google Ads ou référencement naturel : que choisir ?", a: "Google Ads donne des résultats rapides mais s'arrête avec le budget. Le SEO est plus lent mais durable. Les deux se complètent : je vous conseille selon votre situation." },
+      { q: "Peut-on payer Google Ads depuis la Côte d'Ivoire ?", a: "Cela dépend des moyens de paiement acceptés par Google pour votre compte, généralement carte bancaire. Je vous aide à configurer le paiement et la facturation." },
+      { q: "Comment savoir si mes annonces fonctionnent ?", a: "Je mets en place le suivi des appels, des clics WhatsApp et des formulaires, puis je vous envoie un rapport clair avec le coût par demande." },
+      { q: "Garantissez-vous des résultats ?", a: "Non : je m'engage sur la méthode, le suivi et la transparence, pas sur un nombre précis de clients." },
     ],
   },
 };

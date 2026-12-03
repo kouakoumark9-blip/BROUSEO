@@ -3,7 +3,7 @@ export type Post = { slug: string; title: string; desc: string; date: string; re
 export const POSTS: Post[] = [
   {
     slug: "fiche-google-business-profile-abidjan",
-    title: "Créer et optimiser sa fiche Google Business Profile à Abidjan",
+    title: "Créer sa fiche Google Business Profile à Abidjan",
     desc: "Les étapes pour créer une fiche Google Business Profile complète et être visible sur Google Maps à Abidjan et en Côte d'Ivoire.",
     date: "2026-12-03", read: "5 min",
     body: [

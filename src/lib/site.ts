@@ -20,6 +20,7 @@ export const SERVICES = [
   { slug: "google-business-profile", title: "Google Business Profile (fiche Google Maps)", short: "Attirez plus de clients près de chez vous.", icon: "pin" },
   { slug: "google-search-console", title: "Google Search Console", short: "Analysez et améliorez votre référencement.", icon: "chart" },
   { slug: "google-merchant-center", title: "Google Merchant Center (boutiques en ligne)", short: "Vendez en ligne facilement.", icon: "cart" },
+  { slug: "google-ads", title: "Google Ads (publicité Google)", short: "Des annonces qui apportent des appels et des devis.", icon: "rocket" },
 ] as const;
 
 export const NAV = [

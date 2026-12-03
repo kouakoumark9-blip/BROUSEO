@@ -206,4 +206,29 @@ export const GUIDES: Record<string, Guide> = {
         "Vous recevez un compte rendu régulier, avec les actions réalisées et les pistes d'amélioration."] },
     ],
   },
+  "google-ads": {
+    title: "Guide de Google Ads pour les entreprises locales",
+    sections: [
+      { h: "Qu'est-ce que Google Ads ?", p: [
+        "Google Ads est la plateforme publicitaire de Google. Elle permet d'afficher une annonce en haut des résultats de recherche, dans Google Maps ou sur d'autres espaces, au moment où une personne tape une recherche qui correspond à votre activité. Vous ne payez en général que lorsqu'une personne clique sur votre annonce.",
+        "Pour une entreprise locale, c'est un moyen de gagner de la visibilité rapidement, par exemple pour un lancement, une offre limitée ou une période où la concurrence est forte."] },
+      { h: "Les types de campagnes que j'utilise", p: ["Selon votre objectif, je choisis le format le plus adapté :"],
+        ul: ["Campagnes Search : annonces texte sur les recherches précises de vos clients (« plombier Cocody », « traiteur mariage Abidjan »).",
+          "Annonces locales et Maps : pour attirer des appels, des itinéraires et des visites en boutique.",
+          "Campagnes Shopping : pour afficher vos produits avec photo et prix, si votre pays est éligible et que votre flux Merchant Center est valide.",
+          "Remarketing : rappeler votre offre aux personnes qui ont déjà visité votre site." ] },
+      { h: "Construire une campagne qui ne gaspille pas le budget", p: [
+        "Une bonne campagne commence par le choix des mots-clés : des recherches à forte intention (devis, prix, près de moi), complétées par des mots-clés exclus pour écarter les clics sans intérêt. Je règle ensuite la zone géographique, les horaires de diffusion et l'appareil (mobile en priorité).",
+        "Les annonces doivent répondre exactement à la recherche et mener vers une page rapide, claire, avec un bouton d'appel et un lien WhatsApp. Une annonce bien réglée sur une page lente ou confuse gaspille tout de même votre budget."] },
+      { h: "Mesurer ce qui compte vraiment", p: [
+        "Le nombre de clics ne suffit pas. Je mets en place le suivi des conversions : appels, messages WhatsApp, formulaires de devis, commandes. Cela permet de calculer le coût par demande et de couper ce qui ne rapporte rien.",
+        "Chaque semaine, j'examine les termes de recherche réels, je retire les mots inutiles, j'ajuste les enchères et je teste de nouvelles annonces."] },
+      { h: "Google Ads et référencement naturel : un duo", p: [
+        "La publicité apporte des visites immédiates mais temporaires. Le référencement apporte des visites durables mais plus lentes à obtenir. Les données des campagnes, notamment les recherches qui convertissent, servent aussi à orienter vos contenus SEO.",
+        "Je vous aide à répartir votre effort entre les deux selon votre budget et vos objectifs."] },
+      { h: "Budget, honoraires et transparence", p: [
+        "Le budget publicitaire est versé directement à Google depuis votre compte : vous gardez la maîtrise de la dépense. Mes honoraires de création et de gestion sont distincts et indiqués dans un devis détaillé.",
+        "Vous recevez un rapport régulier avec les dépenses, les résultats et les décisions prises. Aucune promesse de résultat chiffré : seulement une méthode claire et un suivi honnête."] },
+    ],
+  },
 };

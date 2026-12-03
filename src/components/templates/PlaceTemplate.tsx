@@ -78,7 +78,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
       {/* 6 services */}
       <section className="mx-auto max-w-7xl px-4 py-20">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes 6 services {p.inName}</h2>
+          <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes {SERVICES.length} services {p.inName}</h2>
           <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
         </div>
         <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -87,7 +87,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
               <Icon name="arrow" className="mt-1 w-5 h-5 shrink-0 text-slate-400" />
               <div>
                 <h3 className="text-xl font-medium text-ink"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
-                <p className="mt-2 text-slate-600">{p.services[i]}</p>
+                <p className="mt-2 text-slate-600">{p.services[i] ?? `Campagnes Google Ads ${p.inName} : annonces ciblées sur les recherches locales, budget maîtrisé et suivi des appels, messages WhatsApp et demandes de devis.`}</p>
               </div>
             </li>
           ))}
