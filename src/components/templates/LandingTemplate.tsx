@@ -6,7 +6,8 @@ import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
-import { SERVICES, SITE, whatsappLink } from "@/lib/site";
+import { SERVICES, SITE, LOCAL_SERVICE_SLUGS, whatsappLink } from "@/lib/site";
+import { PLACES } from "@/data/places";
 
 
 export function LandingTemplate({ p }: { p: ServicePage }) {
@@ -120,7 +121,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
             <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes services, de la visibilité aux ventes</h2>
             <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
           </div>
-          <p className="mt-5 max-w-2xl text-slate-600">Six leviers pour attirer des clients depuis Google et transformer vos visites en commandes.</p>
+          <p className="mt-5 max-w-2xl text-slate-600">Des leviers pour attirer des clients depuis Google et transformer vos visites en commandes.</p>
           <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((s) => (
               <li key={s.slug} className="flex gap-4">
@@ -182,6 +183,25 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
               <p className="text-sm text-slate-600">
                 Pour aller plus loin : <Link href="/tarifs" className="underline">formules et devis</Link>, <Link href="/realisations" className="underline">exemples de démarche</Link>, <Link href="/blog" className="underline">conseils du blog</Link> ou <Link href="/contact" className="underline">me contacter</Link>.
               </p>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {(LOCAL_SERVICE_SLUGS as readonly string[]).includes(p.slug) && (
+        <section className="bg-white px-4 py-20" aria-labelledby="villes">
+          <div className="mx-auto max-w-7xl">
+            <h2 id="villes" className="text-3xl font-normal text-ink sm:text-4xl">{p.tag} : disponible dans toutes ces villes</h2>
+            <p className="mt-4 max-w-3xl text-slate-700">Je travaille dans tous les pays d'Afrique de l'Ouest, à distance ou sur place. Choisissez votre pays ou votre ville.</p>
+            <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {PLACES.filter((x) => x.kind === "pays").map((c) => (
+                <div key={c.slug}>
+                  <h3 className="font-medium text-ink"><Link href={`/${p.slug}/${c.slug}`} className="hover:underline">{c.name}</Link></h3>
+                  <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-sm text-slate-600">
+                    {PLACES.filter((x) => x.kind !== "pays" && x.countrySlug === c.slug).map((x) => <li key={x.slug}><Link href={`/${p.slug}/${x.slug}`} className="hover:underline">{x.name}</Link></li>)}
+                  </ul>
+                </div>
+              ))}
             </div>
           </div>
         </section>

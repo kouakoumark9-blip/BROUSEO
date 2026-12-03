@@ -2,7 +2,14 @@ import Link from "next/link";
 import { EnBref } from "@/components/seo/EnBref";
 import type { Place } from "@/data/places/types";
 import { getPlace, placeUrl, PLACES } from "@/data/places";
-import { SERVICES, SITE, whatsappLink } from "@/lib/site";
+import { LOCAL_SERVICE_SLUGS, SERVICES, SITE, whatsappLink } from "@/lib/site";
+
+const FALLBACK = (i: number, inName: string) => [
+  `Campagnes Google Ads ${inName} : annonces ciblées sur les recherches locales, budget maîtrisé et suivi des appels, messages WhatsApp et demandes de devis.`,
+  `Création de votre boutique en ligne PrestaShop ${inName} : catalogue, paiement, livraison et référencement Google.`,
+  `Création de boutique Shopify ${inName} : lancement rapide, design mobile, livraison et préparation pour Google.`,
+  `Installation de Google Analytics 4 et Tag Manager ${inName} : suivi des appels, clics WhatsApp, demandes et ventes.`,
+][i - 6] ?? "";
 import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
@@ -86,8 +93,8 @@ export function PlaceTemplate({ p }: { p: Place }) {
             <li key={s.slug} className="flex gap-4">
               <Icon name="arrow" className="mt-1 w-5 h-5 shrink-0 text-slate-400" />
               <div>
-                <h3 className="text-xl font-medium text-ink"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
-                <p className="mt-2 text-slate-600">{p.services[i] ?? `Campagnes Google Ads ${p.inName} : annonces ciblées sur les recherches locales, budget maîtrisé et suivi des appels, messages WhatsApp et demandes de devis.`}</p>
+                <h3 className="text-xl font-medium text-ink"><Link href={(LOCAL_SERVICE_SLUGS as readonly string[]).includes(s.slug) ? `/${s.slug}/${p.slug}` : `/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
+                <p className="mt-2 text-slate-600">{p.services[i] ?? FALLBACK(i, p.inName)}</p>
               </div>
             </li>
           ))}

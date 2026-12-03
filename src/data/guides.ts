@@ -231,4 +231,59 @@ export const GUIDES: Record<string, Guide> = {
         "Vous recevez un rapport régulier avec les dépenses, les résultats et les décisions prises. Aucune promesse de résultat chiffré : seulement une méthode claire et un suivi honnête."] },
     ],
   },
+
+  "creation-site-prestashop": {
+    title: "Guide : créer une boutique en ligne avec PrestaShop",
+    sections: [
+      { h: "Qu'est-ce que PrestaShop ?", p: [
+        "PrestaShop est un logiciel e-commerce libre, utilisé dans le monde entier. Vous l'installez sur un hébergement choisi par vous, ce qui vous donne une grande liberté : thèmes, modules, fonctions sur mesure et accès complet aux données de votre boutique.",
+        "En contrepartie, la boutique demande un hébergement correct, des mises à jour régulières et une configuration soignée. C'est précisément ce que je prends en charge, pour que vous puissiez vous concentrer sur vos produits et vos clients."] },
+      { h: "Pour quels projets est-il adapté ?", p: ["PrestaShop convient bien lorsque votre activité a des besoins particuliers ou que vous voulez garder la maîtrise de votre boutique :"],
+        ul: ["Catalogues de plusieurs dizaines ou centaines de produits avec déclinaisons (tailles, couleurs, formats).", "Règles de livraison par ville ou par zone, retrait en boutique, paiement à la livraison.", "Besoin de fonctions sur mesure : devis, tarifs professionnels, vente en gros et au détail.", "Volonté d'éviter un abonnement mensuel à une plateforme fermée."] },
+      { h: "Ce que comprend la création", p: [
+        "Je commence par cadrer votre catalogue, vos zones de livraison, vos moyens de paiement et vos pages obligatoires (conditions de vente, mentions légales, politique de retour). J'installe ensuite PrestaShop, je choisis ou adapte un thème léger, je configure les modules nécessaires et j'importe vos produits.",
+        "Je prépare aussi le référencement : structure des catégories, titres et descriptions des produits, URL propres, données structurées, sitemap, connexion à Google Search Console et à Google Analytics 4. Avant la mise en ligne, nous testons ensemble le parcours de commande complet."] },
+      { h: "Paiement, livraison et confiance", p: [
+        "Le paiement est un point sensible dans la région. Les solutions disponibles varient d'un pays à l'autre : carte bancaire, paiement à la livraison, Mobile Money via des modules ou passerelles compatibles. Je vérifie les options réelles pour votre pays avant de démarrer, sans promettre une fonction qui ne serait pas disponible.",
+        "Pour rassurer vos clients, la boutique affiche clairement les délais, les frais de livraison, les conditions de retour et un moyen de vous joindre rapidement, par exemple WhatsApp."] },
+      { h: "Après la mise en ligne", p: [
+        "Une boutique vit : stocks, prix, nouveautés, promotions. Je vous forme à l'administration et je peux assurer un suivi mensuel : mises à jour de sécurité, sauvegardes, optimisation des pages et suivi des ventes.",
+        "Pour apporter du trafic, le référencement naturel, la fiche Google Maps si vous avez un point de vente, Google Merchant Center et Google Ads peuvent être ajoutés progressivement. Les résultats dépendent du secteur et de la concurrence ; aucune vente n'est garantie."] },
+    ],
+  },
+
+  "creation-boutique-shopify": {
+    title: "Guide : lancer une boutique Shopify adaptée à l'Afrique de l'Ouest",
+    sections: [
+      { h: "Pourquoi choisir Shopify ?", p: [
+        "Shopify est une plateforme e-commerce hébergée : l'hébergement, la sécurité et les mises à jour sont gérés par la plateforme. Vous payez un abonnement mensuel et vous gagnez en simplicité. C'est une bonne option si vous voulez lancer rapidement et gérer vous-même votre boutique sans équipe technique."] },
+      { h: "Ce qu'il faut vérifier avant de se lancer", p: ["Quelques points dépendent de votre pays et doivent être confirmés avant de construire la boutique :"],
+        ul: ["Les passerelles de paiement disponibles pour votre pays et votre devise.", "Le mode d'encaissement (carte, Mobile Money via une application ou une passerelle tierce, paiement à la livraison).", "Les frais : abonnement, applications, commissions de paiement.", "La logistique : transporteurs ou livreurs, zones desservies, délais annoncés."] },
+      { h: "Ce que je configure", p: [
+        "Je crée la boutique, j'adapte un thème pour qu'il soit rapide et lisible sur mobile, je rédige ou structure les pages essentielles et j'importe vos produits avec des titres et descriptions pensés pour la recherche. Les zones de livraison, les taxes et les pages légales sont paramétrées pour votre marché.",
+        "Je connecte également Google Analytics 4, Google Search Console et, selon l'éligibilité de votre pays, Google Merchant Center pour afficher vos produits dans Google Shopping."] },
+      { h: "Convertir les visiteurs en clients", p: [
+        "Une boutique ne vend pas toute seule. Des fiches produits claires, de belles photos, un prix lisible, un bouton WhatsApp pour poser une question et un processus de commande court font la différence, surtout sur téléphone.",
+        "Les avis clients, les informations de livraison et une page « Qui sommes-nous » contribuent aussi à la confiance, essentielle quand le client ne vous connaît pas encore."] },
+      { h: "Faire connaître la boutique", p: [
+        "Une fois la boutique en ligne, le trafic vient de plusieurs sources : référencement naturel, Google Maps si vous avez un point de vente, réseaux sociaux, Google Ads. Je peux vous accompagner sur les leviers Google et sur la mesure des résultats. Les délais et résultats varient selon votre secteur et la concurrence."] },
+    ],
+  },
+
+  "google-analytics": {
+    title: "Guide : comprendre et utiliser Google Analytics 4",
+    sections: [
+      { h: "À quoi sert Google Analytics ?", p: [
+        "Google Analytics 4 mesure ce que font les visiteurs sur votre site : d'où ils viennent, quelles pages ils lisent, combien de temps ils restent et quelles actions ils réalisent. Cela permet de savoir si votre site, vos annonces et votre référencement produisent des résultats concrets.",
+        "Search Console, de son côté, montre votre visibilité dans Google avant le clic. Les deux outils se complètent et je les relie pour avoir une vision complète."] },
+      { h: "Les actions que je mesure", p: ["Un bon suivi ne se limite pas au nombre de visites. Je configure les événements qui comptent pour votre activité :"],
+        ul: ["Clics sur le numéro de téléphone et sur le bouton WhatsApp.", "Envois de formulaire de contact ou de demande de devis.", "Pour une boutique : vues de produit, ajouts au panier, début de commande et achats.", "Clics sur l'itinéraire ou l'adresse, si pertinent."] },
+      { h: "Google Tag Manager et consentement", p: [
+        "J'utilise Google Tag Manager pour gérer les balises sans modifier le code du site à chaque changement. Le suivi respecte le choix du visiteur : un bandeau de consentement permet d'accepter ou de refuser les mesures d'audience.",
+        "Cette approche est plus propre, plus durable et mieux adaptée aux exigences de confidentialité."] },
+      { h: "Lire les rapports sans se noyer", p: [
+        "Analytics propose beaucoup de rapports. Je retiens ceux qui servent vos décisions : sources de trafic, pages les plus visitées, pages qui amènent des demandes, performance des annonces. Vous recevez un compte rendu clair, avec trois ou quatre priorités concrètes.",
+        "Les données prennent du temps à devenir fiables : il faut quelques semaines de mesure pour tirer des conclusions utiles."] },
+    ],
+  },
 };
