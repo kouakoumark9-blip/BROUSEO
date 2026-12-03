@@ -17,10 +17,20 @@ const PLANS = [
   { name: "Site & boutique", tag: "Pour vendre en ligne", items: ["Site vitrine ou boutique rapide sur mobile", "Paiement Mobile Money et WhatsApp", "Flux Google Merchant Center selon éligibilité", "Formation à la mise à jour du contenu"] },
 ];
 
+const FAQ: [string, string][] = [
+  ["Pourquoi pas de prix affichés ?", "Chaque projet est différent : nombre de pages, concurrence, nombre d'établissements, fréquence du suivi. Un devis détaillé évite les formules qui ne correspondent pas à votre besoin."],
+  ["Comment obtenir un devis ?", "Écrivez-moi via le formulaire de contact ou WhatsApp en décrivant votre activité et votre objectif. Je réponds sous 24 h ouvrées avec un devis détaillé."],
+  ["Quels moyens de paiement acceptez-vous ?", "Orange Money, MTN Money, Moov Money, Wave ou virement, avec un acompte à la commande et une facturation claire."],
+  ["Le suivi mensuel est-il obligatoire ?", "Non, mais le référencement est un travail dans la durée : les résultats se consolident sur plusieurs mois. Le suivi permet d'ajuster les actions selon les données."],
+  ["Garantissez-vous une position sur Google ?", "Non : personne ne peut la garantir. Je m'engage sur la méthode, les actions réalisées et un suivi transparent."],
+  ["Puis-je commencer par une seule prestation ?", "Oui. Beaucoup de clients démarrent par la fiche Google Business Profile ou par un site, puis ajoutent le suivi SEO."],
+];
+
 export default function Page() {
   return (
     <>
       <Crumbs items={[{ name: "Tarifs", path: "/tarifs" }]} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: PLANS.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name })) }} />
       <PageHero crumb="Tarifs" title="Des formules claires, un devis sur mesure" intro="Le prix dépend de votre secteur, de la concurrence et de vos objectifs. Chaque projet commence par un échange pour cadrer vos besoins, puis je vous remets un devis détaillé." />
       <section className="mx-auto max-w-7xl px-4 py-16">
@@ -42,6 +52,12 @@ export default function Page() {
           <div><h3 className="text-lg font-medium text-ink">Paiement</h3><p className="mt-2 text-sm">Orange Money, MTN Money, Moov Money, Wave ou virement, avec acompte à la commande et facturation claire.</p></div>
           <div><h3 className="text-lg font-medium text-ink">Sans engagement caché</h3><p className="mt-2 text-sm">Le devis détaille ce qui est inclus. Je ne promets pas de position garantie sur Google : je m'engage sur la méthode et le suivi.</p></div>
         </div>
+        <section className="mt-16" aria-labelledby="faq">
+          <h2 id="faq" className="text-3xl font-normal text-ink">Questions sur les tarifs</h2>
+          <div className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
+            {FAQ.map(([q, a]) => (<details key={q} className="py-5"><summary className="cursor-pointer text-lg font-medium text-ink">{q}</summary><p className="mt-3 text-slate-600">{a}</p></details>))}
+          </div>
+        </section>
         <div className="mt-12 flex flex-wrap gap-3"><Link href="/contact" className={PILL_DARK}>Demander un devis</Link><Link href="/realisations" className={PILL_LINE}>Voir des exemples de démarche</Link></div>
       </section>
     </>

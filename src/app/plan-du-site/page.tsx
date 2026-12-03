@@ -21,7 +21,7 @@ export default function Page() {
     <>
       <PageHero crumb="Plan du site" title="Plan du site" />
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-2 lg:grid-cols-3">
-        <Group title="Pages principales" links={[["/", "Accueil"], ["/a-propos", "À propos"], ["/realisations", "Réalisations"], ["/tarifs", "Tarifs"], ["/blog", "Blog"], ["/contact", "Contact"]]} />
+        <Group title="Pages principales" links={[["/", "Accueil"], ["/a-propos", "À propos"], ["/realisations", "Réalisations"], ["/tarifs", "Tarifs"], ["/blog", "Blog"], ["/contact", "Contact"], ["/referencement-google", "Référencement par ville"], ["/pays", "Référencement par pays"]]} />
         <Group title="Services" links={SERVICES.map((s) => [`/${s.slug}`, s.title])} />
         <Group title="Blog" links={POSTS.map((p) => [`/blog/${p.slug}`, p.title])} />
         <Group title="Villes" links={cityPlaces().map((p) => [placeUrl(p), `Consultant SEO ${p.inName}`])} />

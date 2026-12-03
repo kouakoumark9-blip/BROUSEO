@@ -14,6 +14,7 @@ import * as cap1 from "./cap-1";
 import * as cap2 from "./cap-2";
 import * as pays1 from "./pays-1";
 import * as pays2 from "./pays-2";
+import { VILLES_AFRIQUE } from "./villes-afrique";
 
 const all = (m: Record<string, unknown>) => Object.values(m) as Place[];
 
@@ -24,6 +25,7 @@ export const PLACES: Place[] = [
   ...all(com1), ...all(com2), ...all(com3),
   ...all(cap1), ...all(cap2),
   ...all(pays1), ...all(pays2),
+  ...VILLES_AFRIQUE,
 ];
 
 export const getPlace = (slug: string) => PLACES.find((p) => p.slug === slug);

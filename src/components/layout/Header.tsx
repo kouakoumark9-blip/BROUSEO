@@ -11,6 +11,8 @@ export const ZONES = [
   { href: "/pays/senegal", label: "Sénégal" },
   { href: "/pays/mali", label: "Mali" },
   { href: "/pays/burkina-faso", label: "Burkina Faso" },
+  { href: "/referencement-google", label: "Toutes les villes" },
+  { href: "/pays", label: "Tous les pays" },
 ];
 
 function Dropdown({ label, items }: { label: string; items: { href: string; label: string }[] }) {

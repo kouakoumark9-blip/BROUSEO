@@ -13,7 +13,7 @@ export function MobileNav() {
   const path = usePathname();
   useEffect(() => { setSheet(null); }, [path]);
   const services = SERVICES.map((s) => ({ href: `/${s.slug}`, label: s.title.replace(/ \(.*\)/, "") }));
-  const plus = NAV.filter((n) => !["/", "/contact"].includes(n.href)).concat([{ href: "/a-propos", label: "À propos" }, { href: "/plan-du-site", label: "Plan du site" }]);
+  const plus = NAV.filter((n) => !["/", "/contact"].includes(n.href)).concat([{ href: "/a-propos", label: "À propos" }, { href: "/referencement-google", label: "Toutes les villes" }, { href: "/pays", label: "Tous les pays" }, { href: "/plan-du-site", label: "Plan du site" }]);
   const lists: Record<string, { href: string; label: string }[]> = { services, zones: ZONES, plus };
   const titles: Record<string, string> = { services: "Services", zones: "Zones d'intervention", plus: "Plus" };
   const tab = (key: Exclude<Sheet, null>, label: string, icon: string) => (

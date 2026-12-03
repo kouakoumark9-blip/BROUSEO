@@ -23,6 +23,8 @@ export function GET() {
     ...POSTS.map((p) => l(p.title, `/blog/${p.slug}`, p.desc)),
     "",
     "## Consultant SEO par ville",
+    l("Toutes les villes", "/referencement-google"),
+    l("Tous les pays", "/pays"),
     ...cityPlaces().map((p) => l(`Consultant SEO ${p.inName}`, placeUrl(p))),
     "",
     "## Référencement par pays",

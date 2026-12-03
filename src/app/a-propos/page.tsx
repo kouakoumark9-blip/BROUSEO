@@ -35,6 +35,22 @@ export default function Page() {
             <li>Flux produits Google Merchant Center, selon l'éligibilité de votre pays</li>
             <li>Développement de logiciels sur mesure pour automatiser votre activité</li>
           </ul>
+          <h2>Ma méthode en cinq étapes</h2>
+          <ul>
+            <li>Échange : comprendre votre activité, vos clients et vos objectifs.</li>
+            <li>Analyse : état du site, de la fiche Google et des concurrents locaux.</li>
+            <li>Plan d'action : priorités classées par effet attendu et par effort.</li>
+            <li>Mise en œuvre : corrections techniques, contenus, fiche Maps, mesure.</li>
+            <li>Suivi : indicateurs mensuels clairs et ajustements.</li>
+          </ul>
+          <h2>Où j'interviens</h2>
+          <p>Basé à Abidjan, j'accompagne des entreprises dans toute la Côte d'Ivoire et dans les seize pays d'Afrique de l'Ouest, à distance, par WhatsApp et visioconférence. Retrouvez les pages dédiées à votre <Link href="/referencement-google">ville</Link> ou à votre <Link href="/pays">pays</Link>.</p>
+          <h2>Ce que je ne fais pas</h2>
+          <ul>
+            <li>Je ne promets pas de position garantie sur Google.</li>
+            <li>Je n'achète pas de faux avis ni de liens douteux.</li>
+            <li>Je ne publie pas de contenu copié d'ailleurs.</li>
+          </ul>
           <p><Link href="/tarifs">Voir les formules</Link> ou <Link href="/contact">demander un devis</Link>.</p>
         </div>
         <ul className="grid gap-4 sm:grid-cols-2">
