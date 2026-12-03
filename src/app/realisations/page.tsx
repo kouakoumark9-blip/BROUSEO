@@ -4,8 +4,8 @@ import { PageHero, Crumbs } from "@/components/templates/PageShell";
 import { PILL_DARK } from "@/components/ui/pills";
 
 export const metadata: Metadata = {
-  title: { absolute: "Exemples de démarche SEO | Brou SEO" },
-  description: "Trois scénarios types de projets SEO local, e-commerce et fiche Google Maps : actions menées, indicateurs suivis et objectifs réalistes.",
+  title: { absolute: "Exemples de projets SEO local et e-commerce en Afrique" },
+  description: "Trois scénarios types : restaurant sur Google Maps, boutique en ligne avec Mobile Money, cabinet de services. Actions menées et indicateurs de suivi.",
   alternates: { canonical: "/realisations" },
 };
 

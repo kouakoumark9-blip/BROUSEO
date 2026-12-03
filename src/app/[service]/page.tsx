@@ -10,7 +10,7 @@ type Props = { params: Promise<{ service: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = SERVICE_PAGES[(await params).service];
   if (!p) return {};
-  return { title: { absolute: `${p.metaTitle} | Brou SEO` }, description: p.metaDesc, alternates: { canonical: `/${p.slug}` }, openGraph: { title: p.metaTitle, description: p.metaDesc, url: `/${p.slug}` } };
+  return { title: { absolute: p.metaTitle }, description: p.metaDesc, alternates: { canonical: `/${p.slug}` }, openGraph: { title: p.metaTitle, description: p.metaDesc, url: `/${p.slug}` } };
 }
 
 export default async function ServicePage({ params }: Props) {

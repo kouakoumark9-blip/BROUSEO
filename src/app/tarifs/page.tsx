@@ -6,8 +6,8 @@ import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: { absolute: "Tarifs et formules SEO | Brou SEO" },
-  description: "Formules SEO, fiche Google Maps et site web sur devis : prix adapté à votre secteur et paiement par Mobile Money.",
+  title: { absolute: "Tarifs SEO et création de site web à Abidjan, sur devis" },
+  description: "Formules de référencement Google, fiche Maps et site web sur devis à Abidjan : prix adapté à votre secteur, paiement Orange Money, MTN, Moov ou Wave.",
   alternates: { canonical: "/tarifs" },
 };
 

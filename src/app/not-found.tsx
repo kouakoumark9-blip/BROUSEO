@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 
+export const metadata = { title: "Page introuvable", robots: { index: false } };
+
 export default function NotFound() {
   return (
     <section className="bg-sand px-4 py-28 text-center">

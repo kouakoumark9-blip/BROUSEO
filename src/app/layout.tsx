@@ -16,8 +16,8 @@ export const viewport: Viewport = { themeColor: "#0B3D91" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "Brou SEO | Consultant SEO Freelance & E-commerce", template: "%s | Brou SEO" },
-  description: "Brou SEO, consultant SEO freelance à Abidjan : référencement Google, e-commerce, sites web et fiche Google Maps pour la Côte d'Ivoire et l'Afrique de l'Ouest.",
+  title: { default: "Consultant SEO Freelance à Abidjan | Référencement Google", template: "%s" },
+  description: "Consultant SEO freelance à Abidjan : référencement Google, site web rapide, fiche Maps et e-commerce en Côte d'Ivoire et Afrique de l'Ouest. Devis en 24 h.",
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "fr_CI", siteName: SITE.name, url: SITE.url },
   twitter: { card: "summary_large_image" },

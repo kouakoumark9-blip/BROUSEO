@@ -5,8 +5,8 @@ import { SITE, whatsappLink } from "@/lib/site";
 import { PILL_LINE } from "@/components/ui/pills";
 
 export const metadata: Metadata = {
-  title: { absolute: "Contact et demande de devis | Brou SEO" },
-  description: "Contactez Brou SEO, consultant SEO freelance à Abidjan : réponse sous 24 h par formulaire, WhatsApp ou e-mail.",
+  title: { absolute: "Contact et devis consultant SEO à Abidjan" },
+  description: "Demandez un devis à un consultant SEO freelance à Abidjan : référencement Google, site web, Google Maps ou Google Ads. Réponse sous 24 h.",
   alternates: { canonical: "/contact" },
 };
 

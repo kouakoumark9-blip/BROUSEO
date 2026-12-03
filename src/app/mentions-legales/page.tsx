@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero, PROSE } from "@/components/templates/PageShell";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { title: { absolute: "Mentions légales | Brou SEO" }, description: "Mentions légales du site Brou SEO, consultant SEO freelance à Abidjan.", alternates: { canonical: "/mentions-legales" } };
+export const metadata: Metadata = { title: { absolute: "Mentions légales | Consultant SEO à Abidjan" }, description: "Mentions légales : éditeur, hébergeur, propriété intellectuelle et responsabilité du site de ce consultant SEO freelance basé à Abidjan, Côte d'Ivoire.", alternates: { canonical: "/mentions-legales" } };
 
 export default function Page() {
   return (

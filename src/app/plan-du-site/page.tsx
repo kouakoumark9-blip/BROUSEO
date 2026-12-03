@@ -5,7 +5,7 @@ import { SERVICES } from "@/lib/site";
 import { POSTS } from "@/data/blog";
 import { cityPlaces, countryPlaces, placeUrl } from "@/data/places";
 
-export const metadata: Metadata = { title: { absolute: "Plan du site | Brou SEO" }, description: "Toutes les pages du site Brou SEO : services, villes, pays, blog et informations légales.", alternates: { canonical: "/plan-du-site" } };
+export const metadata: Metadata = { title: { absolute: "Plan du site : services SEO, villes et pays couverts" }, description: "Toutes les pages : référencement Google, création de site web, Google Ads, villes de Côte d'Ivoire, pays d'Afrique de l'Ouest, blog et mentions légales.", alternates: { canonical: "/plan-du-site" } };
 
 function Group({ title, links }: { title: string; links: [string, string][] }) {
   return (

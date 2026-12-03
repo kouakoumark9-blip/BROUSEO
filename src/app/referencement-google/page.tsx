@@ -4,8 +4,8 @@ import { PageHero, Crumbs } from "@/components/templates/PageShell";
 import { cityPlaces, placeUrl } from "@/data/places";
 
 export const metadata: Metadata = {
-  title: { absolute: "Consultant SEO par ville en Afrique de l'Ouest" },
-  description: "Trouvez votre consultant SEO freelance : Abidjan, Dakar, Bamako, Ouagadougou, Lomé, Cotonou, Accra, Lagos et plus de 90 villes d'Afrique de l'Ouest.",
+  title: { absolute: "Consultant SEO par ville : Abidjan, Dakar, Lomé, Accra" },
+  description: "Trouvez un consultant SEO freelance près de chez vous : Abidjan, Dakar, Bamako, Lomé, Cotonou, Accra, Lagos et plus de 90 villes d'Afrique de l'Ouest.",
   alternates: { canonical: "/referencement-google" },
 };
 

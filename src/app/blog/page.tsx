@@ -4,8 +4,8 @@ import { PageHero, Crumbs } from "@/components/templates/PageShell";
 import { POSTS } from "@/data/blog";
 
 export const metadata: Metadata = {
-  title: { absolute: "Blog SEO et Google Maps en Afrique | Brou SEO" },
-  description: "Conseils pratiques de référencement Google, SEO local et e-commerce pour les entreprises de Côte d'Ivoire et d'Afrique de l'Ouest.",
+  title: { absolute: "Blog SEO : conseils référencement Google en Afrique" },
+  description: "Guides pratiques de référencement Google, SEO local, Google Search Console et e-commerce pour les entreprises de Côte d'Ivoire et d'Afrique de l'Ouest.",
   alternates: { canonical: "/blog" },
 };
 const fmt = (d: string) => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });

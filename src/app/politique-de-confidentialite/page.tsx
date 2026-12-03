@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero, PROSE } from "@/components/templates/PageShell";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { title: { absolute: "Politique de confidentialité | Brou SEO" }, description: "Données collectées par le site Brou SEO, finalités, cookies de mesure d'audience et vos droits.", alternates: { canonical: "/politique-de-confidentialite" } };
+export const metadata: Metadata = { title: { absolute: "Politique de confidentialité et cookies" }, description: "Données collectées par le formulaire de contact, cookies de mesure d'audience, durée de conservation et vos droits d'accès, rectification et suppression.", alternates: { canonical: "/politique-de-confidentialite" } };
 
 export default function Page() {
   return (

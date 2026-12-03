@@ -12,11 +12,10 @@ export function placeMeta(p: Place, path: string): Metadata {
   const where = parent ? `${p.inName}, ${parent.name}` : p.inName;
   const inCI = p.countrySlug === "cote-d-ivoire";
   const t = p.kind === "pays"
-    ? [`Consultant SEO ${p.inName} : Google, Maps et sites web`, `Consultant SEO ${p.inName} : référencement Google`, `Consultant SEO ${p.inName}`]
+    ? [`Consultant SEO ${p.inName} : référencement Google`, `Consultant SEO ${p.inName} : Google et sites web`, `Consultant SEO ${p.inName}`]
     : [
-        `Consultant SEO ${where} : Google Maps et site web`,
+        ...(inCI ? [] : [`Consultant SEO ${p.inName} (${p.countryName}) : référencement Google`]),
         `Consultant SEO ${where} : référencement Google`,
-        ...(inCI ? [] : [`Consultant SEO ${p.inName} (${p.countryName}) : Google Maps`]),
         `Consultant SEO ${p.inName} : référencement Google`,
         `Consultant SEO ${p.inName}`,
       ];
@@ -41,6 +40,7 @@ export function placeMeta(p: Place, path: string): Metadata {
       "Devis sous 24 h.",
     ].filter(Boolean), 155);
   }
+  if (p.kind === "pays" && desc.length < 120) desc = `${desc} Paiement mobile et suivi mensuel.`;
   if (desc.length < 90) desc = `Consultant SEO freelance ${where} : référencement Google, fiche Google Maps et site web rapide sur mobile. Devis sous 24 h.`;
   return {
     title: { absolute: title },

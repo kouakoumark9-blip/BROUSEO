@@ -2,8 +2,8 @@ import type { ServicePage } from "./services";
 
 export const HOME_PAGE: ServicePage = {
   slug: "",
-  metaTitle: "Brou SEO | Consultant SEO Freelance & E-commerce",
-  metaDesc: "Consultant SEO freelance à Abidjan : référencement Google, e-commerce, sites web et fiche Google Maps pour la Côte d'Ivoire et l'Afrique de l'Ouest.",
+  metaTitle: "Consultant SEO Freelance à Abidjan | Référencement Google",
+  metaDesc: "Consultant SEO freelance à Abidjan : référencement Google, site web rapide, fiche Maps et e-commerce en Côte d'Ivoire et Afrique de l'Ouest. Devis en 24 h.",
   tag: "Consultant SEO & e-commerce",
   h1: "Démarquez-vous sur Google grâce à un référencement sur mesure",
   intro: "Je suis Brou, consultant SEO freelance et spécialiste e-commerce à Abidjan. J'aide les entreprises ivoiriennes et ouest-africaines à apparaître en première page de Google et dans Google Maps, et à transformer ces visites en clients.",

@@ -12,7 +12,7 @@ export const generateStaticParams = () => POSTS.map((p) => ({ slug: p.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPost((await params).slug);
   if (!p) return {};
-  return { title: { absolute: `${p.title} | Brou SEO`.length <= 60 ? `${p.title} | Brou SEO` : p.title }, description: p.desc, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title: p.title, description: p.desc, publishedTime: p.date } };
+  return { title: { absolute: p.title }, description: p.desc, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title: p.title, description: p.desc, publishedTime: p.date } };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

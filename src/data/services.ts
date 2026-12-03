@@ -9,7 +9,7 @@ export type ServicePage = {
 
 export const SERVICE_PAGES: Record<string, ServicePage> = {
   "referencement-google-seo": {
-    slug: "referencement-google-seo", metaTitle: "Consultant SEO Abidjan : référencement Google", metaDesc: "Consultant SEO freelance à Abidjan : audit, optimisation du site, contenus et SEO local pour apparaître en première page de Google en Côte d'Ivoire.",
+    slug: "referencement-google-seo", metaTitle: "Référencement Google (SEO) à Abidjan : audit et contenus", metaDesc: "Consultant SEO freelance à Abidjan : audit, optimisation du site, contenus et SEO local pour apparaître en première page de Google en Côte d'Ivoire.",
     tag: "Référencement Google (SEO)", h1: "Passez en première page de Google, durablement",
     intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. J'optimise votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Demander un devis SEO",
     features: [
@@ -34,7 +34,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "creation-site-web": {
-    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan, rapide et SEO", metaDesc: "Création de site web rapide sur mobile et optimisé SEO à Abidjan : vitrine ou boutique en ligne avec Mobile Money et WhatsApp, prêt pour Google.",
+    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan : rapide, mobile et SEO", metaDesc: "Création de site web rapide sur mobile et optimisé SEO à Abidjan : vitrine ou boutique en ligne avec Mobile Money et WhatsApp, prêt pour Google.",
     tag: "Création de sites web", h1: "Un site web rapide, beau et pensé pour Google",
     intro: "Votre site est votre meilleur commercial, ouvert 24 h sur 24. Je le conçois mobile first, léger et prêt pour le référencement dès le premier jour.", cta: "Demander un devis de site web",
     features: [
@@ -59,7 +59,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "developpement-logiciel": {
-    slug: "developpement-logiciel", metaTitle: "Développement logiciel sur mesure à Abidjan", metaDesc: "Développement de logiciels et d'applications web sur mesure à Abidjan : gestion, facturation, stocks, commandes et automatisation.",
+    slug: "developpement-logiciel", metaTitle: "Développement de logiciel sur mesure à Abidjan", metaDesc: "Développement de logiciels et d'applications web sur mesure à Abidjan : gestion, facturation, stocks, commandes et automatisation.",
     tag: "Développement de logiciels", h1: "Des logiciels sur mesure qui font gagner du temps",
     intro: "Facturation, stocks, rendez-vous, suivi de livraisons : j'automatise les tâches répétitives de votre entreprise avec des outils adaptés à la réalité du terrain africain.", cta: "Parler de mon projet logiciel",
     features: [
@@ -84,7 +84,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "google-business-profile": {
-    slug: "google-business-profile", metaTitle: "Fiche Google Maps à Abidjan : création et SEO", metaDesc: "Création et optimisation de votre fiche Google Business Profile à Abidjan : apparaissez sur Google Maps, recevez plus d'appels, d'itinéraires et d'avis.",
+    slug: "google-business-profile", metaTitle: "Fiche Google Maps à Abidjan : création et SEO local", metaDesc: "Création et optimisation de votre fiche Google Business Profile à Abidjan : apparaissez sur Google Maps, recevez plus d'appels, d'itinéraires et d'avis.",
     tag: "Google Business Profile", h1: "Apparaissez sur Google Maps et attirez les clients proches de vous",
     intro: "Votre fiche d'établissement Google est souvent la première image de votre entreprise. Je la crée, la vérifie et l'optimise pour que les clients vous trouvent, vous appellent et viennent vous voir.", cta: "Optimiser ma fiche Google",
     features: [
@@ -134,7 +134,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "google-merchant-center": {
-    slug: "google-merchant-center", metaTitle: "Google Merchant Center : flux produits Shopping", metaDesc: "Configuration de Google Merchant Center et du flux produits pour afficher votre boutique en ligne dans Google Shopping, selon l'éligibilité de votre pays.",
+    slug: "google-merchant-center", metaTitle: "Google Merchant Center : flux produits et Shopping", metaDesc: "Configuration de Google Merchant Center et du flux produits pour afficher votre boutique en ligne dans Google Shopping, selon l'éligibilité de votre pays.",
     tag: "Google Merchant Center", h1: "Affichez vos produits directement dans Google",
     intro: "Avec Google Merchant Center, vos produits apparaissent avec photo, prix et stock dans les résultats de recherche. Je configure votre compte et votre flux produits pour vendre davantage en ligne.", cta: "Connecter ma boutique à Google",
     features: [

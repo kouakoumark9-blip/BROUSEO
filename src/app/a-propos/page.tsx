@@ -5,8 +5,8 @@ import { PILL_DARK } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
 
 export const metadata: Metadata = {
-  title: { absolute: "À propos | Consultant SEO freelance à Abidjan" },
-  description: "Brou, consultant SEO freelance à Abidjan : méthode, valeurs et façon de travailler pour rendre votre entreprise visible sur Google en Afrique de l'Ouest.",
+  title: { absolute: "À propos : consultant SEO freelance à Abidjan" },
+  description: "Découvrez la méthode et les valeurs d'un consultant SEO freelance basé à Abidjan pour rendre votre entreprise visible sur Google en Afrique de l'Ouest.",
   alternates: { canonical: "/a-propos" },
 };
 
