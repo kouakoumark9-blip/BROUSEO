@@ -71,11 +71,11 @@ export function PlaceTemplate({ p }: { p: Place }) {
       {/* 6 services */}
       <section className="px-4 py-16">
         <h2 className="mx-auto max-w-4xl text-center text-3xl font-bold text-slate-900 sm:text-5xl">Mes 6 services {p.inName}</h2>
-        <ul className="mx-auto mt-10 grid max-w-7xl gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="mx-auto mt-10 flex max-w-7xl snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 lg:grid lg:snap-none lg:grid-cols-3 lg:overflow-visible">
           {SERVICES.map((s, i) => (
-            <li key={s.slug} className={`${PASTEL[i % 4]} rounded-[2rem] p-7`}>
+            <li key={s.slug} className={`${PASTEL[i % 4]} min-w-[85%] snap-center rounded-[2rem] p-8 sm:min-w-[60%] lg:min-w-0`}>
               <Icon name={s.icon} className="w-8 h-8 text-slate-900" />
-              <h3 className="mt-3 text-xl font-semibold text-slate-900"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
+              <h3 className="mt-3 text-2xl font-semibold text-slate-900"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
               <p className="mt-2 text-slate-800">{p.services[i]}</p>
             </li>
           ))}
@@ -91,9 +91,9 @@ export function PlaceTemplate({ p }: { p: Place }) {
           <ul className="mt-10 grid gap-4 sm:grid-cols-3">
             {p.figures.map((f) => (<li key={f.l} className="rounded-2xl bg-white/10 p-5 text-center"><p className="text-2xl font-bold text-emerald-300">{f.v}</p><p className="mt-1 text-sm text-slate-300">{f.l}</p></li>))}
           </ul>
-          <div className="mt-10 grid gap-5 md:grid-cols-3">
+          <div className="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 md:grid md:snap-none md:grid-cols-3 md:overflow-visible">
             {p.whyLocal.map((w, i) => (
-              <article key={w.title} className={`${["bg-sky-200", "bg-amber-200", "bg-emerald-200"][i % 3]} rounded-[2rem] p-7 text-slate-900`}>
+              <article key={w.title} className={`${["bg-sky-200", "bg-amber-200", "bg-emerald-200"][i % 3]} min-w-[85%] snap-center rounded-[2rem] p-8 text-slate-900 md:min-w-0`}>
                 <h3 className="text-xl font-semibold">{w.title}</h3>
                 <p className="mt-2 text-slate-800">{w.text}</p>
               </article>
