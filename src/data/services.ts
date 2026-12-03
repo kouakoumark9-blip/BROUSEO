@@ -23,8 +23,8 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Un trafic qui ne s'arrête pas", text: "Contrairement à la publicité, un bon classement continue de travailler pour vous." },
       { title: "Des résultats mesurables", text: "Rapport mensuel : positions, visites, appels et demandes de devis générés." },
     ],
-    result: { quote: "En six mois, notre site est passé de la page 4 au top 3 sur « agence immobilière Abidjan ». Les demandes ont triplé.", author: "Directeur d'une agence immobilière, Cocody", stat: "+210 % de trafic" },
-    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Je suis les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "pour atteindre le top 10 local" }, { v: "+150", l: "sites optimisés" }] },
+    result: { quote: "En six mois, notre site est passé de la page 4 au top 3 sur « agence immobilière Abidjan ». Les demandes ont triplé.", author: "Scénario illustratif · Directeur d'une agence immobilière, Cocody", stat: "+210 % de trafic" },
+    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Je suis les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "délai indicatif pour atteindre le top 10 local" }, { v: "1 audit", l: "gratuit au démarrage" }] },
     steps: [{ title: "Auditer", text: "Analyse technique, contenu et concurrence." }, { title: "Optimiser", text: "Corrections, contenus et liens priorisés." }, { title: "Progresser", text: "Suivi mensuel et ajustements continus." }],
     faq: [
       { q: "Combien de temps pour voir des résultats ?", a: "Les premiers gains apparaissent en 6 à 12 semaines. Le top 10 sur des requêtes locales demande en général 3 à 6 mois." },
@@ -48,8 +48,8 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Faites passer le visiteur à l'action", text: "Boutons WhatsApp, formulaires de devis et appels à l'action bien placés." },
       { title: "Gérez-le sans développeur", text: "Un espace simple pour modifier textes, photos et articles." },
     ],
-    result: { quote: "Notre nouveau site se charge en moins de deux secondes et nous recevons des demandes chaque jour via WhatsApp.", author: "Gérante d'une boutique de mode, Marcory", stat: "< 2 s de chargement" },
-    insights: { title: "Suivez ce qui fonctionne sur votre site", text: "Google Analytics 4 et Search Console configurés pour mesurer visites et demandes.", stats: [{ v: "90+", l: "score Lighthouse visé" }, { v: "+150", l: "sites créés" }] },
+    result: { quote: "Notre nouveau site se charge en moins de deux secondes et nous recevons des demandes chaque jour via WhatsApp.", author: "Scénario illustratif · Gérante d'une boutique de mode, Marcory", stat: "< 2 s de chargement" },
+    insights: { title: "Suivez ce qui fonctionne sur votre site", text: "Google Analytics 4 et Search Console configurés pour mesurer visites et demandes.", stats: [{ v: "90+", l: "score Lighthouse visé" }, { v: "Mobile first", l: "pensé pour les téléphones" }] },
     steps: [{ title: "Cadrer", text: "Objectifs, pages et maquette validés ensemble." }, { title: "Développer", text: "Création, contenus et optimisation SEO." }, { title: "Lancer", text: "Mise en ligne, formation et suivi." }],
     faq: [
       { q: "Combien de temps pour créer un site ?", a: "Un site vitrine est livré en 2 à 4 semaines, une boutique en ligne en 4 à 8 semaines." },
@@ -73,7 +73,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Un outil qui vous ressemble", text: "Pas de fonctions inutiles : seulement ce dont votre équipe a besoin." },
       { title: "Évolutif", text: "Commencez petit, ajoutez des modules quand votre activité grandit." },
     ],
-    result: { quote: "Notre application de suivi de livraisons a réduit les retards de moitié et simplifié la vie de nos livreurs.", author: "Responsable logistique, Yopougon", stat: "-50 % de retards" },
+    result: { quote: "Notre application de suivi de livraisons a réduit les retards de moitié et simplifié la vie de nos livreurs.", author: "Scénario illustratif · Responsable logistique, Yopougon", stat: "-50 % de retards" },
     insights: { title: "Pilotez avec des chiffres fiables", text: "Tableaux de bord clairs pour suivre ventes, stocks et performances par équipe.", stats: [{ v: "4 à 12 sem.", l: "pour un premier module" }, { v: "100 %", l: "code vous appartenant" }] },
     steps: [{ title: "Comprendre", text: "Atelier sur vos processus et priorités." }, { title: "Construire", text: "Livraisons par étapes, testées avec vos équipes." }, { title: "Accompagner", text: "Formation, maintenance et évolutions." }],
     faq: [
@@ -98,8 +98,8 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Plus d'appels et d'itinéraires", text: "Un bouton pour appeler, écrire sur WhatsApp ou venir vous voir." },
       { title: "Une réputation solide", text: "Des avis positifs qui rassurent les nouveaux clients." },
     ],
-    result: { quote: "Depuis l'optimisation de notre fiche, nous recevons une dizaine d'appels de plus par semaine.", author: "Gérant d'un restaurant, Plateau", stat: "+10 appels / semaine" },
-    insights: { title: "Voyez comment les clients vous trouvent", text: "Statistiques de vues, d'appels et de recherches pour affiner votre stratégie locale.", stats: [{ v: "46 %", l: "des recherches Google ont une intention locale" }, { v: "+300", l: "entreprises accompagnées" }] },
+    result: { quote: "Depuis l'optimisation de notre fiche, nous recevons une dizaine d'appels de plus par semaine.", author: "Scénario illustratif · Gérant d'un restaurant, Plateau", stat: "+10 appels / semaine" },
+    insights: { title: "Voyez comment les clients vous trouvent", text: "Statistiques de vues, d'appels et de recherches pour affiner votre stratégie locale.", stats: [{ v: "Maps", l: "premier réflexe pour trouver un commerce proche" }, { v: "Local", l: "Abidjan, Côte d'Ivoire et Afrique de l'Ouest" }] },
     steps: [{ title: "Créer", text: "Fiche créée ou récupérée et vérifiée." }, { title: "Personnaliser", text: "Informations, photos et services complétés." }, { title: "Se développer", text: "Avis, publications et suivi mensuel." }],
     faq: [
       { q: "Une fiche Google est-elle gratuite ?", a: "Oui, Google ne facture pas la fiche. Vous payez mon accompagnement pour la créer et l'optimiser." },
@@ -123,7 +123,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Repérez les opportunités", text: "Pages bien placées mais peu cliquées : des gains rapides à saisir." },
       { title: "Évitez les mauvaises surprises", text: "Alertes en cas de chute de trafic ou de problème de sécurité." },
     ],
-    result: { quote: "Search Console nous a révélé 40 pages non indexées. Après correction, notre trafic a progressé de moitié.", author: "Responsable marketing d'une PME, Treichville", stat: "+50 % de trafic" },
+    result: { quote: "Search Console nous a révélé 40 pages non indexées. Après correction, notre trafic a progressé de moitié.", author: "Scénario illustratif · Responsable marketing d'une PME, Treichville", stat: "+50 % de trafic" },
     insights: { title: "Transformez les données en décisions", text: "Rapports mensuels clairs : positions, clics, pages à améliorer et priorités.", stats: [{ v: "16 mois", l: "d'historique de données disponibles" }, { v: "0 F", l: "coût de l'outil Google" }] },
     steps: [{ title: "Connecter", text: "Vérification du site et du sitemap." }, { title: "Analyser", text: "Audit d'indexation et de performance." }, { title: "Corriger", text: "Plan d'action et suivi des résultats." }],
     faq: [
@@ -148,8 +148,8 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Des clients plus qualifiés", text: "Ils voient prix et photo avant de cliquer : moins de curieux, plus d'acheteurs." },
       { title: "Un flux toujours à jour", text: "Stocks et prix synchronisés automatiquement avec votre boutique." },
     ],
-    result: { quote: "Nos produits apparaissent maintenant dans Google Shopping. Les ventes en ligne ont augmenté dès le deuxième mois.", author: "Fondatrice d'une boutique e-commerce, Abidjan", stat: "+35 % de ventes en ligne" },
-    insights: { title: "Mesurez vos ventes venant de Google", text: "Suivi des clics, des produits les plus vus et des achats réalisés.", stats: [{ v: "2 à 4 sem.", l: "pour la mise en place complète" }, { v: "+150", l: "sites e-commerce et vitrines" }] },
+    result: { quote: "Nos produits apparaissent maintenant dans Google Shopping. Les ventes en ligne ont augmenté dès le deuxième mois.", author: "Scénario illustratif · Fondatrice d'une boutique e-commerce, Abidjan", stat: "+35 % de ventes en ligne" },
+    insights: { title: "Mesurez vos ventes venant de Google", text: "Suivi des clics, des produits les plus vus et des achats réalisés.", stats: [{ v: "2 à 4 sem.", l: "pour la mise en place complète" }, { v: "Mobile Money", l: "paiement intégré à la boutique" }] },
     steps: [{ title: "Configurer", text: "Compte Merchant Center et site vérifiés." }, { title: "Optimiser", text: "Flux produits enrichi et corrigé." }, { title: "Vendre", text: "Suivi des performances et ajustements." }],
     faq: [
       { q: "Merchant Center est-il gratuit ?", a: "Oui, l'outil et les fiches gratuites sont sans frais. La publicité Shopping est payante, mais facultative." },

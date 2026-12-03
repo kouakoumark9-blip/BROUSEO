@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageHero, Crumbs } from "@/components/templates/PageShell";
+import { PILL_DARK } from "@/components/ui/pills";
+
+export const metadata: Metadata = {
+  title: { absolute: "Exemples de démarche SEO | Brou SEO" },
+  description: "Trois scénarios types de projets SEO local, e-commerce et fiche Google Maps : actions menées, indicateurs suivis et objectifs réalistes.",
+  alternates: { canonical: "/realisations" },
+};
+
+const CASES = [
+  { title: "Restaurant : être trouvé sur Google Maps", ctx: "Un restaurant apprécié des habitués mais peu visible pour les nouveaux clients.", actions: ["Fiche Google complète : menu, photos, horaires, catégories", "Page web du menu avec réservation par WhatsApp", "Méthode simple de collecte d'avis", "Suivi des appels et demandes d'itinéraire"], kpi: "Indicateurs : vues de la fiche, appels, itinéraires, réservations WhatsApp." },
+  { title: "Boutique en ligne : vendre avec Mobile Money", ctx: "Une boutique qui vend par réseaux sociaux et souhaite un canal de vente durable.", actions: ["Boutique rapide sur mobile avec paiement Mobile Money", "Fiches produits optimisées pour Google", "Flux Google Merchant Center selon éligibilité", "Pages par ville livrée"], kpi: "Indicateurs : visites depuis Google, commandes, panier moyen." },
+  { title: "Cabinet de services : recevoir des demandes de devis", ctx: "Un cabinet qui travaille par recommandation et veut capter des demandes qualifiées.", actions: ["Pages par service avec preuves et FAQ", "Fiche Maps vérifiée et zone de service", "Articles sur les questions fréquentes des clients", "Formulaire de devis et suivi Search Console"], kpi: "Indicateurs : positions, clics, demandes de devis." },
+];
+
+export default function Page() {
+  return (
+    <>
+      <Crumbs items={[{ name: "Réalisations", path: "/realisations" }]} />
+      <PageHero crumb="Réalisations" title="Comment je travaille, sur trois cas types" intro="Ces scénarios illustrent ma méthode : ce sont des exemples de démarche, pas des résultats clients publiés. Les études de cas réelles seront ajoutées avec l'accord des clients." />
+      <section className="mx-auto max-w-7xl px-4 py-16">
+        <ul className="grid gap-6 lg:grid-cols-3">
+          {CASES.map((c, i) => (
+            <li key={c.title} className={`${["bg-white shadow-xl shadow-slate-300/50", "bg-sand", "bg-sage"][i]} rounded-xl p-8`}>
+              <p className="inline-block rounded-full bg-ink/10 px-3 py-1 text-xs font-medium">Scénario illustratif</p>
+              <h2 className="mt-4 text-2xl font-medium text-ink">{c.title}</h2>
+              <p className="mt-3 text-slate-700">{c.ctx}</p>
+              <ul className="mt-5 list-disc space-y-2 pl-5 text-sm text-slate-800">{c.actions.map((a) => <li key={a}>{a}</li>)}</ul>
+              <p className="mt-5 text-sm font-medium text-ink">{c.kpi}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-14 rounded-xl bg-ink p-10 text-white">
+          <h2 className="text-3xl font-light">Votre projet pourrait être le prochain</h2>
+          <p className="mt-3 max-w-2xl text-slate-300">Je démarre chaque collaboration par un audit gratuit de votre visibilité actuelle.</p>
+          <Link href="/contact" className="mt-6 inline-flex rounded-full bg-white px-7 py-3.5 text-sm font-medium text-ink">Demander un audit gratuit</Link>
+        </div>
+        <p className="mt-6 text-sm text-slate-500">Voir aussi : <Link href="/tarifs" className="underline">les formules</Link> · <Link href="/blog" className="underline">le blog</Link></p>
+      </section>
+    </>
+  );
+}

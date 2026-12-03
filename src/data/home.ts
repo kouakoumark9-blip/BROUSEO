@@ -19,7 +19,7 @@ export const HOME_PAGE: ServicePage = {
     { title: "Un client, plusieurs façons de commander", text: "Commande en ligne, WhatsApp, appel, retrait ou livraison : chaque option est visible dès la recherche." },
     { title: "Gardez le contact après la vente", text: "Avis, nouveautés et offres : votre présence en ligne continue de travailler après le premier achat.", img: { src: "/clients-fideles.webp", alt: "Poignée de main entre un consultant et une cliente après un accord" } },
   ],
-  result: { quote: "Mon site e-commerce est passé en première page sur mes produits phares en quatre mois. Les commandes par WhatsApp ont doublé.", author: "Gérante d'une boutique de mode, Marcory", stat: "x2 commandes" },
+  result: { quote: "Mon site e-commerce est passé en première page sur mes produits phares en quatre mois. Les commandes par WhatsApp ont doublé.", author: "Scénario illustratif · Gérante d'une boutique de mode, Marcory", stat: "x2 commandes" },
   insights: {
     title: "Comprenez comment vos clients vous trouvent",
     text: "Découvrez les mots-clés que vos clients saisissent pour vous trouver, et suivez les appels, les visites et les demandes de devis pour savoir comment vous touchez vos clients.",
