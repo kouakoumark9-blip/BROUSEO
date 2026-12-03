@@ -28,8 +28,8 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
 
       {/* Hero : texte à gauche, grande image à droite */}
       <section className="bg-sand">
-        <div className="mx-auto grid max-w-7xl lg:grid-cols-2">
-          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14">
+        <div className="grid lg:grid-cols-2">
+          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14 lg:pl-[max(1rem,calc((100vw-80rem)/2+1rem))]">
             {!isHome && (
               <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-600">
                 <Link href="/" className="hover:underline">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
@@ -45,7 +45,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
               {["Devis gratuit", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4" />{t}</li>))}
             </ul>
           </div>
-          <div className="relative min-h-[20rem] lg:min-h-[34rem]">
+          <div className="relative min-h-[26rem] sm:min-h-[32rem] lg:min-h-[34rem]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="absolute inset-0 h-full w-full object-cover object-center" fetchPriority="high" />
           </div>
