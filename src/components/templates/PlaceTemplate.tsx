@@ -39,7 +39,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
       {/* Hero */}
       <section className="bg-sand">
         <div className="grid lg:grid-cols-2">
-          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14 lg:pl-[max(1rem,calc((100vw-80rem)/2+1rem))]">
+          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14 lg:pl-10 xl:pl-16 2xl:pl-24">
             <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-600">
               <ol className="flex flex-wrap items-center gap-2">
                 {crumbs.map((c, i) => (
