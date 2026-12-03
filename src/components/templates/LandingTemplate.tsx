@@ -143,7 +143,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2">
           <div>
             <h2 className="text-3xl font-bold">Parlons de votre projet</h2>
-            <p className="mt-4 text-blue-100">Devis gratuit sous 24 h. Basés à Abidjan, nous intervenons dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
+            <p className="mt-4 text-blue-100">Devis gratuit sous 24 h. Basé à Abidjan, j'interviens dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
             <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className="mt-6 inline-block rounded-full bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
           </div>
           <div className="text-slate-900"><ContactForm /></div>

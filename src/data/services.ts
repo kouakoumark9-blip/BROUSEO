@@ -9,11 +9,11 @@ export type ServicePage = {
 
 export const SERVICE_PAGES: Record<string, ServicePage> = {
   "referencement-google-seo": {
-    slug: "referencement-google-seo", metaTitle: "Référencement Google SEO en Côte d'Ivoire", metaDesc: "Agence SEO à Abidjan : audit, contenu et netlinking pour passer en première page de Google en Côte d'Ivoire et en Afrique de l'Ouest.",
+    slug: "referencement-google-seo", metaTitle: "Référencement Google SEO en Côte d'Ivoire", metaDesc: "Consultant SEO à Abidjan : audit, contenu et netlinking pour passer en première page de Google en Côte d'Ivoire et en Afrique de l'Ouest.",
     tag: "Référencement Google (SEO)", h1: "Passez en première page de Google, durablement",
-    intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. Nous optimisons votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Obtenir un audit SEO gratuit",
+    intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. J'optimise votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Obtenir un audit SEO gratuit",
     features: [
-      { title: "Choisissez les bons mots-clés", text: "Nous identifions les recherches réelles de vos clients en français et en langues locales, ville par ville." },
+      { title: "Choisissez les bons mots-clés", text: "J'identifie les recherches réelles de vos clients en français et en langues locales, ville par ville." },
       { title: "Un site rapide et propre", text: "Core Web Vitals, structure technique et pages légères pour les réseaux 3G et 4G." },
       { title: "Du contenu qui attire", text: "Pages et articles rédigés pour votre marché, avec des exemples et des chiffres locaux." },
       { title: "Des liens de qualité", text: "Annuaires, médias et partenaires ivoiriens pour renforcer la confiance de Google." },
@@ -24,19 +24,19 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Des résultats mesurables", text: "Rapport mensuel : positions, visites, appels et demandes de devis générés." },
     ],
     result: { quote: "En six mois, notre site est passé de la page 4 au top 3 sur « agence immobilière Abidjan ». Les demandes ont triplé.", author: "Directeur d'une agence immobilière, Cocody", stat: "+210 % de trafic" },
-    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Nous suivons les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "pour atteindre le top 10 local" }, { v: "+150", l: "sites optimisés" }] },
+    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Je suis les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "pour atteindre le top 10 local" }, { v: "+150", l: "sites optimisés" }] },
     steps: [{ title: "Auditer", text: "Analyse technique, contenu et concurrence." }, { title: "Optimiser", text: "Corrections, contenus et liens priorisés." }, { title: "Progresser", text: "Suivi mensuel et ajustements continus." }],
     faq: [
       { q: "Combien de temps pour voir des résultats ?", a: "Les premiers gains apparaissent en 6 à 12 semaines. Le top 10 sur des requêtes locales demande en général 3 à 6 mois." },
-      { q: "Garantissez-vous la première place ?", a: "Personne ne peut la garantir honnêtement. Nous garantissons une méthode transparente et un suivi chiffré." },
+      { q: "Garantissez-vous la première place ?", a: "Personne ne peut la garantir honnêtement. Je garantis une méthode transparente et un suivi chiffré." },
       { q: "Le SEO est-il adapté à une petite entreprise ?", a: "Oui, le SEO local est souvent le meilleur investissement pour une PME à Abidjan ou en région." },
-      { q: "Quel budget prévoir ?", a: "Nos formules démarrent à un tarif mensuel accessible. Demandez un devis gratuit adapté à votre secteur." },
+      { q: "Quel budget prévoir ?", a: "Mes formules démarrent à un tarif mensuel accessible. Demandez un devis gratuit adapté à votre secteur." },
     ],
   },
   "creation-site-web": {
     slug: "creation-site-web", metaTitle: "Création de site web à Abidjan", metaDesc: "Création de sites web rapides, mobile first et optimisés SEO à Abidjan. Site vitrine, e-commerce et sur mesure pour entreprises ivoiriennes.",
     tag: "Création de sites web", h1: "Un site web rapide, beau et pensé pour Google",
-    intro: "Votre site est votre meilleur commercial, ouvert 24 h sur 24. Nous le concevons mobile first, léger et prêt pour le référencement dès le premier jour.", cta: "Demander un devis de site web",
+    intro: "Votre site est votre meilleur commercial, ouvert 24 h sur 24. Je le conçois mobile first, léger et prêt pour le référencement dès le premier jour.", cta: "Demander un devis de site web",
     features: [
       { title: "Conçu pour le mobile", text: "La majorité de vos visiteurs viennent d'un téléphone : le design commence par là." },
       { title: "Chargement ultra rapide", text: "Images optimisées et code léger, même avec une connexion lente." },
@@ -54,14 +54,14 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     faq: [
       { q: "Combien de temps pour créer un site ?", a: "Un site vitrine est livré en 2 à 4 semaines, une boutique en ligne en 4 à 8 semaines." },
       { q: "Le site m'appartient-il ?", a: "Oui. Vous restez propriétaire du nom de domaine, des contenus et du code livré." },
-      { q: "Est-il visible sur mobile ?", a: "Oui, tous nos sites sont conçus mobile first et testés sur des appareils d'entrée de gamme." },
+      { q: "Est-il visible sur mobile ?", a: "Oui, tous mes sites sont conçus mobile first et testés sur des appareils d'entrée de gamme." },
       { q: "Puis-je vendre en ligne ?", a: "Oui, avec paiement Mobile Money, carte bancaire et gestion des livraisons." },
     ],
   },
   "developpement-logiciel": {
     slug: "developpement-logiciel", metaTitle: "Développement de logiciels sur mesure en CI", metaDesc: "Développement de logiciels et applications web sur mesure à Abidjan : gestion, facturation, stocks et automatisation pour entreprises africaines.",
     tag: "Développement de logiciels", h1: "Des logiciels sur mesure qui font gagner du temps",
-    intro: "Facturation, stocks, rendez-vous, suivi de livraisons : nous automatisons les tâches répétitives de votre entreprise avec des outils adaptés à la réalité du terrain africain.", cta: "Parler de mon projet logiciel",
+    intro: "Facturation, stocks, rendez-vous, suivi de livraisons : j'automatise les tâches répétitives de votre entreprise avec des outils adaptés à la réalité du terrain africain.", cta: "Parler de mon projet logiciel",
     features: [
       { title: "Gestion et facturation", text: "Devis, factures et encaissements Mobile Money centralisés." },
       { title: "Stocks et ventes", text: "Suivez produits, fournisseurs et points de vente en temps réel." },
@@ -78,7 +78,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     steps: [{ title: "Comprendre", text: "Atelier sur vos processus et priorités." }, { title: "Construire", text: "Livraisons par étapes, testées avec vos équipes." }, { title: "Accompagner", text: "Formation, maintenance et évolutions." }],
     faq: [
       { q: "Quels types de logiciels développez-vous ?", a: "Applications web et mobiles de gestion, facturation, stocks, réservations, portails clients et automatisations." },
-      { q: "Combien coûte un logiciel sur mesure ?", a: "Cela dépend du périmètre. Nous proposons un devis fixe après un atelier de cadrage gratuit." },
+      { q: "Combien coûte un logiciel sur mesure ?", a: "Cela dépend du périmètre. Je propose un devis fixe après un atelier de cadrage gratuit." },
       { q: "Qui est propriétaire du code ?", a: "Vous. Le code source est livré à la fin du projet." },
       { q: "Assurez-vous la maintenance ?", a: "Oui, avec un forfait mensuel de support et d'évolutions." },
     ],
@@ -86,9 +86,9 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "google-business-profile": {
     slug: "google-business-profile", metaTitle: "Google Business Profile à Abidjan | Fiche Maps", metaDesc: "Création et optimisation de votre fiche Google Business Profile à Abidjan et en Côte d'Ivoire : apparaissez sur Google Maps et attirez des clients.",
     tag: "Google Business Profile", h1: "Apparaissez sur Google Maps et attirez les clients proches de vous",
-    intro: "Votre fiche d'établissement Google est souvent la première image de votre entreprise. Nous la créons, la vérifions et l'optimisons pour que les clients vous trouvent, vous appellent et viennent vous voir.", cta: "Optimiser ma fiche Google",
+    intro: "Votre fiche d'établissement Google est souvent la première image de votre entreprise. Je la crée, la vérifie et l'optimise pour que les clients vous trouvent, vous appellent et viennent vous voir.", cta: "Optimiser ma fiche Google",
     features: [
-      { title: "Création et validation", text: "Nous créons votre fiche et gérons la vérification par Google." },
+      { title: "Création et validation", text: "Je crée votre fiche et gère la vérification par Google." },
       { title: "Photos et informations", text: "Horaires, services, catégories et photos soignés pour inspirer confiance." },
       { title: "Avis clients", text: "Une méthode simple pour collecter des avis et y répondre." },
       { title: "Publications régulières", text: "Offres, actualités et événements pour rester visible." },
@@ -102,19 +102,19 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     insights: { title: "Voyez comment les clients vous trouvent", text: "Statistiques de vues, d'appels et de recherches pour affiner votre stratégie locale.", stats: [{ v: "46 %", l: "des recherches Google ont une intention locale" }, { v: "+300", l: "entreprises accompagnées" }] },
     steps: [{ title: "Créer", text: "Fiche créée ou récupérée et vérifiée." }, { title: "Personnaliser", text: "Informations, photos et services complétés." }, { title: "Se développer", text: "Avis, publications et suivi mensuel." }],
     faq: [
-      { q: "Une fiche Google est-elle gratuite ?", a: "Oui, Google ne facture pas la fiche. Vous payez notre accompagnement pour la créer et l'optimiser." },
+      { q: "Une fiche Google est-elle gratuite ?", a: "Oui, Google ne facture pas la fiche. Vous payez mon accompagnement pour la créer et l'optimiser." },
       { q: "Combien de temps pour la validation ?", a: "De quelques jours à deux semaines selon la méthode de vérification demandée par Google." },
-      { q: "Peut-on avoir une fiche sans site web ?", a: "Oui, mais un site améliore nettement la visibilité. Nous proposons les deux." },
-      { q: "Gérez-vous plusieurs établissements ?", a: "Oui, nous gérons les fiches de toutes vos agences et points de vente." },
+      { q: "Peut-on avoir une fiche sans site web ?", a: "Oui, mais un site améliore nettement la visibilité. Je propose les deux." },
+      { q: "Gérez-vous plusieurs établissements ?", a: "Oui, je gère les fiches de toutes vos agences et points de vente." },
     ],
   },
   "google-search-console": {
     slug: "google-search-console", metaTitle: "Google Search Console : configuration et suivi", metaDesc: "Configuration de Google Search Console, sitemap, indexation et corrections d'erreurs pour améliorer votre référencement en Côte d'Ivoire.",
     tag: "Google Search Console", h1: "Pilotez votre référencement avec Google Search Console",
-    intro: "Search Console est l'outil gratuit de Google qui montre comment votre site est vu. Nous le configurons, corrigeons les erreurs d'indexation et transformons les données en actions concrètes.", cta: "Configurer Search Console",
+    intro: "Search Console est l'outil gratuit de Google qui montre comment votre site est vu. Je le configure, corrige les erreurs d'indexation et transforme les données en actions concrètes.", cta: "Configurer Search Console",
     features: [
       { title: "Installation et vérification", text: "Propriété du site validée et sitemap soumis correctement." },
-      { title: "Indexation des pages", text: "Nous détectons pourquoi certaines pages ne sont pas dans Google." },
+      { title: "Indexation des pages", text: "Je détecte pourquoi certaines pages ne sont pas dans Google." },
       { title: "Corrections techniques", text: "Erreurs d'exploration, pages en double et problèmes mobiles." },
       { title: "Analyse des requêtes", text: "Quels mots-clés vous amènent des visites, et lesquels manquent." },
     ],
@@ -127,16 +127,16 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     insights: { title: "Transformez les données en décisions", text: "Rapports mensuels clairs : positions, clics, pages à améliorer et priorités.", stats: [{ v: "16 mois", l: "d'historique de données disponibles" }, { v: "0 F", l: "coût de l'outil Google" }] },
     steps: [{ title: "Connecter", text: "Vérification du site et du sitemap." }, { title: "Analyser", text: "Audit d'indexation et de performance." }, { title: "Corriger", text: "Plan d'action et suivi des résultats." }],
     faq: [
-      { q: "Search Console est-il payant ?", a: "Non, l'outil est gratuit. Nous facturons l'installation, l'analyse et l'accompagnement." },
+      { q: "Search Console est-il payant ?", a: "Non, l'outil est gratuit. Je facture l'installation, l'analyse et l'accompagnement." },
       { q: "Quelle différence avec Google Analytics ?", a: "Search Console mesure la visibilité dans Google, Analytics mesure le comportement sur votre site." },
       { q: "Pourquoi mes pages ne sont-elles pas indexées ?", a: "Causes fréquentes : contenu faible, doublons, blocage technique. Un audit les identifie." },
-      { q: "Faut-il un sitemap ?", a: "Oui, il aide Google à découvrir vos pages. Nous le générons et le soumettons." },
+      { q: "Faut-il un sitemap ?", a: "Oui, il aide Google à découvrir vos pages. Je le génère et le soumets." },
     ],
   },
   "google-merchant-center": {
     slug: "google-merchant-center", metaTitle: "Google Merchant Center : vendez sur Google", metaDesc: "Configuration de Google Merchant Center et flux produits pour afficher votre boutique en ligne sur Google Shopping en Côte d'Ivoire.",
     tag: "Google Merchant Center", h1: "Affichez vos produits directement dans Google",
-    intro: "Avec Google Merchant Center, vos produits apparaissent avec photo, prix et stock dans les résultats de recherche. Nous configurons votre compte et votre flux produits pour vendre davantage en ligne.", cta: "Connecter ma boutique à Google",
+    intro: "Avec Google Merchant Center, vos produits apparaissent avec photo, prix et stock dans les résultats de recherche. Je configure votre compte et votre flux produits pour vendre davantage en ligne.", cta: "Connecter ma boutique à Google",
     features: [
       { title: "Compte et validation", text: "Merchant Center configuré, site vérifié et politiques respectées." },
       { title: "Flux produits propre", text: "Titres, images, prix et disponibilité optimisés pour chaque produit." },
@@ -153,9 +153,9 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     steps: [{ title: "Configurer", text: "Compte Merchant Center et site vérifiés." }, { title: "Optimiser", text: "Flux produits enrichi et corrigé." }, { title: "Vendre", text: "Suivi des performances et ajustements." }],
     faq: [
       { q: "Merchant Center est-il gratuit ?", a: "Oui, l'outil et les fiches gratuites sont sans frais. La publicité Shopping est payante, mais facultative." },
-      { q: "Quels pays sont pris en charge ?", a: "La couverture varie selon les pays. Nous vérifions l'éligibilité de votre marché avant de commencer." },
+      { q: "Quels pays sont pris en charge ?", a: "La couverture varie selon les pays. Je vérifie l'éligibilité de votre marché avant de commencer." },
       { q: "Faut-il une boutique en ligne ?", a: "Oui, avec des pages produits, prix et conditions de livraison clairs." },
-      { q: "Pourquoi mes produits sont-ils refusés ?", a: "Données manquantes ou non conformes. Nous diagnostiquons et corrigeons les refus." },
+      { q: "Pourquoi mes produits sont-ils refusés ?", a: "Données manquantes ou non conformes. Je diagnostique et corrige les refus." },
     ],
   },
 };
