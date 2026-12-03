@@ -3,6 +3,7 @@ import type { ServicePage } from "@/data/services";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { LogoStrip } from "./LogoStrip";
 import { ContactForm } from "@/components/home/ContactForm";
 import { SERVICES, SITE, whatsappLink } from "@/lib/site";
 
@@ -50,6 +51,8 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           </div>
         </div>
       </section>
+
+      <LogoStrip />
 
       {/* Ce que je mets en place */}
       <section className="px-4 py-20">
