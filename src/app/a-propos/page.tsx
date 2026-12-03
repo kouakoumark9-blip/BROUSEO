@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, Crumbs, PROSE } from "@/components/templates/PageShell";
 import { PILL_DARK } from "@/components/ui/pills";
-import { LogoStrip } from "@/components/templates/LogoStrip";
 import { Icon } from "@/components/ui/Icon";
 
 export const metadata: Metadata = {
@@ -48,7 +47,6 @@ export default function Page() {
           ))}
         </ul>
       </section>
-      <LogoStrip />
       <section className="bg-sand px-4 py-16 text-center">
         <h2 className="mx-auto max-w-2xl text-3xl font-normal text-ink">Un premier échange pour voir si je peux vous aider</h2>
         <Link href="/contact" className={`${PILL_DARK} mt-8`}>Demander un audit gratuit</Link>

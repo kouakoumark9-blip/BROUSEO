@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans } from "next/font/google";
+import { LogoStrip } from "@/components/templates/LogoStrip";
 import { Analytics } from "@/components/layout/Analytics";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-sans antialiased">
         <Header />
         <main>{children}</main>
+        <LogoStrip />
         <Footer />
         <WhatsAppButton />
         <Analytics gtm={SITE.gtm} ga4={SITE.ga4} />

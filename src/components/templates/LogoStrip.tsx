@@ -14,17 +14,16 @@ const LOGOS = [
 
 export function LogoStrip() {
   return (
-    <section aria-labelledby="tools" className="border-y border-slate-200 bg-white px-4 py-12">
+    <section aria-labelledby="tools" className="border-y border-slate-200 bg-white px-4 py-16">
       <div className="mx-auto max-w-7xl">
         <h2 id="tools" className="text-center text-sm font-medium uppercase tracking-wider text-slate-500">Les outils et plateformes que je maîtrise</h2>
-        <ul className="mt-8 grid grid-cols-3 items-center gap-x-6 gap-y-8 sm:grid-cols-5 lg:grid-cols-9">
+        <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-12 gap-y-10">
           {LOGOS.map(([f, alt, w, h]) => (
-            <li key={f} className="flex h-14 items-center justify-center">
-              <Image src={`/logos/${f}.webp`} alt={alt} width={w} height={h} className="max-h-12 w-auto max-w-full object-contain" />
+            <li key={f} className="flex h-24 w-36 items-center justify-center sm:w-44">
+              <Image src={`/logos/${f}.webp`} alt={alt} width={w} height={h} className="max-h-24 w-auto max-w-full object-contain" />
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-center text-xs text-slate-400">Logos et marques appartenant à leurs propriétaires respectifs, cités à titre indicatif. Brou SEO n'est affilié à aucune de ces sociétés.</p>
       </div>
     </section>
   );
