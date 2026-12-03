@@ -5,7 +5,7 @@ export const bondoukou = mk({
   intro: [
     "Bondoukou, chef-lieu du Gontougo, est une ancienne cité commerçante du nord-est ivoirien, riche d'un patrimoine de mosquées soudanaises, de marchés et d'échanges avec le Ghana. Son marché, ses transporteurs et ses commerçants animent toute la région.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Bondoukou à être visibles sur Google, en français comme en anglais, pour attirer clients locaux, voyageurs et partenaires ghanéens.",
-    "Devis gratuit, suivi mensuel et échanges par WhatsApp.",
+    "Devis sur mesure, suivi mensuel et échanges par WhatsApp.",
   ],
   economy: "L'économie repose sur l'anacarde, le cacao, le café, l'igname et le commerce vers le Ghana. Les ressources minières de la région et la présence d'écoles et de services publics soutiennent la demande. Le tourisme culturel (mosquées, parc de la Comoé) est un atout à valoriser.",
   search: "Les recherches vont de « hôtel Bondoukou » à « acheteur anacarde » ou « mosquées de Bondoukou ». Les visiteurs étrangers cherchent en anglais ou en français, souvent avant un passage vers le parc de la Comoé.",
@@ -48,7 +48,7 @@ export const odienne = mk({
   intro: [
     "Odienné, chef-lieu du Kabadougou, est la grande ville du nord-ouest ivoirien, près des frontières du Mali et de la Guinée. Ville de tradition malinké, elle a un commerce actif, des marchés bien fréquentés et une position utile pour les échanges régionaux.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises d'Odienné à apparaître sur Google auprès des habitants, des commerçants de passage et des partenaires maliens et guinéens.",
-    "Devis gratuit, plan d'action simple et suivi mensuel par WhatsApp.",
+    "Devis sur mesure, plan d'action simple et suivi mensuel par WhatsApp.",
   ],
   economy: "L'élevage, l'anacarde, le coton et le commerce transfrontalier forment l'essentiel de l'économie, avec un marché dynamique, des transporteurs et des services publics. L'orpaillage et les projets miniers alentour génèrent aussi des besoins en prestataires.",
   search: "On cherche « hôtel Odienné », « pharmacie Odienné », « transport Odienné Abidjan », parfois en dioula. Les commerçants du Mali et de la Guinée utilisent aussi WhatsApp pour confirmer prix et disponibilités.",
@@ -91,7 +91,7 @@ export const seguela = mk({
   intro: [
     "Séguéla, chef-lieu du Worodougou, est une ville du nord-ouest ivoirien connue pour son marché, ses activités d'élevage et d'agriculture et son rôle de carrefour entre Man, Bouaké et Odienné. Les mines d'or de la région attirent aussi des prestataires.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Séguéla à apparaître sur Google avec une fiche Maps soignée, un site rapide et des pages adaptées aux recherches locales.",
-    "Devis gratuit et suivi mensuel simple par WhatsApp.",
+    "Devis sur mesure et suivi mensuel simple par WhatsApp.",
   ],
   economy: "L'agriculture (anacarde, coton, vivrier), l'élevage et le commerce soutiennent la ville, avec en toile de fond l'exploitation minière. Les transports sur l'axe nord-ouest et les services de santé et d'éducation répondent à la demande des villages alentour.",
   search: "Les recherches courantes sont « hôtel Séguéla », « pharmacie Séguéla », « transport Séguéla Abidjan ». Les entreprises minières et leurs sous-traitants cherchent restaurants, logements et fournisseurs. Le mobile reste le canal principal.",
@@ -134,7 +134,7 @@ export const ferkessedougou = mk({
   intro: [
     "Ferkessédougou, dans la région du Tchologo et du Poro, est une ville du nord ivoirien traversée par la ligne de chemin de fer Abidjan-Ouagadougou. Ses sucreries, son élevage et son commerce vers le Burkina Faso en font un pôle important du Nord.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Ferkessédougou à gagner en visibilité sur Google : fiche Maps, site rapide et contenus pour clients locaux, négociants et partenaires burkinabè.",
-    "Devis gratuit, suivi mensuel et échanges par WhatsApp.",
+    "Devis sur mesure, suivi mensuel et échanges par WhatsApp.",
   ],
   economy: "Les complexes sucriers, l'élevage, le coton, l'anacarde et le commerce vers le Burkina Faso soutiennent l'économie. La gare et l'axe routier font de la ville un carrefour logistique entre le Sud et le Sahel. Les services (santé, écoles, banques) accompagnent cette dynamique.",
   search: "On cherche « hôtel Ferkessédougou », « transport Ferké Abidjan », « grossiste Ferké ». Les clients burkinabè et maliens utilisent aussi WhatsApp et Google pour trouver fournisseurs et transporteurs.",
@@ -177,7 +177,7 @@ export const soubre = mk({
   intro: [
     "Soubré, dans la région de la Nawa, est l'un des grands centres de production de cacao du pays, proche du barrage hydroélectrique et des chutes de la Sassandra. La ville vit au rythme des campagnes agricoles, des acheteurs et des transporteurs.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Soubré à devenir visibles sur Google : fiche Maps, site léger et pages adaptées aux recherches locales et professionnelles.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Cacao, café, hévéa et palmier à huile dominent l'économie, avec des usines, des coopératives et un négoce très actif. Le barrage et le tourisme des chutes de la Sassandra ajoutent des visiteurs, tandis que les services accompagnent la croissance de la ville.",
   search: "On cherche « hôtel Soubré », « acheteur cacao Soubré », « pharmacie Soubré », « chutes de la Sassandra ». Les professionnels de la filière comparent coopératives et fournisseurs sur Google avant de contacter.",

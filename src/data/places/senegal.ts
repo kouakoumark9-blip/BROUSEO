@@ -5,7 +5,7 @@ export const senegal: Place = {
   intro: [
     "Le Sénégal est l'un des marchés numériques les plus avancés d'Afrique francophone : forte pénétration du mobile, paiement par Wave et Orange Money très répandu, écosystème de startups et tourisme dynamique. Pourtant, beaucoup d'entreprises restent peu visibles sur Google face à des concurrents mieux référencés.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises sénégalaises, de Dakar à Saint-Louis en passant par Thiès et Mbour, à gagner des clients grâce à Google : référencement naturel, fiche Google Maps, site rapide et boutique en ligne.",
-    "Travail entièrement à distance, devis gratuit et suivi mensuel chiffré.",
+    "Travail entièrement à distance, devis détaillé et suivi mensuel chiffré.",
   ],
   economy: "L'économie sénégalaise repose sur les services, le commerce, la pêche, l'agriculture, le tourisme, les mines et un secteur énergétique en développement. Dakar concentre la majorité des entreprises, mais Touba, Thiès, Saint-Louis, Mbour, Kaolack et Ziguinchor ont chacune leur tissu commercial. Le numérique et les paiements mobiles accélèrent l'e-commerce.",
   searchHabits: "Les internautes sénégalais cherchent surtout sur téléphone, en français et parfois en wolof, avec un nom de ville ou de quartier. Ils comparent les avis, privilégient WhatsApp pour contacter et paient souvent par Wave ou Orange Money. Une fiche Google complète et un site léger sont déterminants.",
@@ -43,7 +43,7 @@ export const senegal: Place = {
     { q: "Pouvez-vous accompagner une entreprise sénégalaise à distance ?", a: "Oui, l'accompagnement se fait entièrement à distance, avec des points réguliers par appel ou WhatsApp." },
     { q: "Le SEO fonctionne-t-il hors de Dakar ?", a: "Oui, et la concurrence y est souvent plus faible. Des pages dédiées à Thiès, Saint-Louis ou Mbour captent des recherches locales." },
     { q: "Quels moyens de paiement acceptez-vous ?", a: "Wave, Orange Money, Free Money et virement." },
-    { q: "Combien coûte un accompagnement SEO ?", a: "Le devis dépend de vos objectifs et de votre secteur. Il est gratuit et sans engagement." },
+    { q: "Combien coûte un accompagnement SEO ?", a: "Le devis dépend de vos objectifs et de votre secteur. Il est détaillé et sans surprise." },
     { q: "Mon site peut-il aussi viser la Côte d'Ivoire ?", a: "Oui, avec des pages par pays et des balises hreflang adaptées pour viser plusieurs marchés sans doublons." },
   ],
   nearby: ["mali", "mauritanie", "gambie"],

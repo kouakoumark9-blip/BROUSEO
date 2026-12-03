@@ -11,7 +11,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "referencement-google-seo": {
     slug: "referencement-google-seo", metaTitle: "Référencement Google SEO en Côte d'Ivoire", metaDesc: "Consultant SEO à Abidjan : audit, contenu et netlinking pour passer en première page de Google en Côte d'Ivoire et en Afrique de l'Ouest.",
     tag: "Référencement Google (SEO)", h1: "Passez en première page de Google, durablement",
-    intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. J'optimise votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Obtenir un audit SEO gratuit",
+    intro: "Quand vos clients cherchent « agence », « boutique » ou « clinique » à Abidjan, soyez le premier nom qu'ils voient. J'optimise votre site pour Google, sur mobile, même avec une connexion lente.", cta: "Demander un devis SEO",
     features: [
       { title: "Choisissez les bons mots-clés", text: "J'identifie les recherches réelles de vos clients en français et en langues locales, ville par ville." },
       { title: "Un site rapide et propre", text: "Core Web Vitals, structure technique et pages légères pour les réseaux 3G et 4G." },
@@ -24,13 +24,13 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Des résultats mesurables", text: "Rapport mensuel : positions, visites, appels et demandes de devis générés." },
     ],
     result: { quote: "En six mois, notre site est passé de la page 4 au top 3 sur « agence immobilière Abidjan ». Les demandes ont triplé.", author: "Scénario illustratif · Directeur d'une agence immobilière, Cocody", stat: "+210 % de trafic" },
-    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Je suis les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "délai indicatif pour atteindre le top 10 local" }, { v: "1 audit", l: "gratuit au démarrage" }] },
+    insights: { title: "Comprenez comment vos clients vous trouvent", text: "Je suis les requêtes, les pages d'entrée et les conversions pour orienter chaque action.", stats: [{ v: "3 à 6 mois", l: "délai indicatif pour atteindre le top 10 local" }, { v: "1 audit", l: "pour démarrer sur de bonnes bases" }] },
     steps: [{ title: "Auditer", text: "Analyse technique, contenu et concurrence." }, { title: "Optimiser", text: "Corrections, contenus et liens priorisés." }, { title: "Progresser", text: "Suivi mensuel et ajustements continus." }],
     faq: [
       { q: "Combien de temps pour voir des résultats ?", a: "Les premiers gains apparaissent en 6 à 12 semaines. Le top 10 sur des requêtes locales demande en général 3 à 6 mois." },
       { q: "Garantissez-vous la première place ?", a: "Personne ne peut la garantir honnêtement. Je garantis une méthode transparente et un suivi chiffré." },
       { q: "Le SEO est-il adapté à une petite entreprise ?", a: "Oui, le SEO local est souvent le meilleur investissement pour une PME à Abidjan ou en région." },
-      { q: "Quel budget prévoir ?", a: "Mes formules démarrent à un tarif mensuel accessible. Demandez un devis gratuit adapté à votre secteur." },
+      { q: "Quel budget prévoir ?", a: "Mes formules démarrent à un tarif mensuel accessible. Demandez un devis adapté à votre secteur." },
     ],
   },
   "creation-site-web": {
@@ -78,7 +78,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     steps: [{ title: "Comprendre", text: "Atelier sur vos processus et priorités." }, { title: "Construire", text: "Livraisons par étapes, testées avec vos équipes." }, { title: "Accompagner", text: "Formation, maintenance et évolutions." }],
     faq: [
       { q: "Quels types de logiciels développez-vous ?", a: "Applications web et mobiles de gestion, facturation, stocks, réservations, portails clients et automatisations." },
-      { q: "Combien coûte un logiciel sur mesure ?", a: "Cela dépend du périmètre. Je propose un devis fixe après un atelier de cadrage gratuit." },
+      { q: "Combien coûte un logiciel sur mesure ?", a: "Cela dépend du périmètre. Je propose un devis fixe après un atelier de cadrage." },
       { q: "Qui est propriétaire du code ?", a: "Vous. Le code source est livré à la fin du projet." },
       { q: "Assurez-vous la maintenance ?", a: "Oui, avec un forfait mensuel de support et d'évolutions." },
     ],

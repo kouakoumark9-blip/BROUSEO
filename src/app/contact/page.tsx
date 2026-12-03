@@ -5,8 +5,8 @@ import { SITE, whatsappLink } from "@/lib/site";
 import { PILL_LINE } from "@/components/ui/pills";
 
 export const metadata: Metadata = {
-  title: { absolute: "Contact et devis gratuit | Brou SEO" },
-  description: "Contactez Brou SEO, consultant SEO freelance à Abidjan : devis gratuit sous 24 h par formulaire, WhatsApp ou e-mail.",
+  title: { absolute: "Contact et demande de devis | Brou SEO" },
+  description: "Contactez Brou SEO, consultant SEO freelance à Abidjan : réponse sous 24 h par formulaire, WhatsApp ou e-mail.",
   alternates: { canonical: "/contact" },
 };
 
@@ -14,7 +14,7 @@ export default function Page() {
   return (
     <>
       <Crumbs items={[{ name: "Contact", path: "/contact" }]} />
-      <PageHero crumb="Contact" title="Parlons de votre projet" intro="Décrivez votre activité et votre objectif : je vous réponds sous 24 h ouvrées avec une première analyse et un devis gratuit, sans engagement." />
+      <PageHero crumb="Contact" title="Parlons de votre projet" intro="Décrivez votre activité et votre objectif : je vous réponds sous 24 h ouvrées avec une première analyse et un devis détaillé." />
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-16 lg:grid-cols-[1fr_1.1fr]">
         <div>
           <h2 className="text-2xl font-medium text-ink">Coordonnées</h2>

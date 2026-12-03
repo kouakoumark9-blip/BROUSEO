@@ -5,7 +5,7 @@ export const daloa = mk({
   intro: [
     "Daloa, chef-lieu du Haut-Sassandra, est l'une des plus grandes villes du centre-ouest ivoirien et un carrefour majeur de la boucle du cacao. Les coopératives, les négociants, les transporteurs et les commerçants s'y côtoient toute l'année, avec une forte activité pendant les campagnes de traite.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Daloa à être visibles sur Google : fiche Maps, site rapide et pages adaptées aux recherches des clients de la ville et de la région.",
-    "Devis gratuit, plan d'action concret et suivi mensuel par WhatsApp ou appel.",
+    "Devis sur mesure, plan d'action concret et suivi mensuel par WhatsApp ou appel.",
   ],
   economy: "Le cacao, le café et l'hévéa dominent l'économie, avec des coopératives, des usines de transformation et des acheteurs venus de toute la région. Le commerce de gros, le transport, la santé, l'enseignement et les services financiers accompagnent cette activité. L'université Jean Lorougnon Guédé amène une population étudiante.",
   search: "Les internautes cherchent « pharmacie Daloa », « hôtel Daloa », « transport Daloa Abidjan » ou « acheteur de cacao ». Les professionnels de la filière comparent aussi les fournisseurs d'équipements. Le mobile et WhatsApp dominent, et les avis jouent un rôle majeur dans la confiance.",
@@ -48,7 +48,7 @@ export const man = mk({
   intro: [
     "Man, au pied de la Dent de Man et du massif des Dix-Huit Montagnes, est la grande ville de l'ouest ivoirien. Ses cascades, ses ponts de lianes et sa nature en font une destination touristique, tandis que son marché et ses services soutiennent toute la région du Tonkpi.",
     "Je suis Brou, consultant SEO freelance. J'accompagne les hôtels, restaurants, guides, commerçants et prestataires de Man pour apparaître sur Google auprès des visiteurs, des familles et des habitants de la région.",
-    "Devis gratuit, plan d'action clair et suivi mensuel par appel ou WhatsApp.",
+    "Devis sur mesure, plan d'action clair et suivi mensuel par appel ou WhatsApp.",
   ],
   economy: "L'économie de Man associe commerce, agriculture (café, cacao, riz, cultures vivrières), services publics et tourisme de montagne. La proximité du Liberia et de la Guinée anime les échanges, et l'université et les écoles soutiennent la demande de services.",
   search: "Les visiteurs cherchent « que faire à Man », « hôtel Man », « guide Dent de Man », « cascades de Man ». Les habitants cherchent pharmacies, cliniques et transporteurs. Photos, avis récents et réponse rapide sur WhatsApp sont déterminants.",
@@ -91,7 +91,7 @@ export const gagnoa = mk({
   intro: [
     "Gagnoa, chef-lieu de la région du Gôh, est une ville dynamique du centre-ouest, entourée de plantations de cacao, de café et d'hévéa. Elle bénéficie d'un commerce actif, d'un tissu d'écoles et de services, et d'un axe routier qui la relie à Abidjan, Daloa et San-Pédro.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Gagnoa à gagner en visibilité sur Google grâce à une fiche Maps soignée, un site rapide et des contenus adaptés aux recherches locales.",
-    "Devis gratuit, suivi mensuel et échanges simples par WhatsApp.",
+    "Devis sur mesure, suivi mensuel et échanges simples par WhatsApp.",
   ],
   economy: "Gagnoa vit de l'agriculture de rente, du commerce de produits agricoles, de l'hévéa et de services : banques, écoles, santé, transport. La proximité d'importantes plantations soutient les fournisseurs d'intrants et d'équipements.",
   search: "Les habitants cherchent « pharmacie Gagnoa », « hôtel Gagnoa », « transport Gagnoa Abidjan ». Les producteurs et acheteurs cherchent intrants, tracteurs et matériel. Les recherches se font sur mobile, avec un fort poids des avis.",
@@ -134,7 +134,7 @@ export const divo = mk({
   intro: [
     "Divo, chef-lieu du Lôh-Djiboua, est une ville de transit et de commerce du sud-ouest ivoirien, au cœur d'une zone de cacao, de palmier à huile et d'hévéa. Elle est desservie par un axe routier majeur et par la proximité de grandes plantations industrielles.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Divo à être visibles sur Google : fiche Maps, site rapide, pages pour les recherches locales et contacts par WhatsApp.",
-    "Devis gratuit et suivi mensuel simple.",
+    "Devis sur mesure et suivi mensuel simple.",
   ],
   economy: "L'économie de Divo est portée par le cacao, le palmier à huile, l'hévéa, le commerce de gros et le transport. Les services de proximité (santé, banque, enseignement) accompagnent la croissance de la population et des plantations alentour.",
   search: "Les recherches portent sur « hôtel Divo », « pharmacie de garde », « transport Divo Abidjan » et sur les fournitures agricoles. Les conducteurs de passage cherchent aussi restaurants et stations. Le mobile est le principal outil, et les avis rassurent les nouveaux clients.",
@@ -177,7 +177,7 @@ export const abengourou = mk({
   intro: [
     "Abengourou, chef-lieu de l'Indénié-Djuablin, est la grande ville de l'est ivoirien, près de la frontière du Ghana. Capitale du royaume de l'Indénié, elle vit du cacao, du café, de l'hévéa et d'un commerce transfrontalier actif.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises d'Abengourou à gagner en visibilité sur Google : fiche Maps, site rapide et contenus en français, avec option anglais pour la clientèle ghanéenne.",
-    "Devis gratuit, plan clair et suivi mensuel par WhatsApp.",
+    "Devis sur mesure, plan clair et suivi mensuel par WhatsApp.",
   ],
   economy: "Le cacao, le café, l'hévéa et la banane soutiennent l'économie, avec un commerce actif vers le Ghana. Les services de santé, d'éducation et de transport desservent toute la région de l'Est. La culture agni et le palais royal attirent aussi des visiteurs.",
   search: "Les habitants cherchent « pharmacie Abengourou », « hôtel Abengourou », « transport Abengourou Abidjan ». Les commerçants ghanéens et ivoiriens cherchent en anglais ou en français : « cocoa buyers », « change Abengourou ». Mobile et WhatsApp dominent.",

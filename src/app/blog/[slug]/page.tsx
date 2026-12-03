@@ -35,8 +35,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ))}
         <div className="mt-12 rounded-xl bg-sand p-8 not-prose">
           <h2 className="!mt-0 text-2xl font-medium text-ink">Besoin d'aide pour l'appliquer ?</h2>
-          <p className="mt-2 text-slate-700">Je démarre par un audit gratuit de votre visibilité.</p>
-          <Link href="/contact" className={`${PILL_DARK} mt-5 !no-underline`}>Demander un audit gratuit</Link>
+          <p className="mt-2 text-slate-700">Je démarre par un audit de votre visibilité pour cadrer le projet.</p>
+          <Link href="/contact" className={`${PILL_DARK} mt-5 !no-underline`}>Demander un devis</Link>
         </div>
         <h2>À lire aussi</h2>
         <ul>{others.map((o) => <li key={o.slug}><Link href={`/blog/${o.slug}`}>{o.title}</Link></li>)}</ul>

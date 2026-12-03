@@ -8,7 +8,7 @@ export const adjame = mk({
   intro: [
     "Adjamé est le plus grand marché d'Abidjan et un carrefour de transport majeur : gare routière, grossistes, pièces détachées, tissus, électronique, grandes pharmacies et commerces de gros. Des milliers de commerçants y vendent chaque jour.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les boutiques, grossistes, transporteurs et prestataires d'Adjamé à être visibles sur Google et à toucher des clients de toute la Côte d'Ivoire et de la sous-région.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Le marché d'Adjamé est le centre du commerce de gros du pays : pièces auto, électronique, tissus, quincaillerie, vêtements. La gare routière relie Abidjan à l'intérieur et aux pays voisins. De nombreux commerçants expédient aussi vers le Mali, le Burkina et la Guinée.",
   search: "On cherche « pièces détachées Adjamé », « grossiste tissu Adjamé », « téléphone Adjamé », « gare routière Adjamé ». Les clients de province et de l'étranger cherchent un fournisseur fiable avant de se déplacer.",
@@ -51,7 +51,7 @@ export const attecoube = mk({
   intro: [
     "Attécoubé est une commune du nord-ouest d'Abidjan bordée par la lagune Ébrié, avec des quartiers populaires très denses, la forêt du Banco toute proche, des activités de pêche, de commerce et d'artisanat.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les commerçants, artisans, restaurateurs et prestataires d'Attécoubé à apparaître sur Google et à recevoir plus de demandes de leurs clients de proximité.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "La pêche lagunaire, le petit commerce, la restauration de rue et l'artisanat structurent l'économie locale. La proximité du Plateau et d'Adjamé offre des débouchés, et la forêt du Banco attire quelques visiteurs.",
   search: "On cherche « restaurant poisson Attécoubé », « coiffure Attécoubé », « mécanicien Attécoubé », « pharmacie Attécoubé ». Les habitants utilisent surtout leur téléphone et privilégient la recommandation.",
@@ -83,7 +83,7 @@ export const attecoube = mk({
     ["Un petit restaurant a-t-il besoin de SEO ?", "Oui, les avis et les photos attirent de nouveaux clients."],
     ["Puis-je modifier ma fiche moi-même ?", "Oui, je vous montre comment."],
     ["Quel délai ?", "2 à 4 mois pour Maps."],
-    ["Quel budget ?", "Devis gratuit et sans engagement."],
+    ["Quel budget ?", "Devis détaillé selon votre projet."],
     ["Quels paiements ?", PAY],
   ],
   nearby: ["adjame", "yopougon", "plateau"],
@@ -94,7 +94,7 @@ export const bingerville = mk({
   intro: [
     "Bingerville, ancienne capitale coloniale proche de Cocody, est une commune résidentielle en pleine croissance, avec jardin botanique, résidences, écoles privées et quartiers récents. De nombreuses familles et cadres s'y installent.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les entreprises, promoteurs, écoles et commerces de Bingerville à apparaître sur Google et à toucher une clientèle qui s'agrandit.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "L'immobilier, la construction, les écoles, la santé de proximité, la restauration et les commerces accompagnent l'arrivée de nouveaux habitants. Le jardin botanique et le cadre vert attirent aussi des visiteurs.",
   search: "On cherche « terrain Bingerville », « école Bingerville », « restaurant Bingerville », « agence immobilière Bingerville ». Les nouveaux arrivants cherchent tout sur leur téléphone.",
@@ -137,7 +137,7 @@ export const songon = mk({
   intro: [
     "Songon, commune de l'ouest d'Abidjan, mêle villages, plantations de palmiers et de cocotiers, zones industrielles et lotissements en pleine croissance le long de l'axe de Dabou. Elle accueille de nombreux nouveaux habitants et projets.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les entreprises, commerces et promoteurs de Songon à être visibles sur Google auprès d'une population qui s'agrandit vite.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Agriculture, usines, lotissements et petits commerces dynamisent la commune. De nombreux travailleurs d'Abidjan y habitent, ce qui entraîne des besoins en commerces, transports et services.",
   search: "On cherche « terrain Songon », « boutique Songon », « restaurant Songon », « livraison Songon Abidjan ». La clientèle est surtout mobile, avec une forte demande de proximité.",

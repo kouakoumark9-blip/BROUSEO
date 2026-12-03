@@ -8,7 +8,7 @@ export const cocody = mk({
   intro: [
     "Cocody est la commune résidentielle et d'affaires haut de gamme d'Abidjan : Riviera, Angré, II Plateaux, Deux Plateaux Vallons, Danga, Saint-Jean et l'université Félix Houphouët-Boigny. Sa clientèle est exigeante, connectée et prête à payer pour la qualité.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les cliniques, restaurants, agences immobilières, cabinets et boutiques de Cocody à apparaître en tête sur Google et Maps face à une concurrence forte.",
-    "Devis gratuit, plan clair et suivi mensuel, avec rendez-vous possible à Cocody.",
+    "Devis sur mesure, plan clair et suivi mensuel, avec rendez-vous possible à Cocody.",
   ],
   economy: "Cocody concentre sièges d'entreprises, ambassades, cliniques privées, écoles internationales, centres commerciaux et immobilier de standing. La restauration, les loisirs, les salons de beauté et le coworking s'y développent vite autour de la Riviera et des Deux Plateaux.",
   search: "Les habitants et expatriés cherchent « clinique Cocody », « restaurant Riviera », « agence immobilière Deux Plateaux », « école bilingue Cocody ». Ils comparent photos, avis et notes, et utilisent beaucoup WhatsApp. La concurrence en ligne est la plus élevée d'Abidjan.",
@@ -51,7 +51,7 @@ export const plateau = mk({
   intro: [
     "Le Plateau est le cœur administratif et financier d'Abidjan : tours de bureaux, banques, ministères, cabinets d'avocats, assurances et grandes entreprises. Les décideurs s'y rendent chaque jour et cherchent des prestataires fiables, souvent sur Google, depuis leur téléphone.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les cabinets, restaurants d'affaires, hôtels et prestataires B2B du Plateau à être trouvés par les entreprises et à générer des demandes de devis qualifiées.",
-    "Devis gratuit, suivi mensuel et rendez-vous possible au Plateau.",
+    "Devis sur mesure, suivi mensuel et rendez-vous possible au Plateau.",
   ],
   economy: "Le Plateau abrite sièges bancaires, administrations, grandes entreprises, hôtels d'affaires et ambassades. La restauration de midi, le conseil, le juridique, le recrutement et les services informatiques y prospèrent. La clientèle est professionnelle et pressée.",
   search: "Les recherches sont souvent B2B : « cabinet comptable Plateau », « traiteur entreprise Abidjan », « avocat d'affaires Abidjan », « hôtel Plateau ». Le décideur veut un site sérieux, des références claires et un contact direct.",
@@ -94,7 +94,7 @@ export const yopougon = mk({
   intro: [
     "Yopougon est la plus peuplée des communes d'Abidjan et l'un des grands centres de la vie populaire : maquis, marchés, zone industrielle, ateliers, écoles et commerces de toutes tailles. Sa clientèle est immense et très mobile.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les commerçants, restaurateurs, artisans et prestataires de Yopougon à être visibles sur Google et à convertir les recherches locales en appels et en visites.",
-    "Devis gratuit, plan simple et suivi mensuel avec WhatsApp.",
+    "Devis sur mesure, plan simple et suivi mensuel avec WhatsApp.",
   ],
   economy: "Yopougon réunit la zone industrielle, des milliers de commerces, de nombreux ateliers, des maquis réputés et un marché très actif. L'économie informelle est forte, les artisans nombreux et la demande en services de proximité quasi permanente.",
   search: "On y cherche « maquis Yopougon », « garage Yopougon », « coiffure Siporex », « livraison Niangon ». Le mobile est roi, les avis comptent, et un bouton WhatsApp convertit mieux que n'importe quel formulaire.",
@@ -126,7 +126,7 @@ export const yopougon = mk({
     ["Mon maquis a-t-il besoin de SEO ?", "Oui, la fiche Maps est souvent décisive."],
     ["Pouvez-vous m'aider pour mon atelier ?", "Oui, avec photos, avis et devis par WhatsApp."],
     ["Quel délai ?", "2 à 4 mois pour Maps."],
-    ["Quel budget prévoir ?", "Devis gratuit adapté à votre activité."],
+    ["Quel budget prévoir ?", "Devis adapté à votre activité."],
     ["Quels paiements ?", PAY],
   ],
   nearby: ["abobo", "adjame", "attecoube"],
@@ -137,7 +137,7 @@ export const marcory = mk({
   intro: [
     "Marcory est une commune vivante du sud d'Abidjan, connue pour la Zone 4, la Biétry, Anoumabo et la proximité de l'aéroport. Bars, restaurants, hôtels, concessions automobiles et agences de services y côtoient des quartiers résidentiels.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les restaurants, hôtels, agences et commerces de Marcory à apparaître sur Google auprès des habitants, des expatriés et des voyageurs.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "La Zone 4 concentre restaurants, bureaux, showrooms et industrie légère. L'hôtellerie liée à l'aéroport et le commerce de détail animent la commune. Beaucoup d'expatriés et de professionnels y vivent et y travaillent.",
   search: "On cherche « restaurant Zone 4 », « hôtel Marcory », « concession voiture Marcory », « salon de coiffure Biétry ». Les voyageurs de l'aéroport cherchent hébergement et transport, parfois en anglais.",

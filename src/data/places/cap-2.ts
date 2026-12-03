@@ -1,7 +1,7 @@
 import { mk } from "./build";
 
 const F = (c: string) => `Je suis Brou, consultant SEO freelance. J'accompagne à distance les entreprises ${c} pour qu'elles apparaissent sur Google quand leurs clients les cherchent.`;
-const END = "Devis gratuit, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
+const END = "Devis sur mesure, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
 
 export const lagos = mk({
   slug: "lagos", name: "Lagos", inName: "à Lagos", kind: "capitale", country: ["nigeria", "Nigeria", "fr-NG"],

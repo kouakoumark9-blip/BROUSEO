@@ -5,7 +5,7 @@ export const yamoussoukro = mk({
   intro: [
     "Yamoussoukro, capitale politique de la Côte d'Ivoire, est connue pour sa basilique Notre-Dame de la Paix, ses institutions, ses grandes avenues et ses établissements d'enseignement supérieur. C'est une ville administrative et étudiante où une partie importante de la clientèle cherche des services précis sur Google avant de se déplacer.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les hôtels, restaurants, écoles, cabinets et commerces de Yamoussoukro à gagner en visibilité locale : fiche Google Maps, site rapide sur mobile et pages pensées pour les recherches de la ville.",
-    "Vous gardez un interlocuteur unique, un devis gratuit et un suivi mensuel simple, par appel, WhatsApp ou rencontre sur place si nécessaire.",
+    "Vous gardez un interlocuteur unique, un devis détaillé et un suivi mensuel simple, par appel, WhatsApp ou rencontre sur place si nécessaire.",
   ],
   economy: "L'économie de Yamoussoukro repose sur l'administration, l'hôtellerie et les congrès, les écoles et instituts (dont l'INP-HB), le commerce et l'agriculture environnante, notamment le cacao, le café et l'hévéa. Les visiteurs de la basilique et les événements officiels soutiennent la restauration et l'hébergement.",
   search: "Les internautes de la ville cherchent surtout sur téléphone : « hôtel Yamoussoukro », « restaurant Habitat », « école d'ingénieurs Yamoussoukro ». Les visiteurs d'Abidjan comparent aussi avant de venir pour une réunion ou un séjour. Les avis, les photos et un numéro WhatsApp visible font la décision.",
@@ -48,7 +48,7 @@ export const sanPedro = mk({
   intro: [
     "San-Pédro est le grand port de la façade ouest de la Côte d'Ivoire et l'un des principaux points d'exportation du cacao dans le monde. La ville combine activité portuaire, industrie, pêche, tourisme balnéaire et une population jeune en forte croissance.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'accompagne les entreprises, hôtels, restaurants, transitaires et commerces de San-Pédro pour apparaître sur Google quand un client, un voyageur ou un partenaire cherche leurs services.",
-    "Vous bénéficiez d'un devis gratuit, d'un plan clair et d'un suivi mensuel, avec échanges par WhatsApp.",
+    "Vous bénéficiez d'un devis détaillé, d'un plan clair et d'un suivi mensuel, avec échanges par WhatsApp.",
   ],
   economy: "Le port autonome, les usines de transformation du cacao et du caoutchouc, la pêche et la logistique structurent l'économie. Le tourisme de plage, avec Monogaga et Grand-Béréby à proximité, anime l'hôtellerie et la restauration. L'arrivée de nombreux travailleurs et cadres soutient l'immobilier et les services.",
   search: "Les recherches mêlent besoins professionnels (« transitaire San-Pédro », « location de véhicule ») et besoins du quotidien (« restaurant Bardot », « pharmacie de garde »). Sur mobile, les résultats avec avis et photos reçoivent le plus de clics, et WhatsApp est le canal de contact principal.",
@@ -91,7 +91,7 @@ export const korhogo = mk({
   intro: [
     "Korhogo est la grande ville du Nord de la Côte d'Ivoire, au cœur du pays sénoufo, réputée pour son artisanat, ses tissus peints, sa cathédrale et un marché très animé. Capitale économique du Poro, elle profite de la culture du coton, de l'anacarde et d'un commerce tourné vers le Mali et le Burkina Faso.",
     "Je suis Brou, consultant SEO freelance. J'aide les commerçants, artisans, hôtels, négociants et prestataires de Korhogo à devenir visibles sur Google et à recevoir plus de demandes de clients locaux et étrangers.",
-    "Devis gratuit, plan d'action simple et suivi mensuel avec échanges par WhatsApp.",
+    "Devis sur mesure, plan d'action simple et suivi mensuel avec échanges par WhatsApp.",
   ],
   economy: "L'économie de Korhogo repose sur l'agriculture (coton, noix de cajou, mangue), la transformation, l'artisanat et le commerce de transit vers les pays voisins. La ville accueille aussi des organisations, des écoles et des structures de santé qui servent tout le Nord.",
   search: "Les recherches sont de plus en plus mobiles, en français avec quelques mots locaux : « hôtel Korhogo », « acheteur anacarde », « pagne sénoufo ». Les acheteurs d'Abidjan et de l'étranger passent par Google pour trouver artisans et fournisseurs fiables.",
@@ -124,7 +124,7 @@ export const korhogo = mk({
     ["Faites-vous des sites en anglais ?", "Oui, pour les acheteurs étrangers, avec les balises de langue adaptées."],
     ["Mon réseau internet est lent, est-ce un problème ?", "Je crée des sites légers qui chargent vite même avec une connexion moyenne."],
     ["Pouvez-vous vendre mon artisanat en ligne ?", "Oui, avec une boutique simple, paiement mobile et fiches produits soignées."],
-    ["Combien coûte l'accompagnement ?", "Le devis est gratuit et dépend de vos objectifs."],
+    ["Combien coûte l'accompagnement ?", "Le devis dépend de vos objectifs."],
   ],
   nearby: ["ferkessedougou", "odienne", "seguela"],
 });

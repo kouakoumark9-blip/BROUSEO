@@ -5,7 +5,7 @@ export const grandBassam = mk({
   intro: [
     "Grand-Bassam, première capitale coloniale de la Côte d'Ivoire et site classé au patrimoine mondial de l'UNESCO, est la grande destination balnéaire proche d'Abidjan. Son quartier colonial France, ses musées, ses plages et ses hôtels attirent chaque week-end des milliers de visiteurs.",
     "Je suis Brou, consultant SEO freelance. J'aide les hôtels, restaurants, guides, artisans et commerces de Grand-Bassam à apparaître sur Google quand un visiteur prépare sa sortie ou son séjour.",
-    "Devis gratuit, plan clair et suivi mensuel avec WhatsApp.",
+    "Devis sur mesure, plan clair et suivi mensuel avec WhatsApp.",
   ],
   economy: "Le tourisme culturel et balnéaire est le moteur : hôtels, restaurants de poisson, artisanat, musées et événements comme l'Abissa. La pêche, le commerce et la proximité d'Abidjan complètent l'activité. Beaucoup d'Abidjanais viennent pour la journée ou le week-end.",
   search: "Les visiteurs cherchent « restaurant Grand-Bassam », « hôtel plage Bassam », « visite quartier France », « que faire à Bassam ». Photos, avis et horaires à jour sont déterminants, de même qu'un numéro WhatsApp pour réserver.",
@@ -48,7 +48,7 @@ export const dimbokro = mk({
   intro: [
     "Dimbokro, chef-lieu du N'Zi, est une ville du centre de la Côte d'Ivoire sur l'axe Abidjan-Bouaké, connue pour ses plantations, son marché et son histoire ferroviaire. Elle sert de relais commercial à toute une région entre Yamoussoukro, Bouaké et Abengourou.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Dimbokro à apparaître sur Google avec une fiche Maps soignée, un site rapide et des contenus pensés pour la zone.",
-    "Devis gratuit et suivi mensuel simple par WhatsApp.",
+    "Devis sur mesure et suivi mensuel simple par WhatsApp.",
   ],
   economy: "L'agriculture (cacao, café, igname, riz), le commerce et le transport soutiennent la ville. La proximité de grandes agglomérations entraîne un flux de passage. Les services de santé, d'éducation et de finance desservent les villages environnants.",
   search: "Les recherches sont locales et pratiques : « pharmacie Dimbokro », « hôtel Dimbokro », « transport Dimbokro Bouaké ». Le mobile domine, avec un grand poids de la recommandation et des avis.",
@@ -91,7 +91,7 @@ export const agboville = mk({
   intro: [
     "Agboville, chef-lieu de l'Agnéby-Tiassa, est une ville dynamique à environ 80 km d'Abidjan, sur l'axe du Nord. Elle bénéficie de l'attractivité de la capitale économique tout en gardant un commerce local fort, des plantations et de nombreux travailleurs qui y résident.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises d'Agboville à apparaître sur Google : fiche Maps, site rapide et contenus adaptés aux recherches locales.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "L'agriculture (cacao, hévéa, banane plantain), l'agro-industrie, le commerce et les services animent la ville. Sa proximité d'Abidjan attire des actifs et des commerces, et soutient l'immobilier et le transport quotidien.",
   search: "On cherche « agence immobilière Agboville », « pharmacie Agboville », « hôtel Agboville », « terrain à vendre Agboville ». Les Abidjanais cherchent aussi des terrains et des logements, souvent depuis leur téléphone.",
@@ -134,7 +134,7 @@ export const dabou = mk({
   intro: [
     "Dabou, chef-lieu des Grands-Ponts, est une ville lagunaire à l'ouest d'Abidjan, célèbre pour ses palmeraies, sa pêche et son rôle de porte d'entrée vers Grand-Lahou et Jacqueville. Elle bénéficie de l'élargissement de l'agglomération abidjanaise.",
     "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Dabou à apparaître sur Google : fiche Maps, site léger et contenus adaptés aux recherches locales.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Le palmier à huile, le cocotier, la pêche lagunaire, le commerce et l'immobilier font vivre la ville. De nombreux Abidjanais s'y installent, ce qui stimule la construction et les services. Le tourisme lagunaire commence à se développer.",
   search: "On cherche « terrain Dabou », « restaurant Dabou », « pharmacie Dabou », « hôtel lagune ». Le mobile domine et les visiteurs de week-end comparent photos et avis.",

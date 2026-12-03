@@ -41,7 +41,7 @@ export function Header() {
           <Dropdown label="Services" items={services} />
           <Dropdown label="Zones d'intervention" items={ZONES} />
           {NAV.slice(1).map((n) => <Link key={n.href} href={n.href} className="hover:text-brand">{n.label}</Link>)}
-          <Link href="/contact" className="inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 font-medium hover:bg-ink hover:text-white">Devis gratuit <Icon name="whatsapp" className="w-4 h-4" /></Link>
+          <Link href="/contact" className="inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 font-medium hover:bg-ink hover:text-white">Demander un devis <Icon name="whatsapp" className="w-4 h-4" /></Link>
         </nav>
         <button className="lg:hidden p-2" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
           <Icon name={open ? "close" : "menu"} />
@@ -54,7 +54,7 @@ export function Header() {
               <li key={n.href}><Link onClick={() => setOpen(false)} href={n.href} className="block rounded-lg px-3 py-2 hover:bg-slate-50">{n.label}</Link></li>
             ))}
           </ul>
-          <Link href="/contact" onClick={() => setOpen(false)} className="block rounded-full bg-ink py-3 text-center font-medium text-white">Devis gratuit</Link>
+          <Link href="/contact" onClick={() => setOpen(false)} className="block rounded-full bg-ink py-3 text-center font-medium text-white">Demander un devis</Link>
         </nav>
       )}
     </header>

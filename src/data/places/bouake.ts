@@ -43,7 +43,7 @@ export const bouake: Place = {
   faq: [
     { q: "Le SEO est-il utile à Bouaké où beaucoup passent par Facebook ?", a: "Oui. Facebook ne touche que vos abonnés, alors que Google capte les personnes qui cherchent activement vos produits au moment où elles en ont besoin." },
     { q: "Peut-on être visible à Korhogo ou Yamoussoukro depuis Bouaké ?", a: "Oui, avec des pages dédiées à chaque ville ou région desservie et une stratégie de contenu adaptée." },
-    { q: "Quel budget pour une petite entreprise de Bouaké ?", a: "Une fiche Google optimisée est l'investissement le plus rentable pour démarrer. Un devis gratuit précise ensuite le site et le suivi." },
+    { q: "Quel budget pour une petite entreprise de Bouaké ?", a: "Une fiche Google optimisée est l'investissement le plus rentable pour démarrer. Un devis précise ensuite le site et le suivi." },
     { q: "Travaillez-vous à distance ?", a: "Oui, par WhatsApp, appel et visioconférence, avec des déplacements sur place quand c'est utile." },
     { q: "Mon site sera-t-il rapide avec une connexion moyenne ?", a: "Oui, je conçois des sites légers, testés sur des connexions lentes et des téléphones d'entrée de gamme." },
   ],

@@ -28,7 +28,7 @@ export function ContactForm() {
   }
   return (
     <form onSubmit={onSubmit} className="space-y-3 rounded-3xl bg-white p-6 shadow-lg">
-      <h3 className="text-lg font-medium text-ink">Demandez votre devis gratuit</h3>
+      <h3 className="text-lg font-medium text-ink">Demandez votre devis</h3>
       <input required name="nom" placeholder="Nom complet" autoComplete="name" className={inp} />
       <input required type="email" name="email" placeholder="E-mail" autoComplete="email" className={inp} />
       <input name="tel" placeholder="Téléphone / WhatsApp" autoComplete="tel" className={inp} />

@@ -10,7 +10,7 @@ export const SITE = {
   gsc: process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "",
 };
 
-export const whatsappLink = (msg = "Bonjour Brou SEO, je souhaite un devis gratuit.") =>
+export const whatsappLink = (msg = "Bonjour Brou SEO, je souhaite un devis.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 export const SERVICES = [

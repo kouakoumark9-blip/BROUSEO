@@ -7,7 +7,7 @@ export const HOME_PAGE: ServicePage = {
   tag: "Consultant SEO & e-commerce",
   h1: "Démarquez-vous sur Google grâce à un référencement sur mesure",
   intro: "Je suis Brou, consultant SEO freelance et spécialiste e-commerce à Abidjan. J'aide les entreprises ivoiriennes et ouest-africaines à apparaître en première page de Google et dans Google Maps, et à transformer ces visites en clients.",
-  cta: "Demander un audit gratuit",
+  cta: "Demander un devis",
   features: [
     { title: "Présentez vos produits ou services", text: "Des pages et des fiches claires pour que vos clients voient ce que vous vendez, vos prix et comment commander." },
     { title: "Apparaissez sur Google Maps", text: "Fiche d'établissement créée, vérifiée et optimisée pour attirer les clients qui cherchent près de chez eux." },
@@ -26,7 +26,7 @@ export const HOME_PAGE: ServicePage = {
     stats: [{ v: "3 à 6 mois", l: "pour atteindre le top 10 local" }, { v: "1 interlocuteur", l: "du diagnostic aux résultats" }],
   },
   steps: [
-    { title: "Auditer", text: "J’analyse votre site, votre fiche Google et vos concurrents, gratuitement." },
+    { title: "Auditer", text: "J’analyse votre site, votre fiche Google et vos concurrents." },
     { title: "Optimiser", text: "J'optimise le site, les contenus, la fiche et la boutique selon vos priorités." },
     { title: "Me développer", text: "Suivi mensuel, rapports clairs et ajustements pour progresser durablement." },
   ],
@@ -35,6 +35,6 @@ export const HOME_PAGE: ServicePage = {
     { q: "Combien de temps pour être en première page ?", a: "En général 3 à 6 mois pour des recherches locales comme « boutique à Abidjan », selon la concurrence et l'état de votre site." },
     { q: "Travaillez-vous en dehors d'Abidjan ?", a: "Oui, je travaille avec des entreprises dans toute la Côte d'Ivoire et en Afrique de l'Ouest, à distance ou sur place." },
     { q: "Puis-je payer par Mobile Money ?", a: "Oui, Orange Money, MTN MoMo, Wave et virement sont acceptés." },
-    { q: "Le devis est-il gratuit ?", a: "Oui, le devis et le premier audit de visibilité sont gratuits et sans engagement." },
+    { q: "Comment obtenir un devis ?", a: "Écrivez-moi via le formulaire ou WhatsApp : je réponds sous 24 h ouvrées avec un devis détaillé, adapté à votre projet." },
   ],
 };

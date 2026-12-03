@@ -8,7 +8,7 @@ export const treichville = mk({
   intro: [
     "Treichville est la commune historique du commerce et des loisirs d'Abidjan : port autonome, marché, grandes artères, clubs, hôtels, palais des sports et zone 3. Elle fait le lien entre le Plateau et Marcory.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les transitaires, commerçants, hôtels et restaurants de Treichville à apparaître sur Google auprès de clients locaux et professionnels.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Le port, les entrepôts, les transitaires et les armateurs côtoient commerces, marché, hôtellerie et vie nocturne. Les services portuaires et le négoce font de Treichville un pôle B2B autant que grand public.",
   search: "Les recherches vont de « transitaire Treichville » à « hôtel Treichville », « marché de Treichville » ou « magasin de pièces ». Les clients professionnels veulent des références claires et un contact direct.",
@@ -51,7 +51,7 @@ export const koumassi = mk({
   intro: [
     "Koumassi est une grande commune populaire de l'est d'Abidjan, à la fois résidentielle, commerçante et industrielle. Ses marchés, ses ateliers et ses quartiers très denses en font un bassin de clientèle considérable.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les commerçants, artisans, restaurateurs et prestataires de Koumassi à être visibles sur Google et à recevoir plus d'appels.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Commerces, artisans, transporteurs, entreprises de la zone industrielle voisine et marchés très fréquentés soutiennent la commune. Les services de proximité (coiffure, couture, réparation, restauration) sont nombreux.",
   search: "On cherche « maquis Koumassi », « plombier Koumassi », « couturier Koumassi », « livraison Koumassi ». Le mobile domine, les avis et la proximité comptent, WhatsApp est le premier canal.",
@@ -94,7 +94,7 @@ export const portBouet = mk({
   intro: [
     "Port-Bouët est la commune de l'aéroport international Félix Houphouët-Boigny, des plages de Vridi et de grandes zones d'activité. Voyageurs, équipages, entreprises de fret et habitants s'y croisent chaque jour.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les hôtels, restaurants de plage, transporteurs et commerces de Port-Bouët à apparaître sur Google auprès des voyageurs et des habitants.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "L'aéroport, la zone industrielle de Vridi, le fret, l'hôtellerie et la restauration balnéaire font vivre la commune. Les plages attirent les week-ends et les entreprises de logistique emploient de nombreux habitants.",
   search: "On cherche « hôtel près de l'aéroport », « restaurant plage Vridi », « transport aéroport Abidjan », « location de voiture aéroport ». Les voyageurs cherchent en français comme en anglais, souvent à la dernière minute.",
@@ -137,7 +137,7 @@ export const abobo = mk({
   intro: [
     "Abobo est la grande commune du nord d'Abidjan, très peuplée et très commerçante. Ses marchés, ses ateliers, ses quartiers comme Anonkoua-Kouté, PK 18 ou Abobo-Baoulé en font un immense bassin de consommateurs et de petits entrepreneurs.",
     "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les commerçants, artisans, restaurateurs et prestataires d'Abobo à être visibles sur Google et à capter la clientèle locale.",
-    "Devis gratuit, suivi mensuel et WhatsApp.",
+    "Devis sur mesure, suivi mensuel et WhatsApp.",
   ],
   economy: "Commerce de gros et de détail, artisanat, transport et petits services dominent. Les marchés d'Abobo et la gare routière attirent des clients de toute la périphérie nord. De nombreux jeunes entrepreneurs y lancent des activités.",
   search: "On cherche « mécanicien Abobo », « restaurant Abobo », « boutique de vêtements Abobo », « livraison Abobo ». La clientèle est jeune, mobile, très sensible aux avis et au prix.",
@@ -169,7 +169,7 @@ export const abobo = mk({
     ["Un garage a-t-il besoin de SEO ?", "Oui, la recherche « garage près de moi » est très courante."],
     ["Puis-je gérer ma fiche moi-même ?", "Oui, je vous montre comment la maintenir."],
     ["Quel délai ?", "2 à 4 mois pour Maps."],
-    ["Quel budget ?", "Devis gratuit, formules adaptées."],
+    ["Quel budget ?", "Devis sur mesure, formules adaptées."],
     ["Quels paiements ?", PAY],
   ],
   nearby: ["adjame", "yopougon", "cocody"],

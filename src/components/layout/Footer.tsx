@@ -18,7 +18,7 @@ export function Footer() {
             <p className="mt-6 text-2xl font-light text-white">{SITE.phone}</p>
             <a href={`mailto:${SITE.email}`} className="text-sm underline">{SITE.email}</a>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact" className={PILL_LIGHT}>Devis gratuit</Link>
+              <Link href="/contact" className={PILL_LIGHT}>Demander un devis</Link>
               <a href={whatsappLink()} className={`${PILL_LINE} !border-white !text-white hover:!bg-white hover:!text-ink`}>WhatsApp</a>
             </div>
           </div>

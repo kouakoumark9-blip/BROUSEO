@@ -42,7 +42,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
               <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className={PILL_LINE}>WhatsApp</a>
             </div>
             <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-700">
-              {["Devis gratuit", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4" />{t}</li>))}
+              {["Devis sur mesure", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4" />{t}</li>))}
             </ul>
           </div>
           <div className="relative min-h-[26rem] sm:min-h-[32rem] lg:min-h-[34rem]">
@@ -56,8 +56,8 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         ["Qui ?", "Brou SEO, consultant SEO freelance et spécialiste e-commerce à Abidjan"],
         ["Service", p.tag],
         ["Pour qui ?", "Entreprises, commerces et boutiques de Côte d'Ivoire et d'Afrique de l'Ouest"],
-        ["Comment ?", "Audit gratuit, plan d'action, mise en œuvre puis suivi mensuel"],
-        ["Tarif", "Sur devis, après un audit gratuit"],
+        ["Comment ?", "Audit, plan d'action, mise en œuvre puis suivi mensuel"],
+        ["Tarif", "Sur devis, selon votre projet"],
         ["Délai de réponse", "Sous 24 h ouvrées"],
       ]} />
 
@@ -117,7 +117,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <section id="services" className="mx-auto max-w-7xl px-4 py-20">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes services, de la visibilité aux ventes</h2>
-            <Link href="/contact" className={PILL_LINE}>Consultation gratuite</Link>
+            <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
           </div>
           <p className="mt-5 max-w-2xl text-slate-600">Six leviers pour attirer des clients depuis Google et transformer vos visites en commandes.</p>
           <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -176,7 +176,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
           <div className="self-center">
             <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">Parlons de votre projet</h2>
-            <p className="mt-6 max-w-md text-lg text-slate-700">Devis gratuit sous 24 h. Basé à Abidjan, j'interviens dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
+            <p className="mt-6 max-w-md text-lg text-slate-700">Réponse sous 24 h. Basé à Abidjan, j'interviens dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
             <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className={`${PILL_DARK} mt-8`}>Écrire sur WhatsApp</a>
           </div>
           <div><ContactForm /></div>

@@ -35,7 +35,7 @@ export default function Page() {
             <li>Flux produits Google Merchant Center, selon l'éligibilité de votre pays</li>
             <li>Développement de logiciels sur mesure pour automatiser votre activité</li>
           </ul>
-          <p><Link href="/tarifs">Voir les formules</Link> ou <Link href="/contact">demander un devis gratuit</Link>.</p>
+          <p><Link href="/tarifs">Voir les formules</Link> ou <Link href="/contact">demander un devis</Link>.</p>
         </div>
         <ul className="grid gap-4 sm:grid-cols-2">
           {VALUES.map(([t, d], i) => (
@@ -49,7 +49,7 @@ export default function Page() {
       </section>
       <section className="bg-sand px-4 py-16 text-center">
         <h2 className="mx-auto max-w-2xl text-3xl font-normal text-ink">Un premier échange pour voir si je peux vous aider</h2>
-        <Link href="/contact" className={`${PILL_DARK} mt-8`}>Demander un audit gratuit</Link>
+        <Link href="/contact" className={`${PILL_DARK} mt-8`}>Demander un devis</Link>
       </section>
     </>
   );

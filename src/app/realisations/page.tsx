@@ -34,8 +34,8 @@ export default function Page() {
         </ul>
         <div className="mt-14 rounded-xl bg-ink p-10 text-white">
           <h2 className="text-3xl font-light">Votre projet pourrait être le prochain</h2>
-          <p className="mt-3 max-w-2xl text-slate-300">Je démarre chaque collaboration par un audit gratuit de votre visibilité actuelle.</p>
-          <Link href="/contact" className="mt-6 inline-flex rounded-full bg-white px-7 py-3.5 text-sm font-medium text-ink">Demander un audit gratuit</Link>
+          <p className="mt-3 max-w-2xl text-slate-300">Je démarre chaque collaboration par un audit de votre visibilité actuelle.</p>
+          <Link href="/contact" className="mt-6 inline-flex rounded-full bg-white px-7 py-3.5 text-sm font-medium text-ink">Demander un devis</Link>
         </div>
         <p className="mt-6 text-sm text-slate-500">Voir aussi : <Link href="/tarifs" className="underline">les formules</Link> · <Link href="/blog" className="underline">le blog</Link></p>
       </section>

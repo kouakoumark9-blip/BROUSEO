@@ -7,12 +7,12 @@ import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: { absolute: "Tarifs et formules SEO | Brou SEO" },
-  description: "Formules SEO, fiche Google Maps et site web sur devis : audit gratuit, prix adapté à votre secteur et paiement par Mobile Money.",
+  description: "Formules SEO, fiche Google Maps et site web sur devis : prix adapté à votre secteur et paiement par Mobile Money.",
   alternates: { canonical: "/tarifs" },
 };
 
 const PLANS = [
-  { name: "Audit & fiche Google", tag: "Pour démarrer", items: ["Audit gratuit de votre visibilité", "Création ou optimisation de la fiche Google Business Profile", "Plan d'action priorisé", "Prise en main de la collecte d'avis"] },
+  { name: "Audit & fiche Google", tag: "Pour démarrer", items: ["Audit de votre visibilité", "Création ou optimisation de la fiche Google Business Profile", "Plan d'action priorisé", "Prise en main de la collecte d'avis"] },
   { name: "SEO local mensuel", tag: "Le plus demandé", items: ["Optimisation continue du site et de la fiche Maps", "Contenus et pages locales", "Suivi Search Console et rapport mensuel", "Points réguliers par WhatsApp ou visio"] },
   { name: "Site & boutique", tag: "Pour vendre en ligne", items: ["Site vitrine ou boutique rapide sur mobile", "Paiement Mobile Money et WhatsApp", "Flux Google Merchant Center selon éligibilité", "Formation à la mise à jour du contenu"] },
 ];
@@ -22,7 +22,7 @@ export default function Page() {
     <>
       <Crumbs items={[{ name: "Tarifs", path: "/tarifs" }]} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: PLANS.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name })) }} />
-      <PageHero crumb="Tarifs" title="Des formules claires, un devis sur mesure" intro="Le prix dépend de votre secteur, de la concurrence et de vos objectifs. Chaque projet commence par un audit gratuit, puis je vous remets un devis détaillé, sans engagement." />
+      <PageHero crumb="Tarifs" title="Des formules claires, un devis sur mesure" intro="Le prix dépend de votre secteur, de la concurrence et de vos objectifs. Chaque projet commence par un échange pour cadrer vos besoins, puis je vous remets un devis détaillé." />
       <section className="mx-auto max-w-7xl px-4 py-16">
         <ul className="grid gap-6 lg:grid-cols-3">
           {PLANS.map((p, i) => (
@@ -42,7 +42,7 @@ export default function Page() {
           <div><h3 className="text-lg font-medium text-ink">Paiement</h3><p className="mt-2 text-sm">Orange Money, MTN Money, Moov Money, Wave ou virement, avec acompte à la commande et facturation claire.</p></div>
           <div><h3 className="text-lg font-medium text-ink">Sans engagement caché</h3><p className="mt-2 text-sm">Le devis détaille ce qui est inclus. Je ne promets pas de position garantie sur Google : je m'engage sur la méthode et le suivi.</p></div>
         </div>
-        <div className="mt-12 flex flex-wrap gap-3"><Link href="/contact" className={PILL_DARK}>Demander un audit gratuit</Link><Link href="/realisations" className={PILL_LINE}>Voir des exemples de démarche</Link></div>
+        <div className="mt-12 flex flex-wrap gap-3"><Link href="/contact" className={PILL_DARK}>Demander un devis</Link><Link href="/realisations" className={PILL_LINE}>Voir des exemples de démarche</Link></div>
       </section>
     </>
   );

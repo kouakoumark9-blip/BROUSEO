@@ -3,7 +3,7 @@ export const HOME_FAQ = [
   { q: "Travaillez-vous en dehors d'Abidjan ?", a: "Oui, nous accompagnons des entreprises dans toute la Côte d'Ivoire et dans 10 pays d'Afrique de l'Ouest, à distance ou sur place." },
   { q: "Mon site sera-t-il rapide sur mobile avec une connexion lente ?", a: "Oui. Nous concevons des sites légers, mobile first, optimisés pour les Core Web Vitals et les réseaux 3G/4G." },
   { q: "Puis-je payer par Mobile Money ?", a: "Oui, Orange Money, MTN MoMo, Wave et virement sont acceptés." },
-  { q: "Proposez-vous un devis gratuit ?", a: "Oui, le devis et le premier audit de visibilité sont gratuits et sans engagement." },
+  { q: "Comment obtenir un devis ?", a: "Écrivez-moi via le formulaire ou WhatsApp : je réponds sous 24 h ouvrées avec un devis détaillé, adapté à votre projet." },
 ];
 export function FAQ() {
   return (

@@ -55,7 +55,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
               {p.intro.map((t) => <p key={t.slice(0, 30)}>{t}</p>)}
             </div>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Link href="/contact" className={PILL_DARK}>Demander un devis gratuit</Link>
+              <Link href="/contact" className={PILL_DARK}>Demander un devis</Link>
               <a href={whatsappLink(msg)} className={PILL_LINE}>WhatsApp</a>
             </div>
           </div>
@@ -70,8 +70,8 @@ export function PlaceTemplate({ p }: { p: Place }) {
         ["Qui ?", "Brou SEO, consultant SEO freelance basé à Abidjan"],
         ["Pour qui ?", `Entreprises, commerces et boutiques en ligne ${p.inName}`],
         ["Quoi ?", "Référencement Google, fiche Google Maps, site web rapide, Search Console et Merchant Center"],
-        ["Comment ?", "Audit gratuit, plan d'action, mise en œuvre puis suivi mensuel des résultats"],
-        ["Délai de réponse", "Sous 24 h ouvrées, devis gratuit et sans engagement"],
+        ["Comment ?", "Audit, plan d'action, mise en œuvre puis suivi mensuel des résultats"],
+        ["Délai de réponse", "Sous 24 h ouvrées, devis détaillé"],
         ["Intervention", `${p.inName}, à distance ou sur place selon le projet`],
       ]} />
 
@@ -79,7 +79,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
       <section className="mx-auto max-w-7xl px-4 py-20">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes 6 services {p.inName}</h2>
-          <Link href="/contact" className={PILL_LINE}>Consultation gratuite</Link>
+          <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
         </div>
         <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
@@ -179,8 +179,8 @@ export function PlaceTemplate({ p }: { p: Place }) {
       <section className="bg-sage px-4 py-20">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
           <div className="self-center">
-            <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">Demandez votre devis gratuit {p.inName}</h2>
-            <p className="mt-6 max-w-md text-lg text-slate-800">Réponse sous 24 h, audit de visibilité offert et sans engagement.</p>
+            <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">Demandez votre devis {p.inName}</h2>
+            <p className="mt-6 max-w-md text-lg text-slate-800">Réponse sous 24 h, devis détaillé adapté à votre projet.</p>
             <a href={whatsappLink(msg)} className={`${PILL_DARK} mt-8`}>Écrire sur WhatsApp</a>
           </div>
           <div><ContactForm /></div>

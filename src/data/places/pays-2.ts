@@ -1,6 +1,6 @@
 import { mk } from "./build";
 
-const END = "Devis gratuit, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
+const END = "Devis sur mesure, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
 const J = "Je suis Brou, consultant SEO freelance basé en Côte d'Ivoire. Je travaille entièrement à distance avec des entreprises";
 
 export const ghana = mk({
