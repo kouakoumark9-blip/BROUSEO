@@ -1,0 +1,130 @@
+import { mk } from "./build";
+
+export const yamoussoukro = mk({
+  slug: "yamoussoukro", name: "Yamoussoukro", inName: "à Yamoussoukro",
+  intro: [
+    "Yamoussoukro, capitale politique de la Côte d'Ivoire, est connue pour sa basilique Notre-Dame de la Paix, ses institutions, ses grandes avenues et ses établissements d'enseignement supérieur. C'est une ville administrative et étudiante où une partie importante de la clientèle cherche des services précis sur Google avant de se déplacer.",
+    "Je suis Brou, consultant SEO freelance basé à Abidjan. J'aide les hôtels, restaurants, écoles, cabinets et commerces de Yamoussoukro à gagner en visibilité locale : fiche Google Maps, site rapide sur mobile et pages pensées pour les recherches de la ville.",
+    "Vous gardez un interlocuteur unique, un devis gratuit et un suivi mensuel simple, par appel, WhatsApp ou rencontre sur place si nécessaire.",
+  ],
+  economy: "L'économie de Yamoussoukro repose sur l'administration, l'hôtellerie et les congrès, les écoles et instituts (dont l'INP-HB), le commerce et l'agriculture environnante, notamment le cacao, le café et l'hévéa. Les visiteurs de la basilique et les événements officiels soutiennent la restauration et l'hébergement.",
+  search: "Les internautes de la ville cherchent surtout sur téléphone : « hôtel Yamoussoukro », « restaurant Habitat », « école d'ingénieurs Yamoussoukro ». Les visiteurs d'Abidjan comparent aussi avant de venir pour une réunion ou un séjour. Les avis, les photos et un numéro WhatsApp visible font la décision.",
+  sectors: [
+    ["Hôtellerie et événementiel", "Hôtels, résidences et salles de séminaire : pages dédiées aux congrès, aux groupes et aux séjours courts."],
+    ["Enseignement supérieur", "Écoles, instituts et centres de formation : pages par filière et formulaire d'inscription simple."],
+    ["Restauration", "Restaurants, maquis et traiteurs : fiche Maps complète et menu consultable sur mobile."],
+    ["Commerce et services", "Boutiques, agences et prestataires : visibilité sur « métier + quartier »."],
+    ["Agriculture et négoce", "Coopératives et négociants de cacao ou de café : présentation claire pour les acheteurs."],
+  ],
+  services: [
+    "Référencement Google : vous positionner sur « métier + Yamoussoukro » et sur les requêtes liées à la basilique et aux événements.",
+    "Création de site web : site léger pour hôtels, écoles et commerces, avec WhatsApp et paiement mobile.",
+    "Développement de logiciels : gestion de réservations, d'inscriptions ou de stocks adaptée à la taille de votre structure.",
+    "Google Business Profile : fiche vérifiée pour apparaître sur Maps près de l'Habitat, du Quartier Millionnaire ou de la basilique.",
+    "Google Search Console : suivi des requêtes locales et correction des pages mal indexées.",
+    "Google Merchant Center : vos produits visibles dans Google selon l'éligibilité du pays.",
+  ],
+  why: [
+    ["Une ville de visiteurs", "Participants aux événements, familles et étudiants cherchent hébergement et restauration en ligne avant d'arriver."],
+    ["Une concurrence encore faible", "Beaucoup d'acteurs locaux ont une fiche incomplète : un profil soigné prend vite l'avantage."],
+    ["Une clientèle d'institutions", "Entreprises et administrations choisissent des prestataires visibles et crédibles en ligne."],
+  ],
+  figures: [["Capitale", "politique de la Côte d'Ivoire"], ["Basilique", "site visité toute l'année"], ["Étudiants", "clientèle jeune et connectée"]],
+  dTitle: "Quartiers de Yamoussoukro desservis", districts: ["Habitat", "Quartier Millionnaire", "Dioulakro", "N'Zuessy", "Kokrenou", "Assabou", "Morofè"],
+  dText: "J'accompagne les entreprises de tous les quartiers de Yamoussoukro, à distance ou avec déplacement ponctuel depuis Abidjan.",
+  cs: { t: "Exemple : un hôtel proche du centre", c: "Un hôtel qui remplit surtout lors des événements officiels et dépend des plateformes de réservation.", a: ["Fiche Google Maps complétée avec photos et services", "Page dédiée aux séminaires et groupes", "Réservation directe par WhatsApp", "Collecte régulière d'avis"], g: "Objectif visé : apparaître dans le top 3 pour « hôtel Yamoussoukro » et recevoir plus de demandes directes." },
+  faq: [
+    ["Pouvez-vous travailler pour Yamoussoukro depuis Abidjan ?", "Oui, tout se fait à distance, avec des déplacements possibles pour les projets importants."],
+    ["Le SEO local convient-il à un hôtel ?", "Oui, c'est l'un des secteurs qui profitent le plus de Google Maps et des avis."],
+    ["Combien de temps avant de voir des résultats ?", "Comptez 2 à 4 mois pour une fiche Maps, plus pour des requêtes très concurrentielles."],
+    ["Faut-il un site si j'ai une fiche Google ?", "Un site renforce la crédibilité, présente vos offres et capte des demandes que Maps seul ne couvre pas."],
+    ["Quels moyens de paiement acceptez-vous ?", "Orange Money, MTN Money, Wave et virement."],
+  ],
+  nearby: ["bouake", "dimbokro", "abidjan"],
+});
+
+export const sanPedro = mk({
+  slug: "san-pedro", name: "San-Pédro", inName: "à San-Pédro",
+  intro: [
+    "San-Pédro est le grand port de la façade ouest de la Côte d'Ivoire et l'un des principaux points d'exportation du cacao dans le monde. La ville combine activité portuaire, industrie, pêche, tourisme balnéaire et une population jeune en forte croissance.",
+    "Je suis Brou, consultant SEO freelance basé à Abidjan. J'accompagne les entreprises, hôtels, restaurants, transitaires et commerces de San-Pédro pour apparaître sur Google quand un client, un voyageur ou un partenaire cherche leurs services.",
+    "Vous bénéficiez d'un devis gratuit, d'un plan clair et d'un suivi mensuel, avec échanges par WhatsApp.",
+  ],
+  economy: "Le port autonome, les usines de transformation du cacao et du caoutchouc, la pêche et la logistique structurent l'économie. Le tourisme de plage, avec Monogaga et Grand-Béréby à proximité, anime l'hôtellerie et la restauration. L'arrivée de nombreux travailleurs et cadres soutient l'immobilier et les services.",
+  search: "Les recherches mêlent besoins professionnels (« transitaire San-Pédro », « location de véhicule ») et besoins du quotidien (« restaurant Bardot », « pharmacie de garde »). Sur mobile, les résultats avec avis et photos reçoivent le plus de clics, et WhatsApp est le canal de contact principal.",
+  sectors: [
+    ["Port, logistique et transit", "Transitaires, transporteurs et prestataires portuaires : pages de services précises pour des clients professionnels."],
+    ["Hôtellerie et tourisme", "Hôtels, résidences et activités balnéaires : séjours, photos et avis pour la clientèle d'Abidjan et de l'étranger."],
+    ["Restauration", "Restaurants de poisson, bars et traiteurs : fiche Maps soignée."],
+    ["Immobilier", "Agences et promoteurs : annonces par quartier et visites par WhatsApp."],
+    ["Commerce", "Boutiques, matériaux et équipements pour la population et les entreprises."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + San-Pédro » pour les professionnels du port comme pour les particuliers.",
+    "Création de site web : site clair pour transitaires, hôtels et commerces, avec contact WhatsApp.",
+    "Développement de logiciels : suivi de dossiers, de stocks, de flotte ou de réservations sur mesure.",
+    "Google Business Profile : fiche Maps pour apparaître près du port, de Bardot ou du centre-ville.",
+    "Google Search Console : mesure des requêtes locales et priorités d'amélioration chaque mois.",
+    "Google Merchant Center : flux produits pour vos articles, selon l'éligibilité du marché.",
+  ],
+  why: [
+    ["Un pôle économique en croissance", "Les entreprises qui s'installent cherchent des prestataires locaux en ligne."],
+    ["Un tourisme saisonnier", "Les séjours se décident en ligne : une fiche à jour et des avis récents font la différence."],
+    ["Peu de concurrents bien référencés", "Un travail sérieux place rapidement une entreprise devant des fiches négligées."],
+  ],
+  figures: [["Port", "second port du pays"], ["Cacao", "principale filière exportée"], ["Littoral", "tourisme et pêche"]],
+  dTitle: "Quartiers de San-Pédro desservis", districts: ["Bardot", "Séwéké", "Poro", "Zimbabwe", "Cité", "Balmer", "Lac"],
+  dText: "J'accompagne les entreprises de San-Pédro et de la région Bas-Sassandra, à distance, avec visioconférence et WhatsApp.",
+  cs: { t: "Exemple : un transitaire du port", c: "Une société de transit peu visible en ligne, dont les clients arrivent surtout par recommandation.", a: ["Site présentant chaque service (import, export, dédouanement)", "Fiche Maps vérifiée avec zone de service", "Pages dédiées au cacao et au bois", "Formulaire de devis simple"], g: "Objectif visé : être trouvé sur « transitaire San-Pédro » et recevoir des demandes de devis qualifiées." },
+  faq: [
+    ["Mon entreprise est au port : le SEO local m'est-il utile ?", "Oui, car vos clients cherchent souvent un prestataire local avant de contacter un partenaire."],
+    ["Pouvez-vous optimiser un hôtel de plage ?", "Oui : fiche Maps, pages de séjour, photos et avis sont au cœur du travail."],
+    ["Intervenez-vous sur place ?", "Surtout à distance ; un déplacement est possible pour les projets importants."],
+    ["Quel délai pour apparaître sur Google ?", "Entre 2 et 4 mois pour une fiche Maps, 4 à 8 pour des requêtes plus disputées."],
+    ["Comment payer ?", "Orange Money, MTN Money, Wave ou virement."],
+  ],
+  nearby: ["soubre", "daloa", "gagnoa"],
+});
+
+export const korhogo = mk({
+  slug: "korhogo", name: "Korhogo", inName: "à Korhogo",
+  intro: [
+    "Korhogo est la grande ville du Nord de la Côte d'Ivoire, au cœur du pays sénoufo, réputée pour son artisanat, ses tissus peints, sa cathédrale et un marché très animé. Capitale économique du Poro, elle profite de la culture du coton, de l'anacarde et d'un commerce tourné vers le Mali et le Burkina Faso.",
+    "Je suis Brou, consultant SEO freelance. J'aide les commerçants, artisans, hôtels, négociants et prestataires de Korhogo à devenir visibles sur Google et à recevoir plus de demandes de clients locaux et étrangers.",
+    "Devis gratuit, plan d'action simple et suivi mensuel avec échanges par WhatsApp.",
+  ],
+  economy: "L'économie de Korhogo repose sur l'agriculture (coton, noix de cajou, mangue), la transformation, l'artisanat et le commerce de transit vers les pays voisins. La ville accueille aussi des organisations, des écoles et des structures de santé qui servent tout le Nord.",
+  search: "Les recherches sont de plus en plus mobiles, en français avec quelques mots locaux : « hôtel Korhogo », « acheteur anacarde », « pagne sénoufo ». Les acheteurs d'Abidjan et de l'étranger passent par Google pour trouver artisans et fournisseurs fiables.",
+  sectors: [
+    ["Anacarde et agro-industrie", "Exportateurs, usines et coopératives : pages produits et conditions pour les acheteurs internationaux."],
+    ["Artisanat", "Tissus, sculptures et cuir : vitrine en ligne pour toucher touristes et diaspora."],
+    ["Hôtellerie et restauration", "Hôtels, résidences et maquis : fiche Maps et avis."],
+    ["Santé et éducation", "Cliniques, pharmacies et écoles : informations pratiques en première page."],
+    ["Commerce et transport", "Boutiques, quincailleries et transporteurs vers le Mali et le Burkina."],
+  ],
+  services: [
+    "Référencement Google : vous placer sur « métier + Korhogo » et sur les requêtes liées à l'anacarde et à l'artisanat.",
+    "Création de site web : site léger, rapide même avec une connexion moyenne, avec WhatsApp et paiement mobile.",
+    "Développement de logiciels : gestion de stocks, de collecte ou de livraisons pour négociants et coopératives.",
+    "Google Business Profile : fiche vérifiée pour apparaître sur Maps au centre, au marché et dans les quartiers.",
+    "Google Search Console : suivi des requêtes et correction des pages non indexées.",
+    "Google Merchant Center : produits d'artisanat ou de boutique visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché régional", "Korhogo sert tout le Nord et les pays voisins : une bonne visibilité attire des clients au-delà de la ville."],
+    ["Des acheteurs qui cherchent à distance", "Négociants et touristes vérifient en ligne avant de se déplacer."],
+    ["Un artisanat à valoriser", "Les tissus et sculptures trouvent un public mondial quand ils sont bien présentés."],
+  ],
+  figures: [["Nord", "capitale économique du Poro"], ["Anacarde", "filière en plein essor"], ["Sénoufo", "artisanat reconnu"]],
+  dTitle: "Quartiers de Korhogo desservis", districts: ["Koko", "Soba", "Petit Paris", "Haoussabougou", "Sinistré", "Tchélékaha", "Résidentiel"],
+  dText: "J'accompagne les entreprises de Korhogo et des villes voisines, à distance, avec visioconférence et WhatsApp.",
+  cs: { t: "Exemple : un exportateur d'anacarde", c: "Une entreprise de transformation sans site, qui trouve ses clients uniquement par relations personnelles.", a: ["Site en français et en anglais avec fiches produits", "Pages sur la qualité, la traçabilité et les volumes", "Fiche Maps vérifiée", "Formulaire de demande d'échantillons"], g: "Objectif visé : être trouvé par des acheteurs étrangers sur « cashew Côte d'Ivoire » et « anacarde Korhogo »." },
+  faq: [
+    ["Mon activité est agricole : le SEO m'aide-t-il ?", "Oui, les acheteurs et partenaires vérifient vos produits en ligne avant tout contact."],
+    ["Faites-vous des sites en anglais ?", "Oui, pour les acheteurs étrangers, avec les balises de langue adaptées."],
+    ["Mon réseau internet est lent, est-ce un problème ?", "Je crée des sites légers qui chargent vite même avec une connexion moyenne."],
+    ["Pouvez-vous vendre mon artisanat en ligne ?", "Oui, avec une boutique simple, paiement mobile et fiches produits soignées."],
+    ["Combien coûte l'accompagnement ?", "Le devis est gratuit et dépend de vos objectifs."],
+  ],
+  nearby: ["ferkessedougou", "odienne", "seguela"],
+});

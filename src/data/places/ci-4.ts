@@ -1,0 +1,173 @@
+import { mk } from "./build";
+
+export const grandBassam = mk({
+  slug: "grand-bassam", name: "Grand-Bassam", inName: "à Grand-Bassam",
+  intro: [
+    "Grand-Bassam, première capitale coloniale de la Côte d'Ivoire et site classé au patrimoine mondial de l'UNESCO, est la grande destination balnéaire proche d'Abidjan. Son quartier colonial France, ses musées, ses plages et ses hôtels attirent chaque week-end des milliers de visiteurs.",
+    "Je suis Brou, consultant SEO freelance. J'aide les hôtels, restaurants, guides, artisans et commerces de Grand-Bassam à apparaître sur Google quand un visiteur prépare sa sortie ou son séjour.",
+    "Devis gratuit, plan clair et suivi mensuel avec WhatsApp.",
+  ],
+  economy: "Le tourisme culturel et balnéaire est le moteur : hôtels, restaurants de poisson, artisanat, musées et événements comme l'Abissa. La pêche, le commerce et la proximité d'Abidjan complètent l'activité. Beaucoup d'Abidjanais viennent pour la journée ou le week-end.",
+  search: "Les visiteurs cherchent « restaurant Grand-Bassam », « hôtel plage Bassam », « visite quartier France », « que faire à Bassam ». Photos, avis et horaires à jour sont déterminants, de même qu'un numéro WhatsApp pour réserver.",
+  sectors: [
+    ["Hôtellerie et plage", "Hôtels, résidences et clubs de plage : pages de séjour, tarifs et réservation."],
+    ["Restauration", "Restaurants de poisson et de cuisine locale : menu et avis en avant."],
+    ["Patrimoine et visites", "Guides, musées et circuits dans le quartier colonial."],
+    ["Artisanat", "Boutiques d'art et souvenirs : catalogue en ligne et vente à distance."],
+    ["Événementiel", "Salles, mariages et séminaires en bord de mer."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « que faire à Bassam » et « hôtel Grand-Bassam ».",
+    "Création de site web : site visuel avec galerie, réservation et WhatsApp.",
+    "Développement de logiciels : réservation de chambres, de tables ou de visites.",
+    "Google Business Profile : fiche Maps avec photos et avis pour la clientèle d'Abidjan.",
+    "Google Search Console : suivi des requêtes touristiques.",
+    "Google Merchant Center : artisanat et produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un site classé UNESCO", "Le nom Grand-Bassam attire beaucoup de recherches, qu'il faut convertir en réservations."],
+    ["Une clientèle abidjanaise de week-end", "Elle décide à la dernière minute sur son téléphone."],
+    ["Une saisonnalité marquée", "Un site et une fiche à jour captent les pics de fréquentation."],
+  ],
+  figures: [["UNESCO", "patrimoine mondial"], ["Abidjan", "à environ 40 km"], ["Plages", "clientèle de week-end"]],
+  dTitle: "Zones de Grand-Bassam desservies", districts: ["Quartier France", "Impérial", "Mondoukou", "Azuretti", "Phare", "Moossou", "Vitré"],
+  dText: "J'accompagne les entreprises de Grand-Bassam et de la côte est, à distance ou avec rendez-vous depuis Abidjan.",
+  cs: { t: "Exemple : un restaurant de poisson en bord de mer", c: "Un restaurant bien noté mais invisible hors des habitués.", a: ["Fiche Maps complète avec menu et photos", "Page web du menu et des événements", "Réservation par WhatsApp", "Collecte d'avis sur place"], g: "Objectif visé : apparaître en tête sur « restaurant Grand-Bassam » le week-end." },
+  faq: [
+    ["Comment attirer plus de visiteurs d'Abidjan ?", "Par une fiche Maps soignée, des photos récentes et des avis, qui comptent beaucoup pour une sortie."],
+    ["Puis-je recevoir des réservations ?", "Oui, par WhatsApp ou formulaire sur votre site."],
+    ["Quel délai pour des résultats ?", "2 à 4 mois pour la fiche Maps."],
+    ["Intervenez-vous sur place ?", "Oui, un rendez-vous depuis Abidjan est facile."],
+    ["Quel paiement ?", "Orange Money, MTN Money, Wave ou virement."],
+  ],
+  nearby: ["abidjan", "abengourou", "dabou"],
+});
+
+export const dimbokro = mk({
+  slug: "dimbokro", name: "Dimbokro", inName: "à Dimbokro",
+  intro: [
+    "Dimbokro, chef-lieu du N'Zi, est une ville du centre de la Côte d'Ivoire sur l'axe Abidjan-Bouaké, connue pour ses plantations, son marché et son histoire ferroviaire. Elle sert de relais commercial à toute une région entre Yamoussoukro, Bouaké et Abengourou.",
+    "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Dimbokro à apparaître sur Google avec une fiche Maps soignée, un site rapide et des contenus pensés pour la zone.",
+    "Devis gratuit et suivi mensuel simple par WhatsApp.",
+  ],
+  economy: "L'agriculture (cacao, café, igname, riz), le commerce et le transport soutiennent la ville. La proximité de grandes agglomérations entraîne un flux de passage. Les services de santé, d'éducation et de finance desservent les villages environnants.",
+  search: "Les recherches sont locales et pratiques : « pharmacie Dimbokro », « hôtel Dimbokro », « transport Dimbokro Bouaké ». Le mobile domine, avec un grand poids de la recommandation et des avis.",
+  sectors: [
+    ["Agriculture et négoce", "Producteurs, coopératives et négociants."],
+    ["Transport", "Compagnies de bus et taxis intervilles."],
+    ["Commerce de proximité", "Boutiques, quincailleries et marchés."],
+    ["Hébergement et restauration", "Hôtels, maquis et haltes routières."],
+    ["Santé et éducation", "Pharmacies, cliniques et écoles."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Dimbokro » et sur les recherches de passage.",
+    "Création de site web : site léger avec WhatsApp et itinéraire.",
+    "Développement de logiciels : stocks, caisses et livraisons.",
+    "Google Business Profile : fiche Maps utile aux habitants et aux voyageurs.",
+    "Google Search Console : suivi mensuel des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un axe très fréquenté", "Beaucoup de voyageurs cherchent une halte ou un service en route."],
+    ["Un commerce de proximité fort", "Les clients comparent avant de se déplacer, même en ville moyenne."],
+    ["Peu de présence en ligne", "Une fiche complète est un avantage immédiat."],
+  ],
+  figures: [["N'Zi", "région du centre"], ["Axe Abidjan-Bouaké", "trafic soutenu"], ["Marché", "relais régional"]],
+  dTitle: "Quartiers de Dimbokro desservis", districts: ["Dioulabougou", "Gare", "Résidentiel", "Kouamé N'Guessan", "Marché", "Lycée"],
+  dText: "J'accompagne les entreprises de Dimbokro et du N'Zi, à distance, avec visioconférence et WhatsApp.",
+  cs: { t: "Exemple : une pharmacie et un petit commerce", c: "Un commerce de proximité qui souhaite être trouvé par les nouveaux habitants.", a: ["Fiche Maps vérifiée avec horaires et gardes", "Page de présentation et de services", "Contact par WhatsApp", "Collecte d'avis"], g: "Objectif visé : apparaître sur « pharmacie Dimbokro » et pour les gardes." },
+  faq: [
+    ["Un petit commerce a-t-il besoin de SEO ?", "Oui, Maps est souvent le premier réflexe pour trouver un service."],
+    ["Puis-je afficher mes horaires de garde ?", "Oui, la fiche Maps le permet."],
+    ["Quel délai pour des résultats ?", "2 à 4 mois pour Maps."],
+    ["Travaillez-vous à distance ?", "Oui, entièrement."],
+    ["Quel paiement ?", "Orange Money, MTN Money, Wave ou virement."],
+  ],
+  nearby: ["yamoussoukro", "bouake", "abengourou"],
+});
+
+export const agboville = mk({
+  slug: "agboville", name: "Agboville", inName: "à Agboville",
+  intro: [
+    "Agboville, chef-lieu de l'Agnéby-Tiassa, est une ville dynamique à environ 80 km d'Abidjan, sur l'axe du Nord. Elle bénéficie de l'attractivité de la capitale économique tout en gardant un commerce local fort, des plantations et de nombreux travailleurs qui y résident.",
+    "Je suis Brou, consultant SEO freelance. J'aide les entreprises d'Agboville à apparaître sur Google : fiche Maps, site rapide et contenus adaptés aux recherches locales.",
+    "Devis gratuit, suivi mensuel et WhatsApp.",
+  ],
+  economy: "L'agriculture (cacao, hévéa, banane plantain), l'agro-industrie, le commerce et les services animent la ville. Sa proximité d'Abidjan attire des actifs et des commerces, et soutient l'immobilier et le transport quotidien.",
+  search: "On cherche « agence immobilière Agboville », « pharmacie Agboville », « hôtel Agboville », « terrain à vendre Agboville ». Les Abidjanais cherchent aussi des terrains et des logements, souvent depuis leur téléphone.",
+  sectors: [
+    ["Immobilier et terrains", "Agences et promoteurs : annonces, photos et contact WhatsApp."],
+    ["Agriculture et agro-industrie", "Producteurs, transformateurs et négociants."],
+    ["Commerce et services", "Boutiques, banques de proximité et prestataires."],
+    ["Transport", "Gares et compagnies vers Abidjan."],
+    ["Santé et éducation", "Pharmacies, cliniques et écoles."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Agboville » et sur l'immobilier local.",
+    "Création de site web : site avec annonces et contact WhatsApp.",
+    "Développement de logiciels : gestion d'annonces, de stocks et de ventes.",
+    "Google Business Profile : fiche Maps pour apparaître au centre et dans les quartiers.",
+    "Google Search Console : suivi mensuel des recherches.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché immobilier en croissance", "Les acheteurs d'Abidjan cherchent des terrains en périphérie en ligne."],
+    ["Une ville-relais", "Habitants et travailleurs cherchent des services de proximité."],
+    ["Une concurrence modérée", "Un site et une fiche bien tenus se distinguent vite."],
+  ],
+  figures: [["Agnéby-Tiassa", "région proche d'Abidjan"], ["Immobilier", "demande en hausse"], ["Axe Nord", "forte circulation"]],
+  dTitle: "Quartiers d'Agboville desservis", districts: ["Azaguié", "Aboudé", "Résidentiel", "Dioulabougou", "Gare", "Marché"],
+  dText: "J'accompagne les entreprises d'Agboville et de la région, à distance ou avec rendez-vous depuis Abidjan.",
+  cs: { t: "Exemple : une agence immobilière locale", c: "Une agence qui diffuse ses annonces surtout sur les réseaux sociaux.", a: ["Site avec fiches de terrains et maisons", "Fiche Maps vérifiée", "Pages par quartier", "Contact par WhatsApp"], g: "Objectif visé : apparaître sur « terrain à vendre Agboville » et « agence immobilière Agboville »." },
+  faq: [
+    ["Puis-je promouvoir mes terrains en ligne ?", "Oui, avec un site structuré et des fiches détaillées."],
+    ["Les Abidjanais peuvent-ils vous trouver ?", "Oui, en ciblant les recherches de la capitale et celles de la zone."],
+    ["Quel délai pour des résultats ?", "2 à 4 mois pour Maps, plus pour l'immobilier."],
+    ["Pouvez-vous gérer plusieurs agences ?", "Oui."],
+    ["Quel paiement ?", "Orange Money, MTN Money, Wave ou virement."],
+  ],
+  nearby: ["abidjan", "dabou", "divo"],
+});
+
+export const dabou = mk({
+  slug: "dabou", name: "Dabou", inName: "à Dabou",
+  intro: [
+    "Dabou, chef-lieu des Grands-Ponts, est une ville lagunaire à l'ouest d'Abidjan, célèbre pour ses palmeraies, sa pêche et son rôle de porte d'entrée vers Grand-Lahou et Jacqueville. Elle bénéficie de l'élargissement de l'agglomération abidjanaise.",
+    "Je suis Brou, consultant SEO freelance. J'aide les entreprises de Dabou à apparaître sur Google : fiche Maps, site léger et contenus adaptés aux recherches locales.",
+    "Devis gratuit, suivi mensuel et WhatsApp.",
+  ],
+  economy: "Le palmier à huile, le cocotier, la pêche lagunaire, le commerce et l'immobilier font vivre la ville. De nombreux Abidjanais s'y installent, ce qui stimule la construction et les services. Le tourisme lagunaire commence à se développer.",
+  search: "On cherche « terrain Dabou », « restaurant Dabou », « pharmacie Dabou », « hôtel lagune ». Le mobile domine et les visiteurs de week-end comparent photos et avis.",
+  sectors: [
+    ["Immobilier", "Terrains et logements : annonces et contact WhatsApp."],
+    ["Agro-industrie et pêche", "Huile de palme, pêche et transformation."],
+    ["Tourisme lagunaire", "Restaurants et hébergements au bord de l'eau."],
+    ["Commerce et services", "Boutiques et prestataires de proximité."],
+    ["Transport", "Navettes et taxis vers Abidjan."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Dabou » et sur l'immobilier.",
+    "Création de site web : site visuel avec galerie et WhatsApp.",
+    "Développement de logiciels : gestion d'annonces, de stocks et de réservations.",
+    "Google Business Profile : fiche Maps pour être trouvé en ville et au bord de la lagune.",
+    "Google Search Console : suivi des requêtes locales.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché en expansion", "L'arrivée de nouveaux habitants augmente les recherches de services locaux."],
+    ["Un cadre lagunaire attractif", "Restaurants et hébergements captent la clientèle d'Abidjan."],
+    ["Une concurrence modérée", "Des fiches soignées font la différence."],
+  ],
+  figures: [["Grands-Ponts", "région lagunaire"], ["Palmeraies", "filière majeure"], ["Abidjan", "à environ 50 km"]],
+  dTitle: "Quartiers de Dabou desservis", districts: ["Dabou-Ville", "Lopou", "Toupah", "Dioulabougou", "Résidentiel", "Marché"],
+  dText: "J'accompagne les entreprises de Dabou et des Grands-Ponts, à distance ou avec rendez-vous depuis Abidjan.",
+  cs: { t: "Exemple : un restaurant au bord de la lagune", c: "Un restaurant réputé localement mais peu connu des Abidjanais.", a: ["Fiche Maps avec photos de la terrasse", "Menu en ligne", "Réservation par WhatsApp", "Collecte d'avis"], g: "Objectif visé : apparaître sur « restaurant lagune Dabou »." },
+  faq: [
+    ["Puis-je cibler les Abidjanais ?", "Oui, via les recherches « sortie week-end » et « restaurant lagune »."],
+    ["Quel délai pour des résultats ?", "2 à 4 mois pour Maps."],
+    ["Pouvez-vous promouvoir des terrains ?", "Oui, avec un site et des fiches détaillées."],
+    ["Travaillez-vous à distance ?", "Oui, avec rendez-vous possible depuis Abidjan."],
+    ["Quel paiement ?", "Orange Money, MTN Money, Wave ou virement."],
+  ],
+  nearby: ["abidjan", "agboville", "grand-bassam"],
+});

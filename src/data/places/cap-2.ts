@@ -1,0 +1,305 @@
+import { mk } from "./build";
+
+const F = (c: string) => `Je suis Brou, consultant SEO freelance. J'accompagne à distance les entreprises ${c} pour qu'elles apparaissent sur Google quand leurs clients les cherchent.`;
+const END = "Devis gratuit, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
+
+export const lagos = mk({
+  slug: "lagos", name: "Lagos", inName: "à Lagos", kind: "capitale", country: ["nigeria", "Nigeria", "fr-NG"],
+  intro: [
+    "Lagos est la plus grande ville d'Afrique de l'Ouest et la capitale économique du Nigeria, avec plus de vingt millions d'habitants dans son agglomération. Port, finance, divertissement, e-commerce et start-up y créent un marché colossal et très concurrentiel.",
+    F("de Lagos, de Victoria Island à Ikeja, qui visent la clientèle francophone voisine (Bénin, Togo, Niger)"),
+    END,
+  ],
+  economy: "Banques, pétrole et gaz, ports d'Apapa et de Lekki, commerce, divertissement (Nollywood, musique), fintech et e-commerce structurent l'économie. Victoria Island, Ikoyi, Lekki et Ikeja sont les grands pôles d'affaires. Le marché est l'un des plus grands du continent.",
+  search: "Les Lagosiens cherchent en anglais : « restaurant Lekki », « real estate Lagos », « logistics Lagos ». Mon contenu en français s'adresse aux entreprises qui veulent vendre à l'espace francophone (Bénin, Togo, Côte d'Ivoire) ou attirer des partenaires francophones.",
+  sectors: [
+    ["Export vers l'Afrique francophone", "Fournisseurs et fabricants cherchant des revendeurs au Bénin, Togo et Niger."],
+    ["Fintech et services", "Start-up et prestataires cherchant visibilité internationale."],
+    ["Logistique et import", "Transitaires et entrepôts."],
+    ["Hôtellerie et événementiel", "Hôtels et organisateurs."],
+    ["Immobilier", "Agences pour clients étrangers et diaspora."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Lagos » et sur les requêtes francophones.",
+    "Création de site web : site bilingue anglais/français, rapide et sécurisé.",
+    "Développement de logiciels : intégrations, stocks et facturation.",
+    "Google Business Profile : fiche Maps pour apparaître à Lekki, Ikeja ou Victoria Island.",
+    "Google Search Console : suivi des requêtes en anglais et en français.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché de plusieurs dizaines de millions de clients", "Même une petite part représente beaucoup de demandes."],
+    ["Une voie vers la clientèle francophone", "Les voisins béninois et togolais cherchent des fournisseurs lagosiens."],
+    ["Une concurrence très forte", "Il faut une stratégie précise pour se distinguer."],
+  ],
+  figures: [["Plus grande ville", "d'Afrique de l'Ouest"], ["Fintech", "écosystème mondial"], ["Naira", "devise et marché distincts"]],
+  dTitle: "Zones de Lagos desservies", districts: ["Victoria Island", "Ikoyi", "Lekki", "Ikeja", "Surulere", "Yaba", "Apapa", "Ajah"],
+  dText: "J'accompagne les entreprises de Lagos, entièrement à distance.",
+  cs: { t: "Exemple : un fabricant qui cherche des revendeurs francophones", c: "Un fabricant de Lagos qui exporte peu vers le Bénin et le Togo.", a: ["Site bilingue avec catalogue", "Pages en français par pays cible", "Fiche Maps vérifiée", "Formulaire pour revendeurs"], g: "Objectif visé : apparaître sur « fournisseur Nigeria Bénin » en français." },
+  faq: [
+    ["Mon site est en anglais, pouvez-vous l'adapter au français ?", "Oui, avec des balises hreflang adaptées."],
+    ["Pouvez-vous cibler le Bénin ou le Togo ?", "Oui, avec des pages dédiées."],
+    ["Quels paiements ?", "Virement, ou paiement mobile selon l'option."],
+    ["Quel délai ?", "3 à 6 mois pour des requêtes très concurrentielles."],
+    ["Travaillez-vous à distance ?", "Oui, entièrement."],
+  ],
+  nearby: ["nigeria", "cotonou", "accra"],
+});
+
+export const nouakchott = mk({
+  slug: "nouakchott", name: "Nouakchott", inName: "à Nouakchott", kind: "capitale", country: ["mauritanie", "Mauritanie", "fr-MR"],
+  intro: [
+    "Nouakchott, capitale de la Mauritanie, s'étend entre le désert et l'océan Atlantique, avec un port, un marché très actif et une population jeune et connectée. La ville fait la jonction entre le Maghreb et l'Afrique subsaharienne.",
+    F("de Nouakchott, de Tevragh Zeina à Ksar"),
+    END,
+  ],
+  economy: "Pêche, port de l'Amitié, commerce, administrations, mines (fer, or) et services financiers animent l'économie. L'hôtellerie, la restauration et les ONG s'y développent. Le français et l'arabe cohabitent dans l'affichage commercial.",
+  search: "On cherche « hôtel Nouakchott », « restaurant Tevragh Zeina », « agence immobilière Nouakchott » en français et en arabe. Le mobile domine, et Bankily, Masrvi et Sedad sont des moyens de paiement courants.",
+  sectors: [
+    ["Pêche et port", "Exportateurs, transformateurs et logisticiens."],
+    ["Commerce et import", "Grossistes et détaillants."],
+    ["Hôtellerie et restauration", "Hôtels, restaurants et traiteurs."],
+    ["Immobilier", "Agences et promoteurs."],
+    ["ONG et services", "Consultants et prestataires."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Nouakchott » en français, avec conseils pour l'arabe.",
+    "Création de site web : site léger, bilingue si besoin.",
+    "Développement de logiciels : stocks, ventes et facturation.",
+    "Google Business Profile : fiche Maps pour apparaître à Tevragh Zeina, Ksar ou Arafat.",
+    "Google Search Console : suivi des requêtes mauritaniennes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché à la croisée des cultures", "Français et arabe se côtoient : le contenu doit s'adapter."],
+    ["Un secteur de la pêche tourné vers l'export", "Les acheteurs étrangers cherchent des fournisseurs en ligne."],
+    ["Peu de fiches complètes", "Un profil soigné devance vite les concurrents."],
+  ],
+  figures: [["Capitale", "de la Mauritanie"], ["Atlantique", "pêche et port"], ["Bankily", "paiement mobile courant"]],
+  dTitle: "Quartiers de Nouakchott desservis", districts: ["Tevragh Zeina", "Ksar", "Arafat", "Sebkha", "Dar Naim", "Teyarett", "Toujounine", "El Mina"],
+  dText: "J'accompagne les entreprises de Nouakchott, entièrement à distance.",
+  cs: { t: "Exemple : un exportateur de poisson", c: "Un exportateur sans site pour les acheteurs étrangers.", a: ["Site bilingue avec produits et certifications", "Fiche Maps vérifiée", "Pages par marché cible", "Formulaire d'offre"], g: "Objectif visé : apparaître sur « poisson Mauritanie export »." },
+  faq: [
+    ["Faut-il écrire en arabe ?", "Selon votre clientèle ; je peux prévoir une version arabe en complément."],
+    ["Travaillez-vous à distance pour la Mauritanie ?", "Oui."],
+    ["Quels paiements ?", "Bankily, Masrvi, Sedad ou virement."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Mon activité est la pêche : le SEO convient-il ?", "Oui, pour l'export et les partenaires."],
+  ],
+  nearby: ["mauritanie", "dakar", "bamako"],
+});
+
+export const banjul = mk({
+  slug: "banjul", name: "Banjul", inName: "à Banjul", kind: "capitale", country: ["gambie", "Gambie", "fr-GM"],
+  intro: [
+    "Banjul, capitale de la Gambie, est une petite ville portuaire à l'embouchure du fleuve Gambie, au cœur d'une agglomération qui inclut Serrekunda, Bakau et Kololi. Le tourisme balnéaire en fait l'un des marchés les plus actifs de la sous-région.",
+    F("de Banjul et de la côte gambienne, qui visent une clientèle anglophone et francophone"),
+    END,
+  ],
+  economy: "Tourisme, port, commerce, pêche, arachide et services financiers soutiennent l'économie. Les stations de Kololi et Senegambia concentrent hôtels, restaurants et loisirs. La proximité du Sénégal ouvre un public francophone.",
+  search: "On cherche « hotel Kololi », « restaurant Senegambia », « tour Banjul ». Les touristes cherchent en anglais, et la clientèle sénégalaise et francophone en français. Un contenu bilingue est un atout.",
+  sectors: [
+    ["Tourisme balnéaire", "Hôtels, lodges et excursions."],
+    ["Restauration et loisirs", "Restaurants, bars et événements."],
+    ["Commerce", "Marchés, boutiques et export d'arachide."],
+    ["Port et logistique", "Transitaires et fret."],
+    ["Services", "Banques, ONG et prestataires."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Banjul » ou « Kololi », en anglais et en français.",
+    "Création de site web : site bilingue, visuel, avec réservation.",
+    "Développement de logiciels : réservations et gestion d'hébergements.",
+    "Google Business Profile : fiche Maps pour attirer les voyageurs.",
+    "Google Search Console : suivi des recherches touristiques.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un tourisme d'hiver européen", "Les voyageurs préparent leur séjour en ligne."],
+    ["Une clientèle francophone voisine", "Les Sénégalais viennent aussi en week-end."],
+    ["Un petit marché peu saturé", "Une fiche soignée fait la différence."],
+  ],
+  figures: [["Gambie", "plus petit pays d'Afrique continentale"], ["Kololi", "pôle touristique"], ["Sénégal", "voisin francophone"]],
+  dTitle: "Zones de Banjul desservies", districts: ["Banjul", "Serrekunda", "Bakau", "Kololi", "Senegambia", "Brikama", "Fajara"],
+  dText: "J'accompagne les entreprises de Banjul et de la côte, entièrement à distance.",
+  cs: { t: "Exemple : un lodge près de Kololi", c: "Un lodge qui dépend des agences de voyages.", a: ["Fiche Maps avec photos", "Site bilingue avec réservation", "Pages pour les clients sénégalais", "Collecte d'avis"], g: "Objectif visé : apparaître sur « lodge Kololi » en anglais et en français." },
+  faq: [
+    ["Pouvez-vous gérer un site en anglais ?", "Oui, avec une version française."],
+    ["Mon activité est touristique : le SEO convient-il ?", "Oui, surtout avec les avis."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Travaillez-vous à distance ?", "Oui."],
+  ],
+  nearby: ["gambie", "dakar", "bissau"],
+});
+
+export const bissau = mk({
+  slug: "bissau", name: "Bissau", inName: "à Bissau", kind: "capitale", country: ["guinee-bissau", "Guinée-Bissau", "fr-GW"],
+  intro: [
+    "Bissau, capitale de la Guinée-Bissau, est un port sur l'estuaire du Geba, avec un marché très actif, une culture riche et un archipel des Bijagós qui attire les visiteurs. La population est jeune, plurilingue et de plus en plus connectée.",
+    F("de Bissau et de ses quartiers, avec un contenu en français et des repères en portugais et en créole"),
+    END,
+  ],
+  economy: "Noix de cajou (première exportation), pêche, commerce, services et administration soutiennent l'économie. Le tourisme vers les Bijagós progresse, avec hôtels et guides à Bissau. Beaucoup d'entreprises ont peu de présence en ligne.",
+  search: "On cherche « hôtel Bissau », « acheteur castanha de caju », « restaurant Bissau », en portugais, créole ou français. Les acheteurs étrangers de cajou cherchent aussi des exportateurs sur Google en anglais.",
+  sectors: [
+    ["Noix de cajou", "Exportateurs et coopératives."],
+    ["Tourisme et Bijagós", "Hôtels, guides et excursions."],
+    ["Commerce", "Marchés et boutiques."],
+    ["Pêche", "Transformateurs et exportateurs."],
+    ["Services et ONG", "Consultants et logistique."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Bissau » et sur les requêtes liées au cajou.",
+    "Création de site web : site léger, multilingue si besoin.",
+    "Développement de logiciels : suivi de collecte, stocks et paiements.",
+    "Google Business Profile : fiche Maps pour apparaître à Bissau.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un pays du cajou", "Les acheteurs étrangers cherchent des exportateurs en ligne."],
+    ["Un tourisme naissant", "Les Bijagós attirent des voyageurs qui préparent tout sur Internet."],
+    ["Peu d'acteurs référencés", "Un profil soigné prend vite l'avantage."],
+  ],
+  figures: [["Cajou", "première exportation"], ["Bijagós", "archipel touristique"], ["Estuaire du Geba", "port de Bissau"]],
+  dTitle: "Zones de Bissau desservies", districts: ["Bissau Velho", "Bairro Ajuda", "Bandim", "Pluba", "Antula", "Bairro Militar", "Bor"],
+  dText: "J'accompagne les entreprises de Bissau, entièrement à distance.",
+  cs: { t: "Exemple : un exportateur de noix de cajou", c: "Un exportateur sans site pour les acheteurs étrangers.", a: ["Site en français et en anglais", "Pages sur les qualités et volumes", "Fiche Maps vérifiée", "Formulaire d'offre"], g: "Objectif visé : apparaître sur « cashew Guinea-Bissau exporter »." },
+  faq: [
+    ["Travaillez-vous en portugais ?", "Mon contenu est en français ; je peux prévoir un complément en anglais."],
+    ["Un exportateur a-t-il besoin du SEO ?", "Oui, les acheteurs vérifient en ligne."],
+    ["Quels paiements ?", "Orange Money, MTN ou virement."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Travaillez-vous à distance ?", "Oui."],
+  ],
+  nearby: ["guinee-bissau", "dakar", "conakry"],
+});
+
+export const monrovia = mk({
+  slug: "monrovia", name: "Monrovia", inName: "à Monrovia", kind: "capitale", country: ["liberia", "Liberia", "fr-LR"],
+  intro: [
+    "Monrovia, capitale du Liberia, est un port atlantique et un pôle de services, de commerce et d'ONG. La ville reconstruit son économie avec des entrepreneurs jeunes et une demande forte de visibilité en ligne.",
+    F("de Monrovia, qui cherchent des partenaires francophones (Côte d'Ivoire, Guinée)"),
+    END,
+  ],
+  economy: "Commerce, port, caoutchouc, mines, pêche et services d'organisations internationales structurent l'économie. L'hôtellerie et la restauration servent expatriés et cadres. Le dollar libérien et le dollar américain circulent côte à côte.",
+  search: "On cherche « hotel Monrovia », « restaurant Sinkor », « real estate Monrovia » en anglais. Mon contenu en français vise les entreprises qui veulent attirer ou fournir la Côte d'Ivoire et la Guinée voisines.",
+  sectors: [
+    ["Import-export", "Importateurs et exportateurs vers la Côte d'Ivoire et la Guinée."],
+    ["Mines et caoutchouc", "Fournisseurs et prestataires."],
+    ["Hôtellerie", "Hôtels et résidences pour expatriés."],
+    ["ONG et services", "Consultants et logistique."],
+    ["Commerce", "Marchés et boutiques."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Monrovia » et sur les requêtes francophones.",
+    "Création de site web : site bilingue anglais/français.",
+    "Développement de logiciels : stocks, facturation et gestion de projets.",
+    "Google Business Profile : fiche Maps pour apparaître à Sinkor et Congo Town.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché en reconstruction", "Les entreprises qui s'installent cherchent des prestataires visibles."],
+    ["Un voisin francophone", "Côte d'Ivoire et Guinée offrent des débouchés."],
+    ["Peu de concurrence en ligne", "Un profil complet est un avantage net."],
+  ],
+  figures: [["Capitale", "du Liberia"], ["Atlantique", "port et pêche"], ["Dollar", "deux devises en circulation"]],
+  dTitle: "Quartiers de Monrovia desservis", districts: ["Sinkor", "Congo Town", "Mamba Point", "Paynesville", "Brewerville", "Clara Town", "Bushrod Island"],
+  dText: "J'accompagne les entreprises de Monrovia, entièrement à distance.",
+  cs: { t: "Exemple : un importateur qui vend vers la Côte d'Ivoire", c: "Un importateur qui cherche des clients francophones.", a: ["Site bilingue avec catalogue", "Pages en français pour la Côte d'Ivoire", "Fiche Maps vérifiée", "Contact par WhatsApp"], g: "Objectif visé : apparaître sur « fournisseur Liberia Côte d'Ivoire »." },
+  faq: [
+    ["Pouvez-vous gérer un site en anglais ?", "Oui, avec version française."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Pouvez-vous cibler la Côte d'Ivoire ?", "Oui, avec des pages dédiées."],
+  ],
+  nearby: ["liberia", "abidjan", "freetown"],
+});
+
+export const freetown = mk({
+  slug: "freetown", name: "Freetown", inName: "à Freetown", kind: "capitale", country: ["sierra-leone", "Sierra Leone", "fr-SL"],
+  intro: [
+    "Freetown, capitale de la Sierra Leone, est une ville côtière bâtie entre les collines et l'Atlantique, avec l'un des plus beaux ports naturels du monde. Ses plages, son marché et sa scène entrepreneuriale en croissance en font un marché à fort potentiel.",
+    F("de Freetown, de Lumley à Wilberforce, qui cherchent des partenaires francophones (Guinée, Côte d'Ivoire)"),
+    END,
+  ],
+  economy: "Mines (diamants, fer, rutile), pêche, commerce, tourisme balnéaire et services d'ONG animent l'économie. Les plages de Lumley et de River Number 2 attirent visiteurs et événements.",
+  search: "On cherche « hotel Freetown », « beach restaurant Lumley », « real estate Freetown » en anglais. Mon contenu en français vise les entreprises qui exportent ou accueillent une clientèle francophone.",
+  sectors: [
+    ["Mines et export", "Fournisseurs et exportateurs."],
+    ["Tourisme balnéaire", "Hôtels, plages et excursions."],
+    ["Pêche", "Transformateurs et exportateurs."],
+    ["Commerce", "Marchés et boutiques."],
+    ["ONG et services", "Consultants, logistique et événementiel."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Freetown » et sur les requêtes francophones.",
+    "Création de site web : site bilingue avec réservation.",
+    "Développement de logiciels : réservation, stocks et facturation.",
+    "Google Business Profile : fiche Maps pour apparaître à Lumley et Wilberforce.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un tourisme en croissance", "Les voyageurs préparent leur séjour en ligne."],
+    ["Un marché peu exploité", "Peu de fiches complètes : l'avantage est rapide."],
+    ["Un voisin francophone", "La Guinée ouvre un public supplémentaire."],
+  ],
+  figures: [["Capitale", "de la Sierra Leone"], ["Atlantique", "plages et port naturel"], ["Mines", "filière majeure"]],
+  dTitle: "Quartiers de Freetown desservis", districts: ["Lumley", "Aberdeen", "Wilberforce", "Hill Station", "Kissy", "Congo Town", "Goderich"],
+  dText: "J'accompagne les entreprises de Freetown, entièrement à distance.",
+  cs: { t: "Exemple : un hôtel de plage à Lumley", c: "Un hôtel peu visible en ligne.", a: ["Fiche Maps avec photos", "Site bilingue avec réservation", "Pages pour la clientèle francophone", "Collecte d'avis"], g: "Objectif visé : apparaître sur « hotel Lumley beach »." },
+  faq: [
+    ["Faut-il un site en anglais ?", "Oui, et je peux ajouter le français."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Le SEO convient-il aux hôtels ?", "Oui, avec photos et avis."],
+  ],
+  nearby: ["sierra-leone", "conakry", "monrovia"],
+});
+
+export const praia = mk({
+  slug: "praia", name: "Praia", inName: "à Praia", kind: "capitale", country: ["cap-vert", "Cap-Vert", "fr-CV"],
+  intro: [
+    "Praia, capitale du Cap-Vert, est située sur l'île de Santiago. Ville administrative et commerciale, elle bénéficie d'un tourisme croissant, d'une diaspora importante et d'un marché de services où le numérique s'impose vite.",
+    F("de Praia, qui visent la diaspora, les voyageurs francophones et les partenaires d'Afrique de l'Ouest"),
+    END,
+  ],
+  economy: "Services, tourisme, commerce, pêche et administration soutiennent l'économie. La diaspora capverdienne alimente l'immobilier et les transferts. Les îles comme Sal et Boa Vista attirent les touristes, avec Praia comme porte d'entrée.",
+  search: "On cherche « hotel Praia », « restaurant Plateau Praia », « imobiliária Praia » en portugais, en anglais ou en français. Les voyageurs et la diaspora comparent en ligne.",
+  sectors: [
+    ["Tourisme et hôtellerie", "Hôtels, guides et excursions."],
+    ["Immobilier", "Agences pour la diaspora et les étrangers."],
+    ["Commerce et import", "Boutiques et importateurs."],
+    ["Pêche", "Transformateurs et exportateurs."],
+    ["Services", "Banques, conseil et ONG."],
+  ],
+  services: [
+    "Référencement Google : visibilité sur « métier + Praia » et sur les requêtes touristiques.",
+    "Création de site web : site visuel, multilingue si besoin.",
+    "Développement de logiciels : réservations, stocks et gestion de biens.",
+    "Google Business Profile : fiche Maps pour apparaître au Plateau et à Achada Santo António.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Une diaspora connectée", "Les expatriés cherchent services et biens à distance."],
+    ["Un tourisme en hausse", "Les voyageurs préparent leur séjour en ligne."],
+    ["Un petit marché peu saturé", "Une fiche soignée fait la différence."],
+  ],
+  figures: [["Santiago", "île de la capitale"], ["Diaspora", "marché important"], ["Tourisme", "en croissance"]],
+  dTitle: "Quartiers de Praia desservis", districts: ["Plateau", "Achada Santo António", "Palmarejo", "Fazenda", "Tira Chapéu", "Várzea", "Prainha"],
+  dText: "J'accompagne les entreprises de Praia, entièrement à distance.",
+  cs: { t: "Exemple : une agence immobilière pour la diaspora", c: "Une agence qui vend surtout par bouche-à-oreille.", a: ["Site multilingue avec annonces", "Fiche Maps vérifiée", "Pages par quartier", "Contact par WhatsApp"], g: "Objectif visé : apparaître sur « imobiliária Praia » et « property Praia Cape Verde »." },
+  faq: [
+    ["Travaillez-vous en portugais ?", "Mon contenu est en français ; un complément en anglais ou en portugais est possible via partenaires."],
+    ["Mon activité est immobilière : le SEO m'aide-t-il ?", "Oui, surtout auprès de la diaspora."],
+    ["Quels paiements ?", "Virement ou paiement en ligne selon option."],
+    ["Quel délai ?", "3 à 6 mois pour l'immobilier."],
+    ["Travaillez-vous à distance ?", "Oui."],
+  ],
+  nearby: ["cap-vert", "dakar", "banjul"],
+});

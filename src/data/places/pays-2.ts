@@ -1,0 +1,348 @@
+import { mk } from "./build";
+
+const END = "Devis gratuit, plan d'action clair et suivi mensuel par WhatsApp et visioconférence.";
+const J = "Je suis Brou, consultant SEO freelance basé en Côte d'Ivoire. Je travaille entièrement à distance avec des entreprises";
+
+export const ghana = mk({
+  slug: "ghana", name: "Ghana", inName: "au Ghana", kind: "pays", country: ["ghana", "Ghana", "fr-GH"],
+  intro: [
+    "Le Ghana est l'un des pays anglophones les plus dynamiques d'Afrique de l'Ouest : or, cacao, pétrole, services financiers, technologies et tourisme. Accra, Kumasi, Tema et Takoradi forment un tissu économique dense, et le pays est voisin immédiat de la Côte d'Ivoire.",
+    `${J} ghanéennes qui visent la clientèle francophone ou souhaitent exporter vers la Côte d'Ivoire, le Togo et le Burkina Faso.`,
+    END,
+  ],
+  economy: "Or, cacao, pétrole, services financiers, technologie et agriculture structurent l'économie. Accra est le centre d'affaires et de la tech, Kumasi la capitale ashanti du commerce et de l'artisanat, Tema et Takoradi les ports. Le mobile money (MoMo) est généralisé.",
+  search: "Les internautes cherchent en anglais : « hotel Accra », « restaurant Osu ». Mon contenu en français s'adresse aux entreprises qui veulent être visibles auprès d'une clientèle francophone ou qui exportent vers ses voisins.",
+  sectors: [
+    ["Export vers l'Afrique francophone", "Fabricants et distributeurs vers la Côte d'Ivoire, le Togo et le Burkina."],
+    ["Cacao et agro-industrie", "Exportateurs et coopératives."],
+    ["Tourisme", "Hôtels et circuits pour voyageurs francophones."],
+    ["Technologie et fintech", "Start-up et prestataires."],
+    ["Immobilier", "Agences pour la diaspora."],
+  ],
+  services: [
+    "Référencement Google : visibilité bilingue anglais/français pour Accra, Kumasi et au-delà.",
+    "Création de site web : sites bilingues, rapides, avec MoMo.",
+    "Développement de logiciels : intégrations, stocks et facturation.",
+    "Google Business Profile : fiches Maps pour attirer clients et voyageurs.",
+    "Google Search Console : suivi des requêtes en anglais et en français.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Une porte vers la Côte d'Ivoire", "Les entreprises ghanéennes cherchent des clients francophones."],
+    ["Un marché mobile", "Le mobile money simplifie l'achat en ligne."],
+    ["Une concurrence soutenue", "Un contenu bilingue donne un avantage."],
+  ],
+  figures: [["Accra", "capitale"], ["Cacao", "filière majeure"], ["MoMo", "paiement mobile"]],
+  dTitle: "Villes du Ghana desservies", districts: ["Accra", "Kumasi", "Tema", "Takoradi", "Tamale", "Cape Coast"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : un exportateur de beurre de karité", c: "Un exportateur qui cherche des acheteurs francophones.", a: ["Site bilingue avec catalogue", "Pages en français par pays cible", "Fiche Maps vérifiée", "Formulaire pour distributeurs"], g: "Objectif visé : apparaître sur « beurre de karité Ghana » en français." },
+  faq: [
+    ["Pouvez-vous adapter mon site en français ?", "Oui, avec hreflang."],
+    ["Quels paiements ?", "MTN MoMo, Vodafone Cash ou virement."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "3 à 6 mois."],
+    ["Pouvez-vous cibler la Côte d'Ivoire ?", "Oui."],
+  ],
+  nearby: ["togo", "burkina-faso", "nigeria"],
+});
+
+export const nigeria = mk({
+  slug: "nigeria", name: "Nigeria", inName: "au Nigeria", kind: "pays", country: ["nigeria", "Nigeria", "fr-NG"],
+  intro: [
+    "Le Nigeria est la première économie d'Afrique de l'Ouest et le pays le plus peuplé du continent. Lagos, Abuja, Kano, Port Harcourt et Ibadan forment un marché immense, entouré de pays francophones qui cherchent partenaires et fournisseurs.",
+    `${J} nigérianes qui veulent atteindre la clientèle francophone du Bénin, du Togo, du Niger et de la Côte d'Ivoire.`,
+    END,
+  ],
+  economy: "Pétrole et gaz, services financiers, agriculture, divertissement, e-commerce et fintech structurent l'économie. Lagos est le centre commercial et créatif, Abuja la capitale administrative, Kano le grand pôle du nord.",
+  search: "Les internautes nigérians cherchent en anglais. Mon contenu en français vise les entreprises qui veulent vendre ou s'implanter dans l'espace francophone.",
+  sectors: [
+    ["Export vers l'Afrique francophone", "Fabricants et fournisseurs cherchant des revendeurs."],
+    ["Fintech et technologie", "Start-up visant l'espace francophone."],
+    ["Agro-industrie", "Transformateurs et exportateurs."],
+    ["Divertissement", "Musique, cinéma et événementiel."],
+    ["Commerce et logistique", "Importateurs et transitaires."],
+  ],
+  services: [
+    "Référencement Google : visibilité bilingue anglais/français.",
+    "Création de site web : sites bilingues, rapides et sécurisés.",
+    "Développement de logiciels : intégrations, stocks et facturation.",
+    "Google Business Profile : fiches Maps pour apparaître à Lagos, Abuja ou Kano.",
+    "Google Search Console : suivi des requêtes dans les deux langues.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché énorme", "Même une petite part du marché représente beaucoup de clients."],
+    ["Des voisins francophones", "Bénin, Togo et Niger sont des débouchés naturels."],
+    ["Une forte concurrence", "Une stratégie précise est nécessaire."],
+  ],
+  figures: [["Première économie", "d'Afrique de l'Ouest"], ["Lagos", "centre commercial"], ["Naira", "marché distinct"]],
+  dTitle: "Villes du Nigeria desservies", districts: ["Lagos", "Abuja", "Kano", "Port Harcourt", "Ibadan", "Kaduna"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : un fabricant de cosmétiques", c: "Un fabricant qui cherche des revendeurs francophones.", a: ["Site bilingue avec catalogue", "Pages en français par pays", "Fiche Maps vérifiée", "Formulaire pour grossistes"], g: "Objectif visé : apparaître sur « cosmétiques Nigeria grossiste » en français." },
+  faq: [
+    ["Pouvez-vous traduire mon site en français ?", "Oui, avec hreflang."],
+    ["Pouvez-vous cibler le Bénin ?", "Oui."],
+    ["Quels paiements ?", "Virement ou paiement en ligne selon option."],
+    ["Quel délai ?", "3 à 6 mois."],
+    ["Travaillez-vous à distance ?", "Oui."],
+  ],
+  nearby: ["benin", "niger", "ghana"],
+});
+
+export const mauritanie = mk({
+  slug: "mauritanie", name: "Mauritanie", inName: "en Mauritanie", kind: "pays", country: ["mauritanie", "Mauritanie", "fr-MR"],
+  intro: [
+    "La Mauritanie est un grand pays désertique entre Maghreb et Afrique subsaharienne, riche en fer, en or et en poisson. Nouakchott, Nouadhibou et Atar sont ses principaux pôles, avec une économie tournée vers la pêche, l'élevage et les mines.",
+    `${J} mauritaniennes. J'aide les commerçants, hôtels, exportateurs et prestataires à apparaître sur Google, de Nouakchott à Nouadhibou.`,
+    END,
+  ],
+  economy: "Pêche, fer, or, élevage et commerce structurent l'économie. Nouadhibou est le pôle de pêche et de minerai, Nouakchott le centre administratif et commercial. Le tourisme saharien se développe autour d'Atar et de Chinguetti.",
+  search: "On cherche « hôtel Nouakchott », « restaurant Nouadhibou » en français et en arabe, sur mobile. Bankily, Masrvi et Sedad sont courants pour les paiements.",
+  sectors: [
+    ["Pêche et export", "Armateurs, transformateurs et exportateurs."],
+    ["Mines", "Fournisseurs et logistique."],
+    ["Élevage et commerce", "Négociants et boutiques."],
+    ["Tourisme saharien", "Guides, hébergements et circuits."],
+    ["Services", "ONG, conseil et événementiel."],
+  ],
+  services: [
+    "Référencement Google : visibilité en français, avec conseils pour l'arabe.",
+    "Création de site web : sites légers, bilingues si besoin.",
+    "Développement de logiciels : stocks, ventes et facturation.",
+    "Google Business Profile : fiches Maps pour apparaître à Nouakchott et Nouadhibou.",
+    "Google Search Console : suivi des requêtes mauritaniennes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Une économie d'export", "Les acheteurs étrangers vérifient les fournisseurs en ligne."],
+    ["Un tourisme de niche", "Les voyageurs préparent leurs circuits."],
+    ["Peu de concurrence", "Une fiche soignée prend la tête."],
+  ],
+  figures: [["Pêche", "ressource majeure"], ["Fer", "exportation clé"], ["Atar", "porte du désert"]],
+  dTitle: "Villes de Mauritanie desservies", districts: ["Nouakchott", "Nouadhibou", "Atar", "Kaédi", "Rosso", "Zouérat"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : une agence de circuits au désert", c: "Une agence qui dépend des agences européennes.", a: ["Site multilingue avec circuits", "Fiche Maps vérifiée", "Pages Atar et Chinguetti", "Réservation par WhatsApp"], g: "Objectif visé : apparaître sur « circuit désert Mauritanie »." },
+  faq: [
+    ["Faut-il écrire en arabe ?", "Selon votre clientèle ; je peux prévoir un complément."],
+    ["Quels paiements ?", "Bankily, Masrvi, Sedad ou virement."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Le SEO convient-il à une agence de circuits ?", "Oui."],
+  ],
+  nearby: ["senegal", "mali", "gambie"],
+});
+
+export const gambie = mk({
+  slug: "gambie", name: "Gambie", inName: "en Gambie", kind: "pays", country: ["gambie", "Gambie", "fr-GM"],
+  intro: [
+    "La Gambie est un petit pays enclavé dans le Sénégal, bordé par le fleuve Gambie, célèbre pour ses plages, ses oiseaux et son tourisme. Banjul, Serrekunda et Brikama forment le cœur d'un marché très tourné vers les visiteurs.",
+    `${J} gambiennes qui veulent atteindre la clientèle anglophone et francophone, du Sénégal en particulier.`,
+    END,
+  ],
+  economy: "Tourisme, arachide, pêche, commerce de transit et services soutiennent l'économie. La côte de Kololi et Senegambia concentre l'hôtellerie. Les échanges avec le Sénégal voisin sont intenses.",
+  search: "Les voyageurs cherchent en anglais ; les visiteurs sénégalais en français. Un contenu bilingue est un atout, avec WhatsApp pour réserver.",
+  sectors: [
+    ["Tourisme", "Hôtels, lodges et excursions."],
+    ["Restauration et loisirs", "Restaurants, bars et événements."],
+    ["Agriculture et pêche", "Arachide et poisson."],
+    ["Commerce de transit", "Grossistes et transporteurs vers le Sénégal."],
+    ["Services", "Banques, ONG et prestataires."],
+  ],
+  services: [
+    "Référencement Google : visibilité en anglais et en français.",
+    "Création de site web : sites bilingues, visuels, avec réservation.",
+    "Développement de logiciels : réservations et gestion d'hébergements.",
+    "Google Business Profile : fiches Maps pour attirer les voyageurs.",
+    "Google Search Console : suivi des recherches touristiques.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un tourisme d'hiver", "Les séjours se réservent en ligne."],
+    ["Une clientèle sénégalaise voisine", "Un contenu français ouvre un public."],
+    ["Un petit marché peu saturé", "Une fiche complète fait la différence."],
+  ],
+  figures: [["Kololi", "pôle touristique"], ["Fleuve Gambie", "axe naturel"], ["Sénégal", "voisin francophone"]],
+  dTitle: "Villes de Gambie desservies", districts: ["Banjul", "Serrekunda", "Brikama", "Bakau", "Kololi", "Farafenni"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : un restaurant de plage", c: "Un restaurant bien noté mais peu visible en ligne.", a: ["Fiche Maps avec menu et photos", "Site bilingue", "Réservation par WhatsApp", "Collecte d'avis"], g: "Objectif visé : apparaître sur « restaurant Kololi »." },
+  faq: [
+    ["Pouvez-vous gérer un site en anglais ?", "Oui, avec version française."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois pour Maps."],
+    ["Pouvez-vous cibler le Sénégal ?", "Oui."],
+  ],
+  nearby: ["senegal", "guinee-bissau", "mauritanie"],
+});
+
+export const guineeBissau = mk({
+  slug: "guinee-bissau", name: "Guinée-Bissau", inName: "en Guinée-Bissau", kind: "pays", country: ["guinee-bissau", "Guinée-Bissau", "fr-GW"],
+  intro: [
+    "La Guinée-Bissau est un petit pays lusophone entre Sénégal et Guinée, premier exportateur de noix de cajou d'Afrique de l'Ouest et porte vers l'archipel des Bijagós. Bissau, Bafatá et Gabú forment ses principaux centres.",
+    `${J} bissau-guinéennes, avec un contenu en français et des repères adaptés au portugais et au créole.`,
+    END,
+  ],
+  economy: "La noix de cajou, la pêche, le riz et le commerce structurent l'économie. Le tourisme des Bijagós et de la nature progresse. Beaucoup d'entreprises n'ont encore aucune présence en ligne.",
+  search: "On cherche en portugais, créole ou français ; les acheteurs de cajou cherchent en anglais. Un contenu multilingue est utile.",
+  sectors: [
+    ["Noix de cajou", "Exportateurs et coopératives."],
+    ["Tourisme des Bijagós", "Hôtels, guides et excursions."],
+    ["Pêche", "Transformateurs et exportateurs."],
+    ["Commerce", "Marchés et boutiques."],
+    ["ONG et services", "Consultants et logistique."],
+  ],
+  services: [
+    "Référencement Google : visibilité auprès d'acheteurs et de voyageurs.",
+    "Création de site web : sites légers, multilingues si besoin.",
+    "Développement de logiciels : collecte, stocks et paiements.",
+    "Google Business Profile : fiches Maps pour apparaître à Bissau.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un pays du cajou", "Les acheteurs cherchent exportateurs en ligne."],
+    ["Un tourisme naissant", "Les Bijagós attirent des voyageurs informés."],
+    ["Peu d'acteurs référencés", "Un profil soigné se démarque vite."],
+  ],
+  figures: [["Cajou", "première exportation"], ["Bijagós", "archipel"], ["Bissau", "capitale"]],
+  dTitle: "Villes de Guinée-Bissau desservies", districts: ["Bissau", "Bafatá", "Gabú", "Bolama", "Cacheu", "Bubaque"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : une coopérative de cajou", c: "Une coopérative qui vend à quelques acheteurs fixes.", a: ["Site en français et anglais", "Pages qualité et volumes", "Fiche Maps vérifiée", "Formulaire d'offre"], g: "Objectif visé : apparaître sur « cashew cooperative Guinea-Bissau »." },
+  faq: [
+    ["Travaillez-vous en portugais ?", "Mon contenu est en français ; un complément est possible."],
+    ["Quels paiements ?", "Orange Money, MTN ou virement."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois."],
+    ["Le SEO convient-il aux coopératives ?", "Oui."],
+  ],
+  nearby: ["senegal", "guinee", "gambie"],
+});
+
+export const liberia = mk({
+  slug: "liberia", name: "Liberia", inName: "au Liberia", kind: "pays", country: ["liberia", "Liberia", "fr-LR"],
+  intro: [
+    "Le Liberia est un pays anglophone à la frontière de la Côte d'Ivoire, avec Monrovia pour capitale, des plantations d'hévéa et des mines. Il reconstruit son économie et son tissu entrepreneurial, avec une demande croissante de visibilité en ligne.",
+    `${J} libériennes qui cherchent des partenaires dans l'espace francophone, notamment ivoirien et guinéen.`,
+    END,
+  ],
+  economy: "Caoutchouc, fer, or, bois, pêche, commerce et services de cadres internationaux animent l'économie. Monrovia concentre l'essentiel de l'activité. Le dollar libérien et le dollar américain coexistent.",
+  search: "On cherche en anglais. Mon contenu en français vise les entreprises qui veulent atteindre la Côte d'Ivoire et la Guinée voisines.",
+  sectors: [
+    ["Caoutchouc et agriculture", "Exportateurs et coopératives."],
+    ["Mines", "Fournisseurs et logistique."],
+    ["Commerce transfrontalier", "Vers la Côte d'Ivoire et la Guinée."],
+    ["Hôtellerie", "Hôtels et résidences."],
+    ["ONG et services", "Consultants et événementiel."],
+  ],
+  services: [
+    "Référencement Google : visibilité bilingue anglais/français.",
+    "Création de site web : sites bilingues et légers.",
+    "Développement de logiciels : stocks et facturation.",
+    "Google Business Profile : fiches Maps pour apparaître à Monrovia.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un marché en reconstruction", "Les entreprises qui s'installent cherchent des prestataires."],
+    ["Un voisin francophone", "La Côte d'Ivoire offre un grand débouché."],
+    ["Peu de concurrence en ligne", "Un profil complet est un avantage."],
+  ],
+  figures: [["Monrovia", "capitale"], ["Hévéa", "filière majeure"], ["Côte d'Ivoire", "voisin commercial"]],
+  dTitle: "Villes du Liberia desservies", districts: ["Monrovia", "Gbarnga", "Buchanan", "Harper", "Kakata", "Ganta"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : un exportateur de produits locaux", c: "Un exportateur qui cherche des clients francophones.", a: ["Site bilingue", "Pages en français pour la Côte d'Ivoire", "Fiche Maps vérifiée", "Contact par WhatsApp"], g: "Objectif visé : apparaître sur « fournisseur Liberia » en français." },
+  faq: [
+    ["Pouvez-vous gérer un site en anglais ?", "Oui."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois."],
+    ["Pouvez-vous cibler la Côte d'Ivoire ?", "Oui."],
+  ],
+  nearby: ["sierra-leone", "guinee", "ghana"],
+});
+
+export const sierraLeone = mk({
+  slug: "sierra-leone", name: "Sierra Leone", inName: "en Sierra Leone", kind: "pays", country: ["sierra-leone", "Sierra Leone", "fr-SL"],
+  intro: [
+    "La Sierra Leone est un pays anglophone côtier réputé pour ses plages, ses diamants et sa nature. Freetown, Bo, Kenema et Makeni forment les grands pôles d'un pays qui se tourne vers le numérique et le tourisme.",
+    `${J} sierra-léonaises qui cherchent des partenaires francophones en Guinée et en Côte d'Ivoire.`,
+    END,
+  ],
+  economy: "Mines (diamants, fer, rutile), agriculture, pêche, tourisme balnéaire et services soutiennent l'économie. Freetown concentre administrations, ONG et entreprises, tandis que Bo et Kenema vivent du négoce.",
+  search: "On cherche en anglais. Mon contenu en français vise les entreprises qui veulent atteindre une clientèle francophone ou exporter.",
+  sectors: [
+    ["Mines et export", "Fournisseurs et exportateurs."],
+    ["Tourisme balnéaire", "Hôtels et plages."],
+    ["Pêche et agriculture", "Transformateurs et exportateurs."],
+    ["Commerce", "Marchés et boutiques."],
+    ["ONG et services", "Consultants et logistique."],
+  ],
+  services: [
+    "Référencement Google : visibilité bilingue.",
+    "Création de site web : sites bilingues et visuels.",
+    "Développement de logiciels : stocks et réservations.",
+    "Google Business Profile : fiches Maps pour apparaître à Freetown.",
+    "Google Search Console : suivi des requêtes.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un tourisme en croissance", "Les voyageurs préparent leur séjour en ligne."],
+    ["Un marché peu exploité", "Peu de fiches complètes."],
+    ["Un voisin francophone", "La Guinée ouvre un public."],
+  ],
+  figures: [["Freetown", "capitale"], ["Plages", "tourisme balnéaire"], ["Diamants", "ressource clé"]],
+  dTitle: "Villes de Sierra Leone desservies", districts: ["Freetown", "Bo", "Kenema", "Makeni", "Koidu", "Lungi"],
+  dText: "J'accompagne des entreprises dans tout le pays, à distance.",
+  cs: { t: "Exemple : un hôtel de plage", c: "Un hôtel peu visible en ligne.", a: ["Fiche Maps avec photos", "Site bilingue", "Réservation par WhatsApp", "Collecte d'avis"], g: "Objectif visé : apparaître sur « beach hotel Sierra Leone »." },
+  faq: [
+    ["Faut-il un site en anglais ?", "Oui, avec complément en français."],
+    ["Quels paiements ?", "Virement ou paiement mobile selon option."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois."],
+    ["Le SEO convient-il à un hôtel ?", "Oui."],
+  ],
+  nearby: ["liberia", "guinee", "senegal"],
+});
+
+export const capVert = mk({
+  slug: "cap-vert", name: "Cap-Vert", inName: "au Cap-Vert", kind: "pays", country: ["cap-vert", "Cap-Vert", "fr-CV"],
+  intro: [
+    "Le Cap-Vert est un archipel de l'Atlantique, célèbre pour ses plages, sa musique et sa diaspora. Praia, Mindelo, Sal et Boa Vista forment les principaux pôles, avec un tourisme en forte croissance et une économie de services.",
+    `${J} capverdiennes, avec un contenu en français adapté aux voyageurs et partenaires francophones.`,
+    END,
+  ],
+  economy: "Tourisme, services, pêche, transferts de la diaspora et commerce soutiennent l'économie. Sal et Boa Vista concentrent hôtels et stations, Praia est le centre administratif, Mindelo la capitale culturelle.",
+  search: "On cherche en portugais, en anglais ou en français : « hotel Sal Cap-Vert », « restaurant Mindelo ». Les voyageurs européens préparent tout en ligne.",
+  sectors: [
+    ["Tourisme et hôtellerie", "Hôtels, guides et excursions."],
+    ["Restauration et musique", "Restaurants, bars et événements."],
+    ["Immobilier", "Agences pour la diaspora."],
+    ["Pêche", "Transformateurs et exportateurs."],
+    ["Services", "Banques, conseil et ONG."],
+  ],
+  services: [
+    "Référencement Google : visibilité auprès de voyageurs francophones.",
+    "Création de site web : sites visuels, multilingues si besoin.",
+    "Développement de logiciels : réservations et gestion d'hébergements.",
+    "Google Business Profile : fiches Maps pour attirer les visiteurs.",
+    "Google Search Console : suivi des recherches touristiques.",
+    "Google Merchant Center : produits visibles dans Google, selon l'éligibilité.",
+  ],
+  why: [
+    ["Un tourisme en forte croissance", "Les voyageurs réservent en ligne."],
+    ["Une diaspora connectée", "Elle cherche biens et services à distance."],
+    ["Un archipel à valoriser", "Chaque île a ses requêtes propres."],
+  ],
+  figures: [["Archipel", "dix îles"], ["Sal et Boa Vista", "stations touristiques"], ["Diaspora", "marché important"]],
+  dTitle: "Villes du Cap-Vert desservies", districts: ["Praia", "Mindelo", "Espargos", "Sal Rei", "Santa Maria", "Assomada"],
+  dText: "J'accompagne des entreprises dans tout l'archipel, à distance.",
+  cs: { t: "Exemple : un guesthouse à Sal", c: "Un guesthouse qui dépend des plateformes de réservation.", a: ["Fiche Maps avec photos", "Site multilingue avec réservation", "Pages sur les plages et activités", "Collecte d'avis"], g: "Objectif visé : apparaître sur « guesthouse Sal Cap-Vert »." },
+  faq: [
+    ["Travaillez-vous en portugais ?", "Mon contenu est en français ; un complément en anglais ou portugais est possible."],
+    ["Quels paiements ?", "Virement ou paiement en ligne selon option."],
+    ["Travaillez-vous à distance ?", "Oui."],
+    ["Quel délai ?", "2 à 4 mois."],
+    ["Le SEO convient-il aux hébergements ?", "Oui."],
+  ],
+  nearby: ["senegal", "gambie", "mauritanie"],
+});
