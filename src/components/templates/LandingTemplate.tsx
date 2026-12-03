@@ -83,8 +83,8 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <div>
           <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">{p.insights.title}</h2>
           <p className="mt-6 max-w-xl text-lg text-slate-700">{p.insights.text}</p>
-          <dl className="mt-10 grid grid-cols-2 gap-8">
-            {p.insights.stats.map((s) => (<div key={s.l}><dt className="text-3xl font-light leading-tight text-ink sm:text-4xl">{s.v}</dt><dd className="mt-2 text-sm text-slate-600">{s.l}</dd></div>))}
+          <dl className="mt-10 grid grid-cols-1 gap-6 min-[420px]:grid-cols-2 sm:gap-8">
+            {p.insights.stats.map((s) => (<div key={s.l}><dt className="break-words text-2xl font-light leading-tight text-ink sm:text-4xl">{s.v}</dt><dd className="mt-2 text-sm text-slate-600">{s.l}</dd></div>))}
           </dl>
           <Link href="/contact" className={`${PILL_DARK} mt-10`}>{p.cta}</Link>
         </div>

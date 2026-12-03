@@ -20,3 +20,12 @@ h1, h2 { letter-spacing: -0.02em; }
 .logo-marquee { display: flex; width: max-content; animation: logo-marquee 40s linear infinite; }
 .logo-marquee:hover { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .logo-marquee { animation: none; } }
+
+/* Mobile : jamais de défilement horizontal, mots longs coupés proprement */
+html { overflow-x: clip; }
+h1, h2, h3, dt, summary { overflow-wrap: break-word; }
+@media (max-width: 639px) {
+  main h1 { font-size: 2rem; line-height: 1.12; }
+  main h2 { font-size: 1.65rem; line-height: 1.18; }
+  main p, main li { line-height: 1.6; }
+}
