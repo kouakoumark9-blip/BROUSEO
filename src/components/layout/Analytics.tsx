@@ -17,7 +17,7 @@ export function Analytics({ gtm, ga4 }: { gtm?: string; ga4?: string }) {
         <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${ga4}');`}</Script>
       </>)}
       {c === null && (
-        <div role="dialog" aria-label="Cookies" className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-2xl bg-ink p-5 text-sm text-white shadow-2xl">
+        <div role="dialog" aria-label="Cookies" className="fixed inset-x-3 bottom-[4.5rem] lg:bottom-3 z-[60] mx-auto max-w-xl rounded-2xl bg-ink p-5 text-sm text-white shadow-2xl">
           <p>J'utilise des cookies de mesure d'audience pour améliorer le site. Vous pouvez les refuser. <a href="/politique-de-confidentialite" className="underline">En savoir plus</a></p>
           <div className="mt-3 flex gap-3">
             <button onClick={() => set("granted")} className="rounded-full bg-white px-5 py-2 font-medium text-ink">Accepter</button>

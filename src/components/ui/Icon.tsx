@@ -1,4 +1,7 @@
 const P: Record<string, string> = {
+  home: "M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10",
+  mail: "M4 6h16v12H4zM4 7l8 6 8-6",
+  grid: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
   search: "M11 4a7 7 0 105 12l4 4M11 8a3 3 0 00-3 3",
   globe: "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18",
   code: "M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14",

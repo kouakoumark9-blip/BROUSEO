@@ -5,6 +5,7 @@ import { Analytics } from "@/components/layout/Analytics";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { MobileNav } from "@/components/layout/MobileNav";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE } from "@/lib/site";
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr-CI" className={poppins.variable}>
-      <body className="font-sans antialiased">
+      <body className="font-sans antialiased pb-14 lg:pb-0">
         <JsonLd data={[
           { "@context": "https://schema.org", "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, inLanguage: "fr", publisher: { "@id": `${SITE.url}/#org` } },
           { "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" }, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"], knowsAbout: ["Référencement naturel (SEO)", "SEO local", "Google Business Profile", "Google Search Console", "Google Merchant Center", "Création de sites web"] },
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LogoStrip />
         <Footer />
         <WhatsAppButton />
+        <MobileNav />
         <Analytics gtm={SITE.gtm} ga4={SITE.ga4} />
       </body>
     </html>
