@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GUIDES } from "@/data/guides";
 import { EnBref } from "@/components/seo/EnBref";
 import type { ServicePage } from "@/data/services";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
@@ -157,6 +158,34 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           </figure>
         </div>
       </section>
+
+      {/* Guide détaillé */}
+      {GUIDES[p.slug] && (
+        <section className="bg-white px-4 py-20" aria-labelledby="guide">
+          <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1fr_2fr]">
+            <div className="lg:sticky lg:top-24 lg:self-start">
+              <h2 id="guide" className="text-3xl font-normal leading-tight text-ink sm:text-4xl">{GUIDES[p.slug].title}</h2>
+              <nav aria-label="Sommaire du guide" className="mt-6 hidden text-sm lg:block">
+                <ul className="space-y-2 text-slate-600">
+                  {GUIDES[p.slug].sections.map((g, i) => <li key={g.h}><a href={`#g${i}`} className="hover:text-ink hover:underline">{g.h}</a></li>)}
+                </ul>
+              </nav>
+            </div>
+            <div className="space-y-10">
+              {GUIDES[p.slug].sections.map((g, i) => (
+                <article key={g.h} id={`g${i}`} className="scroll-mt-24">
+                  <h3 className="text-2xl font-medium text-ink">{g.h}</h3>
+                  {g.p.map((t) => <p key={t.slice(0, 40)} className="mt-4 leading-relaxed text-slate-700">{t}</p>)}
+                  {g.ul && <ul className="mt-4 list-disc space-y-2 pl-6 text-slate-700">{g.ul.map((t) => <li key={t}>{t}</li>)}</ul>}
+                </article>
+              ))}
+              <p className="text-sm text-slate-600">
+                Pour aller plus loin : <Link href="/tarifs" className="underline">formules et devis</Link>, <Link href="/realisations" className="underline">exemples de démarche</Link>, <Link href="/blog" className="underline">conseils du blog</Link> ou <Link href="/contact" className="underline">me contacter</Link>.
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="px-4 py-20">

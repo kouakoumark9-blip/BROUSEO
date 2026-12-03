@@ -162,6 +162,35 @@ export function PlaceTemplate({ p }: { p: Place }) {
         </section>
       )}
 
+      {/* Déroulement */}
+      <section className="bg-white px-4 py-20" aria-labelledby="etapes">
+        <div className="mx-auto max-w-4xl">
+          <h2 id="etapes" className="text-3xl font-normal text-ink sm:text-4xl">Votre projet de référencement {p.inName}, étape par étape</h2>
+          <p className="mt-5 text-lg leading-relaxed text-slate-700">
+            {p.kind === "pays"
+              ? `Pour une entreprise ${p.inName}, le travail commence par la compréhension de votre marché, de vos clients et de la façon dont ils cherchent en ligne. Voici comment se déroule concrètement l'accompagnement.`
+              : `Pour une entreprise ${p.inName}, le référencement commence par ce que vos clients tapent réellement sur leur téléphone${p.districts.length ? `, par exemple en mentionnant ${p.districts.slice(0, 3).join(", ")}` : ""}. Voici comment se déroule concrètement l'accompagnement.`}
+          </p>
+          <ol className="mt-8 space-y-6">
+            {[
+              ["Échange et cadrage", `Nous parlons de votre activité${p.sectors.length ? `, qu'elle relève de ${p.sectors.slice(0, 3).map((x) => x.name.toLowerCase()).join(", ")} ou d'un autre domaine` : ""}, de votre zone d'intervention et de vos objectifs : plus d'appels, de visites en boutique, de commandes ou de demandes de devis.`],
+              ["Analyse de votre présence actuelle", "J'examine votre site, votre fiche Google Business Profile, vos coordonnées sur le web et vos concurrents locaux, pour repérer ce qui bloque et ce qui peut progresser rapidement."],
+              ["Plan d'action priorisé", "Je vous remets des actions classées par effet attendu et par effort : correction technique, pages à créer, fiche Google à compléter, contenus à rédiger, avis à collecter."],
+              ["Mise en œuvre", "Je réalise les actions retenues ou je vous accompagne pour les réaliser vous-même : optimisation du site, création de pages utiles, fiche Maps, données structurées, connexion de Search Console."],
+              ["Mesure et ajustements", "Chaque mois, je vous communique des indicateurs concrets (requêtes, clics, appels, demandes) et nous décidons ensemble des priorités du mois suivant."],
+            ].map(([t, d], i) => (
+              <li key={t} className="flex gap-5">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ink text-sm font-medium text-white">{i + 1}</span>
+                <div><h3 className="text-xl font-medium text-ink">{t}</h3><p className="mt-1 text-slate-700">{d}</p></div>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-8 text-slate-700">
+            Les délais dépendent de votre secteur, de la concurrence et de l'état de départ de votre site. Aucune position n'est garantie : je m'engage sur la méthode et sur le suivi. Pour en savoir plus, consultez nos <Link href="/tarifs" className="underline">formules</Link>, le <Link href="/blog" className="underline">blog</Link> ou la page <Link href="/referencement-google-seo" className="underline">référencement Google (SEO)</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="px-4 py-20">
         <h2 className="mx-auto max-w-3xl text-3xl font-normal text-ink sm:text-5xl">Questions fréquentes {p.inName}</h2>
