@@ -19,7 +19,10 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
   const url = `${SITE.url}${path}`;
   const country = PLACES.find((x) => x.kind === "pays" && x.slug === p.countrySlug);
   const nearby = p.nearby.map(getPlace).filter((x): x is Place => !!x);
-  const faq = [...cfg.extraFaq(p), ...sp.faq];
+  const k = LOCAL_SERVICE_SLUGS.indexOf(cfg.slug as (typeof LOCAL_SERVICE_SLUGS)[number]);
+  const rot = <T,>(a: T[], n: number) => (a.length ? Array.from({ length: Math.min(n, a.length) }, (_, i) => a[(k + i) % a.length]) : []);
+  const faq = [...cfg.extraFaq(p), ...sp.faq.slice(0, 1), ...rot(p.faq, 3)];
+  const sectors = p.sectors.length ? [...p.sectors.slice(k % p.sectors.length), ...p.sectors.slice(0, k % p.sectors.length)].slice(0, 6) : [];
   const crumbs = [
     { name: "Accueil", href: "/" },
     { name: sp.tag, href: `/${cfg.slug}` },
@@ -65,6 +68,17 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
 
       <EnBref items={cfg.enBref(p)} />
 
+      <section className="mx-auto max-w-7xl px-4 py-20" aria-labelledby="contexte">
+        <h2 id="contexte" className="max-w-4xl text-3xl font-normal leading-tight text-ink sm:text-5xl">{sp.tag} {p.inName} : le contexte local</h2>
+        <p className="mt-8 max-w-4xl text-lg text-slate-700">{k < 2 ? p.economy : p.searchHabits}</p>
+        <dl className="mt-10 grid gap-8 sm:grid-cols-3">
+          {p.figures.map((f) => (<div key={f.l}><dt className="text-3xl font-light text-ink sm:text-4xl">{f.v}</dt><dd className="mt-2 text-sm text-slate-600">{f.l}</dd></div>))}
+        </dl>
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {rot(p.whyLocal, 2).map((w, i) => (<article key={w.title} className={`${["bg-sand", "bg-sage"][i % 2]} rounded-xl p-8`}><h3 className="text-xl font-medium text-ink">{w.title}</h3><p className="mt-3 text-slate-700">{w.text}</p></article>))}
+        </div>
+      </section>
+
       <section className="px-4 py-20">
         <h2 className="mx-auto max-w-4xl text-center text-3xl font-normal text-ink sm:text-5xl">Ce que je mets en place {p.inName}</h2>
         <ul className="mx-auto mt-14 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -78,15 +92,15 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
         </ul>
       </section>
 
-      {p.sectors.length > 0 && (
+      {sectors.length > 0 && (
         <section className="bg-sand px-4 py-20">
           <div className="mx-auto max-w-7xl">
             <h2 className="max-w-3xl text-3xl font-normal text-ink sm:text-5xl">Pour quels métiers {p.inName} ?</h2>
             <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {p.sectors.slice(0, 6).map((s, i) => (
+              {sectors.map((s, i) => (
                 <li key={s.name} className={`${["bg-white", "bg-sage", "bg-white"][i % 3]} rounded-xl p-7`}>
                   <h3 className="text-xl font-medium text-ink">{s.name}</h3>
-                  <p className="mt-2 text-slate-700">{cfg.sectorAngle(s.name, p)}</p>
+                  <p className="mt-2 text-slate-700">{s.text}</p>
                 </li>
               ))}
             </ul>
@@ -94,6 +108,18 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
           </div>
         </section>
       )}
+
+      <section className="mx-auto grid max-w-7xl gap-12 px-4 py-20 lg:grid-cols-2">
+        <div>
+          <p className="inline-block rounded-full bg-sand px-4 py-1 text-xs font-medium text-ink">Exemple illustratif</p>
+          <h2 className="mt-4 text-3xl font-normal leading-tight text-ink sm:text-4xl">{p.caseStudy.title}</h2>
+          <p className="mt-5 text-lg text-slate-700">{p.caseStudy.context}</p>
+          <p className="mt-6 rounded-xl bg-sage p-6 text-ink">{p.caseStudy.goal}</p>
+        </div>
+        <ul className="space-y-3 self-center">
+          {p.caseStudy.actions.map((a) => (<li key={a} className="flex gap-3 border-b border-slate-200 pb-3 text-slate-800"><Icon name="check" className="mt-1 w-5 h-5 shrink-0" />{a}</li>))}
+        </ul>
+      </section>
 
       <section className="bg-sage px-4 py-20">
         <div className="mx-auto max-w-4xl">
@@ -106,7 +132,7 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
               </li>
             ))}
           </ol>
-          <p className="mt-8 text-sm text-slate-800">Les délais et résultats varient selon votre secteur, votre concurrence et votre point de départ. Aucun résultat précis n'est garanti. Détails sur la page <Link href={`/${cfg.slug}`} className="underline">{sp.tag}</Link>, les <Link href="/tarifs" className="underline">formules</Link> et le <Link href="/blog" className="underline">blog</Link>.</p>
+          <p className="mt-8 text-sm text-slate-800">Aucun résultat précis n'est garanti. Détails : <Link href={`/${cfg.slug}`} className="underline">{sp.tag}</Link>, les <Link href="/tarifs" className="underline">formules</Link> et le <Link href="/blog" className="underline">blog</Link>.</p>
         </div>
       </section>
 
