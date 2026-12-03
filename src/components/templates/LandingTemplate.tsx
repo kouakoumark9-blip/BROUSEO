@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EnBref } from "@/components/seo/EnBref";
 import type { ServicePage } from "@/data/services";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
@@ -12,7 +13,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
   const url = isHome ? SITE.url : `${SITE.url}/${p.slug}`;
   const org = { "@type": "ProfessionalService", name: SITE.name, url: SITE.url, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } };
   const ld = isHome ? [
-    { "@context": "https://schema.org", ...org, description: p.metaDesc, telephone: SITE.phone, email: SITE.email, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"] },
+    { "@context": "https://schema.org", ...org, description: p.metaDesc, email: SITE.email, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"] },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ] : [
     { "@context": "https://schema.org", "@type": "Service", name: p.tag, description: p.metaDesc, url, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"], provider: { "@type": "ProfessionalService", name: SITE.name, url: SITE.url, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } } },
@@ -50,6 +51,15 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           </div>
         </div>
       </section>
+
+      <EnBref items={[
+        ["Qui ?", "Brou SEO, consultant SEO freelance et spécialiste e-commerce à Abidjan"],
+        ["Service", p.tag],
+        ["Pour qui ?", "Entreprises, commerces et boutiques de Côte d'Ivoire et d'Afrique de l'Ouest"],
+        ["Comment ?", "Audit gratuit, plan d'action, mise en œuvre puis suivi mensuel"],
+        ["Tarif", "Sur devis, après un audit gratuit"],
+        ["Délai de réponse", "Sous 24 h ouvrées"],
+      ]} />
 
       {/* Ce que je mets en place */}
       <section className="px-4 py-20">

@@ -25,7 +25,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.desc, datePublished: p.date, dateModified: p.date, inLanguage: "fr", author: { "@type": "Person", name: "Brou" }, publisher: { "@type": "Organization", name: SITE.name, url: SITE.url }, mainEntityOfPage: `${SITE.url}/blog/${p.slug}` }} />
       <PageHero crumb="Blog" title={p.title} intro={`${new Date(p.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })} · ${p.read} de lecture`} />
       <article className={`mx-auto max-w-3xl px-4 py-14 ${PROSE}`}>
-        <p className="!mt-0 text-lg">{p.desc}</p>
+        <p className="!mt-0 rounded-xl bg-sand p-5 text-lg"><strong>En bref : </strong>{p.desc}</p>
         {p.body.map((s) => (
           <section key={s.h}>
             <h2>{s.h}</h2>

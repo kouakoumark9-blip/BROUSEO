@@ -6,6 +6,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE } from "@/lib/site";
 
 const poppins = DM_Sans({ subsets: ["latin"], weight: ["300", "400", "500", "700"], variable: "--font-poppins", display: "swap" });
@@ -26,6 +27,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr-CI" className={poppins.variable}>
       <body className="font-sans antialiased">
+        <JsonLd data={[
+          { "@context": "https://schema.org", "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, inLanguage: "fr", publisher: { "@id": `${SITE.url}/#org` } },
+          { "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" }, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"], knowsAbout: ["Référencement naturel (SEO)", "SEO local", "Google Business Profile", "Google Search Console", "Google Merchant Center", "Création de sites web"] },
+        ]} />
         <Header />
         <main>{children}</main>
         <LogoStrip />

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EnBref } from "@/components/seo/EnBref";
 import type { Place } from "@/data/places/types";
 import { getPlace, placeUrl, PLACES } from "@/data/places";
 import { SERVICES, SITE, whatsappLink } from "@/lib/site";
@@ -24,7 +25,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
   const msg = `Bonjour Brou SEO, je souhaite un devis pour le référencement Google ${p.inName}.`;
 
   const ld = [
-    { "@context": "https://schema.org", "@type": "ProfessionalService", name: `${SITE.name} - Consultant SEO ${p.inName}`, url, description: p.intro[0], telephone: SITE.phone, email: SITE.email,
+    { "@context": "https://schema.org", "@type": "ProfessionalService", name: `${SITE.name} - Consultant SEO ${p.inName}`, url, description: p.intro[0], email: SITE.email,
       areaServed: { "@type": p.kind === "pays" ? "Country" : "City", name: p.name }, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } },
     { "@context": "https://schema.org", "@type": "Service", serviceType: "Référencement Google (SEO)", name: `Référencement Google ${p.inName}`, url, areaServed: p.name, provider: { "@type": "ProfessionalService", name: SITE.name, url: SITE.url } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
@@ -64,6 +65,15 @@ export function PlaceTemplate({ p }: { p: Place }) {
           </div>
         </div>
       </section>
+
+      <EnBref items={[
+        ["Qui ?", "Brou SEO, consultant SEO freelance basé à Abidjan"],
+        ["Pour qui ?", `Entreprises, commerces et boutiques en ligne ${p.inName}`],
+        ["Quoi ?", "Référencement Google, fiche Google Maps, site web rapide, Search Console et Merchant Center"],
+        ["Comment ?", "Audit gratuit, plan d'action, mise en œuvre puis suivi mensuel des résultats"],
+        ["Délai de réponse", "Sous 24 h ouvrées, devis gratuit et sans engagement"],
+        ["Intervention", `${p.inName}, à distance ou sur place selon le projet`],
+      ]} />
 
       {/* 6 services */}
       <section className="mx-auto max-w-7xl px-4 py-20">
