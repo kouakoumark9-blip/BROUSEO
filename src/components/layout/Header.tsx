@@ -41,7 +41,7 @@ export function Header() {
           <Dropdown label="Services" items={services} />
           <Dropdown label="Zones d'intervention" items={ZONES} />
           {NAV.slice(1).map((n) => <Link key={n.href} href={n.href} className="hover:text-brand">{n.label}</Link>)}
-          <Link href="/contact" className="rounded-full bg-accent px-5 py-2.5 font-semibold text-white hover:bg-orange-600">Devis gratuit →</Link>
+          <Link href="/contact" className="rounded-full bg-accent px-5 py-2.5 font-semibold text-white hover:bg-orange-600">Devis gratuit</Link>
         </nav>
         <button className="lg:hidden p-2" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
           <Icon name={open ? "close" : "menu"} />

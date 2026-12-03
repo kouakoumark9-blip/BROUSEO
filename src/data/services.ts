@@ -34,7 +34,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
   },
   "creation-site-web": {
-    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan | SEO Afrique", metaDesc: "Création de sites web rapides, mobile first et optimisés SEO à Abidjan. Site vitrine, e-commerce et sur mesure pour entreprises ivoiriennes.",
+    slug: "creation-site-web", metaTitle: "Création de site web à Abidjan", metaDesc: "Création de sites web rapides, mobile first et optimisés SEO à Abidjan. Site vitrine, e-commerce et sur mesure pour entreprises ivoiriennes.",
     tag: "Création de sites web", h1: "Un site web rapide, beau et pensé pour Google",
     intro: "Votre site est votre meilleur commercial, ouvert 24 h sur 24. Nous le concevons mobile first, léger et prêt pour le référencement dès le premier jour.", cta: "Demander un devis de site web",
     features: [

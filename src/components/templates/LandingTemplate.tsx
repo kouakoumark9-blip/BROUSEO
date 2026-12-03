@@ -4,14 +4,19 @@ import { SectorTabs } from "./SectorTabs";
 import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
-import { SITE, whatsappLink } from "@/lib/site";
+import { SERVICES, SITE, whatsappLink } from "@/lib/site";
 
 const PASTEL = ["bg-sky-200", "bg-amber-200", "bg-emerald-200", "bg-rose-200"];
 const BADGE = ["rounded-full", "rounded-2xl", "rounded-xl"];
 
 export function LandingTemplate({ p }: { p: ServicePage }) {
-  const url = `${SITE.url}/${p.slug}`;
-  const ld = [
+  const isHome = !p.slug;
+  const url = isHome ? SITE.url : `${SITE.url}/${p.slug}`;
+  const org = { "@type": "ProfessionalService", name: SITE.name, url: SITE.url, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } };
+  const ld = isHome ? [
+    { "@context": "https://schema.org", ...org, description: p.metaDesc, telephone: SITE.phone, email: SITE.email, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"] },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  ] : [
     { "@context": "https://schema.org", "@type": "Service", name: p.tag, description: p.metaDesc, url, areaServed: ["Côte d'Ivoire", "Afrique de l'Ouest"], provider: { "@type": "ProfessionalService", name: SITE.name, url: SITE.url, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Accueil", item: SITE.url }, { "@type": "ListItem", position: 2, name: p.tag, item: url }] },
@@ -19,9 +24,11 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
   return (
     <>
       <JsonLd data={ld} />
-      <nav aria-label="Fil d'Ariane" className="mx-auto max-w-7xl px-4 pt-6 text-sm text-slate-500">
-        <Link href="/" className="hover:text-brand">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
-      </nav>
+      {!isHome && (
+        <nav aria-label="Fil d'Ariane" className="mx-auto max-w-7xl px-4 pt-6 text-sm text-slate-500">
+          <Link href="/" className="hover:text-brand">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
+        </nav>
+      )}
 
       {/* Hero centré */}
       <section className="px-4 pt-10 pb-12 text-center">
@@ -71,6 +78,21 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           <p className="mt-10 text-sm text-slate-400">Les résultats sont propres à chaque client et peuvent varier.</p>
         </div>
       </section>
+
+      {isHome && (
+        <section id="services" className="mx-auto max-w-7xl px-4 py-16">
+          <h2 className="text-center text-3xl font-bold text-slate-900 sm:text-5xl">Mes services</h2>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.map((s) => (
+              <Link key={s.slug} href={`/${s.slug}`} className="rounded-3xl bg-slate-50 p-7 transition hover:-translate-y-1 hover:shadow-lg">
+                <Icon name={s.icon} className="w-9 h-9 text-brand" />
+                <h3 className="mt-4 text-xl font-semibold text-slate-900">{s.title}</h3>
+                <p className="mt-2 text-slate-600">{s.short}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Insights */}
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 md:grid-cols-2">
@@ -122,7 +144,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           <div>
             <h2 className="text-3xl font-bold">Parlons de votre projet</h2>
             <p className="mt-4 text-blue-100">Devis gratuit sous 24 h. Basés à Abidjan, nous intervenons dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
-            <a href={whatsappLink(`Bonjour SEO Afrique, je souhaite un devis pour : ${p.tag}.`)} className="mt-6 inline-block rounded-full bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
+            <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className="mt-6 inline-block rounded-full bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
           </div>
           <div className="text-slate-900"><ContactForm /></div>
         </div>

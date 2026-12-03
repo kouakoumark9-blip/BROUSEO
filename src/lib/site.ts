@@ -1,7 +1,7 @@
 export const SITE = {
-  name: "SEO Afrique",
+  name: "Brou SEO",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://seo-afrique.vercel.app",
-  email: "contact@seo-afrique.ci",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "contact@brouseo.com",
   phone: "+225 07 00 00 00 00",
   whatsapp: "2250700000000",
   address: { locality: "Abidjan", country: "CI", region: "Lagunes" },
@@ -10,7 +10,7 @@ export const SITE = {
   gsc: process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "",
 };
 
-export const whatsappLink = (msg = "Bonjour SEO Afrique, je souhaite un devis gratuit.") =>
+export const whatsappLink = (msg = "Bonjour Brou SEO, je souhaite un devis gratuit.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 export const SERVICES = [
