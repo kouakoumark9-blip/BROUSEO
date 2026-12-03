@@ -15,7 +15,7 @@ export const HOME_PAGE: ServicePage = {
     { title: "Mesurez chaque résultat", text: "Google Search Console et Analytics en place pour suivre positions, visites, appels et demandes de devis." },
   ],
   benefits: [
-    { title: "Faites découvrir ce que vous vendez", text: "Attirez les acheteurs qui recherchent vos produits. Vos articles populaires sont mis en avant dans Google et sur votre site." },
+    { title: "Faites découvrir ce que vous vendez", text: "Attirez les acheteurs qui recherchent vos produits. Vos articles populaires sont mis en avant dans Google et sur votre site.", img: { src: "/produits-maps.webp", alt: "Fiche Google d'une boutique de pagnes wax avec produits, prix, services et bouton Commander sur WhatsApp" } },
     { title: "Offrez plusieurs façons d'acheter", text: "Commande en ligne, WhatsApp, appel, retrait ou livraison : chaque option est visible dès la recherche." },
     { title: "Transformez les acheteurs en clients fidèles", text: "Avis, actualités et offres pour que votre présence en ligne devienne votre seconde vitrine.", img: { src: "/clients-fideles.webp", alt: "Poignée de main entre un consultant et une cliente après un accord" } },
   ],
