@@ -6,7 +6,7 @@ import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
 
-const PASTEL = ["bg-sky-200", "bg-amber-200", "bg-emerald-200", "bg-rose-200"];
+const BARS = ["border-l-brand", "border-l-orange-500", "border-l-emerald-500"];
 
 export function PlaceTemplate({ p }: { p: Place }) {
   const url = `${SITE.url}${placeUrl(p)}`;
@@ -44,50 +44,58 @@ export function PlaceTemplate({ p }: { p: Place }) {
         </ol>
       </nav>
 
-      {/* Hero centré (même style que Google Business Profile) */}
-      <section className="px-4 pt-10 pb-12 text-center">
-        <h1 className="mx-auto max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-6xl">Consultant SEO et référencement Google {p.inName}</h1>
-        <div className="mx-auto mt-6 max-w-3xl space-y-4 text-lg text-slate-600">
-          {p.intro.map((t) => <p key={t.slice(0, 30)}>{t}</p>)}
+      {/* Hero : texte à gauche, visuel à droite */}
+      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pt-10 pb-16 lg:grid-cols-[1.05fr_1fr]">
+        <div>
+          <p className="inline-block rounded-md bg-orange-100 px-3 py-1 text-sm font-semibold text-orange-700">Consultant SEO freelance · {p.name}</p>
+          <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">Consultant SEO et référencement Google {p.inName}</h1>
+          <div className="mt-5 space-y-4 text-lg text-slate-600">
+            {p.intro.map((t) => <p key={t.slice(0, 30)}>{t}</p>)}
+          </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/contact" className="rounded-lg bg-orange-500 px-7 py-3.5 font-semibold text-white hover:bg-orange-400">Demander un devis gratuit</Link>
+            <a href={whatsappLink(msg)} className="rounded-lg border border-slate-300 px-7 py-3.5 font-semibold text-slate-800 hover:border-brand hover:text-brand">WhatsApp</a>
+          </div>
         </div>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link href="/contact" className="rounded-full bg-blue-600 px-8 py-3.5 font-semibold text-white hover:bg-blue-500">Demander un devis gratuit</Link>
-          <a href={whatsappLink(msg)} className="rounded-full bg-[#25D366] px-8 py-3.5 font-semibold text-white">WhatsApp</a>
-        </div>
-        <div className="mx-auto mt-12 max-w-6xl overflow-hidden rounded-[2.5rem]">
+        <div className="overflow-hidden rounded-2xl shadow-xl ring-1 ring-slate-200">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="h-auto w-full min-h-[22rem] object-cover object-center sm:min-h-0" fetchPriority="high" />
+          <img src="/hero-maps.webp" alt={`Exemple de fiche Google Maps pour une entreprise ${p.inName}`} width={1672} height={941} className="h-full w-full min-h-[20rem] object-cover object-center" fetchPriority="high" />
         </div>
       </section>
 
       {/* 6 services */}
-      <section className="px-4 py-16">
-        <h2 className="mx-auto max-w-4xl text-center text-3xl font-bold text-slate-900 sm:text-5xl">Mes 6 services {p.inName}</h2>
-        <ul className="mx-auto mt-10 flex max-w-7xl snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 lg:grid lg:snap-none lg:grid-cols-3 lg:overflow-visible">
-          {SERVICES.map((s, i) => (
-            <li key={s.slug} className={`${PASTEL[i % 4]} min-w-[85%] snap-center rounded-[2rem] p-8 sm:min-w-[60%] lg:min-w-0`}>
-              <Icon name={s.icon} className="w-8 h-8 text-slate-900" />
-              <h3 className="mt-3 text-2xl font-semibold text-slate-900"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
-              <p className="mt-2 text-slate-800">{p.services[i]}</p>
-            </li>
-          ))}
-        </ul>
+      <section className="bg-slate-50 px-4 py-16">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="max-w-3xl text-3xl font-bold text-slate-900 sm:text-4xl">Mes 6 services {p.inName}</h2>
+          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.map((s, i) => (
+              <li key={s.slug} className={`rounded-xl border border-slate-200 border-l-4 ${BARS[i % 3]} bg-white p-6`}>
+                <Icon name={s.icon} className="w-7 h-7 text-brand" />
+                <h3 className="mt-3 text-xl font-semibold text-slate-900"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
+                <p className="mt-2 text-slate-600">{p.services[i]}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* Pourquoi local */}
-      <section className="bg-[#202124] px-4 py-16 text-white">
+      <section className="bg-[#0a2540] px-4 py-16 text-white">
         <div className="mx-auto max-w-6xl">
-          <h2 className="text-center text-3xl font-bold sm:text-4xl">Pourquoi le référencement local {p.inName}</h2>
-          <p className="mx-auto mt-6 max-w-3xl text-slate-300">{p.economy}</p>
-          <p className="mx-auto mt-4 max-w-3xl text-slate-300">{p.searchHabits}</p>
+          <h2 className="text-3xl font-bold sm:text-4xl">Pourquoi le référencement local {p.inName}</h2>
+          <p className="mt-6 max-w-3xl text-slate-300">{p.economy}</p>
+          <p className="mt-4 max-w-3xl text-slate-300">{p.searchHabits}</p>
           <ul className="mt-10 grid gap-4 sm:grid-cols-3">
-            {p.figures.map((f) => (<li key={f.l} className="rounded-2xl bg-white/10 p-5 text-center"><p className="text-2xl font-bold text-emerald-300">{f.v}</p><p className="mt-1 text-sm text-slate-300">{f.l}</p></li>))}
+            {p.figures.map((f) => (<li key={f.l} className="rounded-xl bg-white/10 p-5"><p className="text-2xl font-bold text-orange-300">{f.v}</p><p className="mt-1 text-sm text-slate-300">{f.l}</p></li>))}
           </ul>
-          <div className="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 md:grid md:snap-none md:grid-cols-3 md:overflow-visible">
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
             {p.whyLocal.map((w, i) => (
-              <article key={w.title} className={`${["bg-sky-200", "bg-amber-200", "bg-emerald-200"][i % 3]} min-w-[85%] snap-center rounded-[2rem] p-8 text-slate-900 md:min-w-0`}>
-                <h3 className="text-xl font-semibold">{w.title}</h3>
-                <p className="mt-2 text-slate-800">{w.text}</p>
+              <article key={w.title} className="overflow-hidden rounded-2xl bg-white text-slate-900">
+                <div className={`h-1.5 ${["bg-brand", "bg-orange-500", "bg-emerald-500"][i % 3]}`} />
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold">{w.title}</h3>
+                  <p className="mt-2 text-slate-600">{w.text}</p>
+                </div>
               </article>
             ))}
           </div>
@@ -98,7 +106,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
       <section className="mx-auto max-w-6xl px-4 py-16">
         <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">Les secteurs que j'accompagne {p.inName}</h2>
         <ul className="mt-8 grid gap-4 md:grid-cols-2">
-          {p.sectors.map((s) => (<li key={s.name} className="rounded-2xl border border-slate-200 p-5"><h3 className="font-semibold text-slate-900">{s.name}</h3><p className="mt-1 text-slate-600">{s.text}</p></li>))}
+          {p.sectors.map((s) => (<li key={s.name} className="rounded-xl border border-slate-200 p-5"><h3 className="font-semibold text-slate-900">{s.name}</h3><p className="mt-1 text-slate-600">{s.text}</p></li>))}
         </ul>
       </section>
 
@@ -139,10 +147,10 @@ export function PlaceTemplate({ p }: { p: Place }) {
 
       {/* FAQ */}
       <section className="px-4 py-16">
-        <h2 className="text-center text-3xl font-bold text-slate-900 sm:text-4xl">Questions fréquentes {p.inName}</h2>
+        <h2 className="mx-auto max-w-3xl text-3xl font-bold text-slate-900 sm:text-4xl">Questions fréquentes {p.inName}</h2>
         <div className="mx-auto mt-10 max-w-3xl space-y-3">
           {p.faq.map((f) => (
-            <details key={f.q} className="group rounded-3xl border border-slate-200 bg-white px-6 py-5">
+            <details key={f.q} className="group rounded-xl border border-slate-200 bg-white px-6 py-5">
               <summary className="flex cursor-pointer list-none items-center justify-between font-medium text-slate-900">{f.q}<span className="text-2xl text-slate-500 transition group-open:rotate-45">+</span></summary>
               <p className="mt-3 text-slate-600">{f.a}</p>
             </details>
@@ -156,7 +164,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
           <div>
             <h2 className="text-3xl font-bold">Demandez votre devis gratuit {p.inName}</h2>
             <p className="mt-4 text-blue-100">Réponse sous 24 h, audit de visibilité offert et sans engagement.</p>
-            <a href={whatsappLink(msg)} className="mt-6 inline-block rounded-full bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
+            <a href={whatsappLink(msg)} className="mt-6 inline-block rounded-lg bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
           </div>
           <div className="text-slate-900"><ContactForm /></div>
         </div>

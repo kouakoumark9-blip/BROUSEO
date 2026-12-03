@@ -45,7 +45,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     ],
     benefits: [
       { title: "Inspirez confiance dès la première visite", text: "Un design professionnel qui rassure et donne envie de vous contacter." },
-      { title: "Transformez les visiteurs en clients", text: "Boutons WhatsApp, formulaires de devis et appels à l'action bien placés." },
+      { title: "Faites passer le visiteur à l'action", text: "Boutons WhatsApp, formulaires de devis et appels à l'action bien placés." },
       { title: "Gérez-le sans développeur", text: "Un espace simple pour modifier textes, photos et articles." },
     ],
     result: { quote: "Notre nouveau site se charge en moins de deux secondes et nous recevons des demandes chaque jour via WhatsApp.", author: "Gérante d'une boutique de mode, Marcory", stat: "< 2 s de chargement" },
@@ -144,7 +144,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { title: "Prêt pour Google Ads", text: "Flux compatible avec les campagnes Shopping quand vous le souhaitez." },
     ],
     benefits: [
-      { title: "Faites découvrir vos produits", text: "Les acheteurs voient votre catalogue avant même de visiter votre site." },
+      { title: "Montrez votre catalogue dans Google", text: "Les acheteurs voient votre catalogue avant même de visiter votre site." },
       { title: "Des clients plus qualifiés", text: "Ils voient prix et photo avant de cliquer : moins de curieux, plus d'acheteurs." },
       { title: "Un flux toujours à jour", text: "Stocks et prix synchronisés automatiquement avec votre boutique." },
     ],
