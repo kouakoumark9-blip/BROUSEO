@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ServicePage } from "@/data/services";
-import { SectorTabs } from "./SectorTabs";
+import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
@@ -19,51 +19,83 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Accueil", item: SITE.url }, { "@type": "ListItem", position: 2, name: p.tag, item: url }] },
   ];
+  const cardStyle = ["bg-white shadow-2xl shadow-slate-300/60", "bg-sand", "bg-sage", "bg-ink text-white"];
+  const icons = ["search", "globe", "chart", "check"];
   return (
     <>
       <JsonLd data={ld} />
-      {!isHome && (
-        <nav aria-label="Fil d'Ariane" className="mx-auto max-w-7xl px-4 pt-6 text-sm text-slate-500">
-          <Link href="/" className="hover:text-brand">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
-        </nav>
-      )}
 
-      {/* Hero : texte à gauche, visuel à droite */}
-      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pt-10 pb-16 lg:grid-cols-[1.05fr_1fr]">
-        <div>
-          <p className="inline-block rounded-md bg-orange-100 px-3 py-1 text-sm font-semibold text-orange-700">Consultant SEO freelance · Abidjan</p>
-          <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">{p.h1}</h1>
-          <p className="mt-5 text-lg text-slate-600">{p.intro}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/contact" className="rounded-lg bg-orange-500 px-7 py-3.5 font-semibold text-white hover:bg-orange-400">{p.cta}</Link>
-            <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className="rounded-lg border border-slate-300 px-7 py-3.5 font-semibold text-slate-800 hover:border-brand hover:text-brand">WhatsApp</a>
+      {/* Hero : texte à gauche, grande image à droite */}
+      <section className="bg-sand">
+        <div className="mx-auto grid max-w-7xl lg:grid-cols-2">
+          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14">
+            {!isHome && (
+              <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-600">
+                <Link href="/" className="hover:underline">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
+              </nav>
+            )}
+            <h1 className="text-4xl font-normal leading-[1.08] text-ink sm:text-6xl">{p.h1}</h1>
+            <p className="mt-6 max-w-xl text-lg text-slate-700">{p.intro}</p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Link href="/contact" className={PILL_DARK}>{p.cta}</Link>
+              <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className={PILL_LINE}>WhatsApp</a>
+            </div>
+            <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-700">
+              {["Devis gratuit", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4" />{t}</li>))}
+            </ul>
           </div>
-          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600">
-            {["Devis gratuit", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4 text-growth" />{t}</li>))}
-          </ul>
-        </div>
-        <div className="overflow-hidden rounded-2xl shadow-xl ring-1 ring-slate-200">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="h-full w-full min-h-[20rem] object-cover object-center" fetchPriority="high" />
+          <div className="relative min-h-[20rem] lg:min-h-[34rem]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="absolute inset-0 h-full w-full object-cover object-center" fetchPriority="high" />
+          </div>
         </div>
       </section>
 
       {/* Ce que je mets en place */}
-      <section className="bg-slate-50 px-4 py-16">
+      <section className="px-4 py-20">
+        <h2 className="mx-auto max-w-4xl text-center text-3xl font-normal text-ink sm:text-5xl">Ce que je mets en place pour vous</h2>
+        <p className="mx-auto mt-5 max-w-2xl text-center text-slate-600">Des actions concrètes pour que votre entreprise apparaisse au bon moment, là où vos clients cherchent.</p>
+        <ul className="mx-auto mt-14 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {p.features.map((f, i) => (
+            <li key={f.title} className={`${cardStyle[i % 4]} rounded-xl p-8`}>
+              <Icon name={icons[i % 4]} className="w-9 h-9" />
+              <h3 className="mt-14 text-xl font-medium">{f.title}</h3>
+              <p className={`mt-3 text-sm leading-relaxed ${i % 4 === 3 ? "text-slate-300" : "text-slate-700"}`}>{f.text}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* Insights + chiffres + image */}
+      <section className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 lg:grid-cols-2">
+        <div>
+          <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">{p.insights.title}</h2>
+          <p className="mt-6 max-w-xl text-lg text-slate-700">{p.insights.text}</p>
+          <dl className="mt-10 grid grid-cols-2 gap-8">
+            {p.insights.stats.map((s) => (<div key={s.l}><dt className="text-3xl font-light leading-tight text-ink sm:text-4xl">{s.v}</dt><dd className="mt-2 text-sm text-slate-600">{s.l}</dd></div>))}
+          </dl>
+          <Link href="/contact" className={`${PILL_DARK} mt-10`}>{p.cta}</Link>
+        </div>
+        <div className="overflow-hidden">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/clients-fideles.webp" alt="Poignée de main entre un consultant SEO et une cliente après un accord" width={1672} height={941} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+        </div>
+      </section>
+
+      {/* Bénéfices (avec visuels si disponibles) */}
+      <section className="bg-sand px-4 py-20">
         <div className="mx-auto max-w-7xl">
-          <h2 className="max-w-3xl text-3xl font-bold text-slate-900 sm:text-4xl">Ce que je mets en place pour vous</h2>
-          <p className="mt-3 max-w-2xl text-slate-600">Des actions concrètes pour que votre entreprise apparaisse au bon moment, là où vos clients cherchent.</p>
-          <ul className="mt-10 grid gap-5 md:grid-cols-2">
-            {p.features.map((f, i) => (
-              <li key={f.title} className="overflow-hidden rounded-xl border border-slate-200 border-l-4 border-l-brand bg-white">
-                {f.img && (
+          <h2 className="max-w-3xl text-3xl font-normal text-ink sm:text-5xl">Ce que vous y gagnez</h2>
+          <ul className="mt-12 grid items-start gap-6 md:grid-cols-3">
+            {p.benefits.map((b) => (
+              <li key={b.title} className="flex flex-col overflow-hidden rounded-xl bg-white">
+                {b.img && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={f.img.src} alt={f.img.alt} width={1672} height={941} loading="lazy" className="aspect-video w-full object-cover" />
+                  <img src={b.img.src} alt={b.img.alt} width={1672} height={941} loading="lazy" className="aspect-video w-full object-cover" />
                 )}
-                <div className="p-6">
-                  <span className="text-sm font-bold text-orange-500">{String(i + 1).padStart(2, "0")}</span>
-                  <h3 className="mt-1 text-xl font-semibold text-slate-900">{f.title}</h3>
-                  <p className="mt-2 text-slate-600">{f.text}</p>
+                <div className="p-7">
+                  <h3 className="text-xl font-medium text-ink">{b.title}</h3>
+                  <p className="mt-3 text-slate-600">{b.text}</p>
                 </div>
               </li>
             ))}
@@ -71,76 +103,58 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         </div>
       </section>
 
-      {/* Section sombre à onglets + exemple de réussite */}
-      <section className="bg-[#0a2540] px-4 py-16">
-        <div className="mx-auto max-w-7xl">
-          <SectorTabs cards={p.benefits} ctaHref="/contact" />
-          <h2 className="mt-20 text-3xl font-bold text-white sm:text-4xl">Un exemple de ce que vous pouvez viser</h2>
-          <figure className="mt-10 max-w-4xl border-l-4 border-orange-400 pl-6">
-            <div>
-              <p className="inline-block rounded-full bg-orange-400 px-4 py-1 text-sm font-semibold text-slate-900">{p.result.stat}</p>
-              <blockquote className="mt-4 text-2xl font-semibold leading-snug text-white sm:text-3xl">« {p.result.quote} »</blockquote>
-              <figcaption className="mt-4 text-slate-300">{p.result.author}</figcaption>
-            </div>
-          </figure>
-          <p className="mt-10 text-sm text-slate-400">Les résultats sont propres à chaque client et peuvent varier.</p>
-        </div>
-      </section>
-
       {isHome && (
-        <section id="services" className="mx-auto max-w-7xl px-4 py-16">
-          <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">Mes services</h2>
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {SERVICES.map((s) => (
-              <Link key={s.slug} href={`/${s.slug}`} className="rounded-xl border border-slate-200 bg-white p-7 transition hover:border-brand hover:shadow-lg">
-                <Icon name={s.icon} className="w-9 h-9 text-brand" />
-                <h3 className="mt-4 text-xl font-semibold text-slate-900">{s.title}</h3>
-                <p className="mt-2 text-slate-600">{s.short}</p>
-              </Link>
-            ))}
+        <section id="services" className="mx-auto max-w-7xl px-4 py-20">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes services, de la visibilité aux ventes</h2>
+            <Link href="/contact" className={PILL_LINE}>Consultation gratuite</Link>
           </div>
+          <p className="mt-5 max-w-2xl text-slate-600">Six leviers pour attirer des clients depuis Google et transformer vos visites en commandes.</p>
+          <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.map((s) => (
+              <li key={s.slug} className="flex gap-4">
+                <Icon name="arrow" className="mt-1 w-5 h-5 shrink-0 text-slate-400" />
+                <div>
+                  <h3 className="text-xl font-medium text-ink"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
+                  <p className="mt-2 text-slate-600">{s.short}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
-      {/* Insights */}
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 md:grid-cols-2">
-        <div className="rounded-xl bg-white p-6 shadow-xl ring-1 ring-slate-100">
-          <p className="text-sm text-slate-500">Performances · 30 derniers jours</p>
-          <svg viewBox="0 0 300 90" className="mt-3 w-full" aria-hidden="true"><path d="M0 70 C40 50 60 75 100 45 S160 60 200 40 S260 55 300 8 V90 H0Z" fill="#DBEAFE" /><path d="M0 70 C40 50 60 75 100 45 S160 60 200 40 S260 55 300 8" fill="none" stroke="#2563EB" strokeWidth="3" /></svg>
-          <div className="mt-4 grid grid-cols-2 gap-3">
-            {p.insights.stats.map((s) => (<div key={s.l} className="rounded-xl border p-4"><p className="text-2xl font-bold text-slate-900">{s.v}</p><p className="text-xs text-slate-500">{s.l}</p></div>))}
+      {/* Méthode + exemple */}
+      <section className="bg-sage px-4 py-20">
+        <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-2">
+          <div>
+            <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">Comment on travaille ensemble</h2>
+            <p className="mt-6 max-w-md text-lg text-slate-800">Un accompagnement clair, de la première discussion aux premiers résultats.</p>
+            <ol className="mt-10 space-y-6">
+              {p.steps.map((s, i) => (
+                <li key={s.title} className="flex gap-5">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-ink text-white">{i + 1}</span>
+                  <div><h3 className="text-xl font-medium text-ink">{s.title}</h3><p className="mt-1 text-slate-800">{s.text}</p></div>
+                </li>
+              ))}
+            </ol>
           </div>
-        </div>
-        <div>
-          <h2 className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">{p.insights.title}</h2>
-          <p className="mt-5 text-lg text-slate-600">{p.insights.text}</p>
-        </div>
-      </section>
-
-      {/* 3 étapes */}
-      <section className="bg-slate-50 px-4 py-20">
-        <div className="mx-auto max-w-5xl">
-        <h2 className="max-w-3xl text-3xl font-bold text-slate-900 sm:text-4xl">Comment on travaille ensemble</h2>
-        <p className="mt-3 max-w-xl text-slate-600">Un accompagnement clair, de la première discussion aux premiers résultats.</p>
-        <ol className="mt-12 grid gap-8 md:grid-cols-3">
-          {p.steps.map((s, i) => (
-            <li key={s.title}>
-              <span className="flex h-12 w-12 items-center justify-center rounded-lg bg-brand text-xl font-bold text-white">{i + 1}</span>
-              <h3 className="mt-4 text-xl font-semibold text-slate-900">{s.title}</h3>
-              <p className="mt-2 text-slate-600">{s.text}</p>
-            </li>
-          ))}
-        </ol>
+          <figure className="self-center rounded-xl bg-white p-8 sm:p-10">
+            <p className="inline-block rounded-full bg-sand px-4 py-1 text-xs font-medium text-ink">Exemple de résultat visé · {p.result.stat}</p>
+            <blockquote className="mt-5 text-2xl font-light leading-snug text-ink">« {p.result.quote} »</blockquote>
+            <figcaption className="mt-5 text-sm text-slate-600">{p.result.author}</figcaption>
+            <p className="mt-6 text-xs text-slate-500">Exemple illustratif. Les résultats varient selon le secteur, la concurrence et le point de départ.</p>
+          </figure>
         </div>
       </section>
 
       {/* FAQ */}
       <section className="px-4 py-20">
-        <h2 className="mx-auto max-w-3xl text-3xl font-bold text-slate-900 sm:text-4xl">Questions fréquentes</h2>
-        <div className="mx-auto mt-10 max-w-3xl space-y-3">
+        <h2 className="mx-auto max-w-3xl text-3xl font-normal text-ink sm:text-5xl">Questions fréquentes</h2>
+        <div className="mx-auto mt-10 max-w-3xl divide-y divide-slate-200 border-y border-slate-200">
           {p.faq.map((f) => (
-            <details key={f.q} className="group rounded-xl border border-slate-200 bg-white px-6 py-5">
-              <summary className="flex cursor-pointer list-none items-center justify-between font-medium text-slate-900">{f.q}<span className="text-2xl text-slate-500 transition group-open:rotate-45">+</span></summary>
+            <details key={f.q} className="group py-5">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-medium text-ink">{f.q}<span className="text-2xl font-light text-slate-500 transition group-open:rotate-45">+</span></summary>
               <p className="mt-3 text-slate-600">{f.a}</p>
             </details>
           ))}
@@ -148,14 +162,14 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
       </section>
 
       {/* CTA + formulaire */}
-      <section className="bg-brand px-4 py-16 text-white">
-        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2">
-          <div>
-            <h2 className="text-3xl font-bold">Parlons de votre projet</h2>
-            <p className="mt-4 text-blue-100">Devis gratuit sous 24 h. Basé à Abidjan, j'interviens dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
-            <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className="mt-6 inline-block rounded-lg bg-[#25D366] px-6 py-3 font-semibold text-white">Écrire sur WhatsApp</a>
+      <section className="bg-sand px-4 py-20">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
+          <div className="self-center">
+            <h2 className="text-3xl font-normal leading-tight text-ink sm:text-5xl">Parlons de votre projet</h2>
+            <p className="mt-6 max-w-md text-lg text-slate-700">Devis gratuit sous 24 h. Basé à Abidjan, j'interviens dans toute la Côte d'Ivoire et en Afrique de l'Ouest.</p>
+            <a href={whatsappLink(`Bonjour Brou SEO, je souhaite un devis pour : ${p.tag}.`)} className={`${PILL_DARK} mt-8`}>Écrire sur WhatsApp</a>
           </div>
-          <div className="text-slate-900"><ContactForm /></div>
+          <div><ContactForm /></div>
         </div>
       </section>
     </>
