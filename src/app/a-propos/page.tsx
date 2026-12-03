@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHero, Crumbs, PROSE } from "@/components/templates/PageShell";
+import { PageHero, Crumbs, PROSE, Steps, Faq } from "@/components/templates/PageShell";
 import { PILL_DARK } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
 
@@ -63,6 +63,29 @@ export default function Page() {
           ))}
         </ul>
       </section>
+      <Steps title="Comment nous travaillons ensemble au quotidien" intro="Travailler à distance ne veut pas dire travailler dans le flou. Voici le cadre habituel de la collaboration, adapté à votre rythme." items={[
+        ["Un canal simple", "WhatsApp pour les échanges rapides, appel ou visioconférence pour les points importants, e-mail pour les documents et les devis."],
+        ["Un accès clair à vos outils", "Vous restez propriétaire de votre site, de votre fiche Google et de vos comptes. Je travaille avec des accès délégués que vous pouvez retirer à tout moment."],
+        ["Des points réguliers", "Un compte rendu mensuel avec les actions réalisées, les indicateurs et les priorités du mois suivant. Pas de rapport illisible."],
+        ["Une décision partagée", "Je vous recommande, vous décidez. Chaque action importante est expliquée avant d'être mise en œuvre."],
+      ]} />
+      <section className="mx-auto max-w-7xl px-4 py-16">
+        <h2 className="text-3xl font-normal text-ink sm:text-4xl">Pour qui je travaille</h2>
+        <ul className="mt-8 grid gap-6 md:grid-cols-3">
+          {[
+            ["Commerces et restaurants", "Boutiques, restaurants, salons, pharmacies et cliniques qui veulent être trouvés près de chez eux sur Google Maps et recevoir plus d'appels."],
+            ["Boutiques en ligne", "Vendeurs de produits qui veulent un site rapide, un paiement mobile et une meilleure visibilité sur Google, au-delà des réseaux sociaux."],
+            ["Entreprises de services", "Cabinets, agences, artisans et prestataires qui cherchent des demandes de devis qualifiées plutôt que des visites sans suite."],
+          ].map(([t, d], i) => (<li key={t} className={`${["bg-sand", "bg-white shadow-xl shadow-slate-300/50", "bg-sage"][i]} rounded-xl p-7`}><h3 className="text-xl font-medium text-ink">{t}</h3><p className="mt-2 text-sm text-slate-700">{d}</p></li>))}
+        </ul>
+      </section>
+      <Faq title="Questions sur mon activité" items={[
+        ["Qui est derrière Brou SEO ?", "Je suis Brou, consultant SEO freelance basé à Abidjan. Je réalise moi-même les audits, la mise en œuvre et le suivi, sans sous-traitance cachée."],
+        ["Travaillez-vous uniquement en Côte d'Ivoire ?", "Je suis basé à Abidjan et j'accompagne aussi des entreprises dans les autres pays d'Afrique de l'Ouest, à distance, par WhatsApp et visioconférence."],
+        ["Pouvez-vous voir des exemples de résultats ?", "Je n'affiche pas de résultats clients sans leur accord. La page Réalisations présente des scénarios types qui illustrent ma méthode ; des études de cas réelles seront ajoutées avec l'accord des clients."],
+        ["Quelle est la différence avec une agence ?", "Vous avez un interlocuteur unique qui analyse et met en œuvre lui-même, avec moins d'intermédiaires. En contrepartie, je prends un nombre limité de projets pour garder du temps pour chacun."],
+        ["Comment démarrer ?", "Écrivez-moi via le formulaire ou WhatsApp en décrivant votre activité. Je réponds sous 24 h ouvrées avec des questions de cadrage puis un devis détaillé."],
+      ]} />
       <section className="bg-sand px-4 py-16 text-center">
         <h2 className="mx-auto max-w-2xl text-3xl font-normal text-ink">Un premier échange pour voir si je peux vous aider</h2>
         <Link href="/contact" className={`${PILL_DARK} mt-8`}>Demander un devis</Link>

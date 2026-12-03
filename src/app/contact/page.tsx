@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PageHero, Crumbs } from "@/components/templates/PageShell";
+import { PageHero, Crumbs, Steps, Faq } from "@/components/templates/PageShell";
 import { ContactForm } from "@/components/home/ContactForm";
 import { SITE, whatsappLink } from "@/lib/site";
 import { PILL_LINE } from "@/components/ui/pills";
@@ -29,6 +29,27 @@ export default function Page() {
         </div>
         <ContactForm />
       </section>
+      <Steps title="Que se passe-t-il après votre message ?" items={[
+        ["Accusé de réception", "Je lis votre demande et je réponds sous 24 h ouvrées, par WhatsApp ou par e-mail selon votre préférence."],
+        ["Questions de cadrage", "Je vous pose quelques questions sur votre activité, votre zone, votre site actuel et vos objectifs."],
+        ["Devis détaillé", "Je vous envoie une proposition claire avec les actions, le calendrier et le prix."],
+        ["Démarrage", "Après validation et acompte, nous planifions le début du travail."],
+      ]} />
+      <section className="mx-auto max-w-4xl px-4 py-12">
+        <h2 className="text-2xl font-medium text-ink">Pour une réponse plus rapide, précisez</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-6 text-slate-700">
+          <li>Votre activité, votre ville ou vos quartiers.</li>
+          <li>L'adresse de votre site et de votre fiche Google, si vous en avez une.</li>
+          <li>Ce que vous voulez obtenir : plus d'appels, de commandes, de demandes de devis.</li>
+          <li>Votre budget approximatif et votre délai souhaité.</li>
+        </ul>
+      </section>
+      <Faq items={[
+        ["En combien de temps répondez-vous ?", "Sous 24 h ouvrées, du lundi au vendredi."],
+        ["Puis-je vous contacter directement par WhatsApp ?", "Oui, c'est le moyen le plus rapide. Le bouton WhatsApp est disponible sur toutes les pages."],
+        ["Travaillez-vous à distance ?", "Oui, avec des appels, WhatsApp et visioconférence. Des rencontres à Abidjan sont possibles selon le projet."],
+        ["Mes informations sont-elles protégées ?", "Elles servent uniquement à répondre à votre demande. Voir la politique de confidentialité."],
+      ]} />
     </>
   );
 }

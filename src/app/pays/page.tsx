@@ -16,6 +16,10 @@ export default function Page() {
     <>
       <Crumbs items={[{ name: "Pays", path: "/pays" }]} />
       <PageHero crumb="Pays" title="Référencement Google dans toute l'Afrique de l'Ouest" intro="Choisissez votre pays pour découvrir l'accompagnement SEO, les spécificités du marché local et les grandes villes couvertes." />
+      <section className="mx-auto max-w-4xl px-4 pt-14 text-lg leading-relaxed text-slate-700">
+        <p>Chaque pays a ses habitudes de recherche, ses moyens de paiement et ses villes économiques. Les pages ci-dessous présentent le marché local, les secteurs actifs, les paiements mobiles courants et les villes où j'accompagne les entreprises, à distance, par WhatsApp et visioconférence.</p>
+        <p className="mt-4">Si votre ville n'apparaît pas, écrivez-moi : l'accompagnement fonctionne partout où vos clients vous cherchent sur Google.</p>
+      </section>
       <section className="mx-auto max-w-7xl px-4 py-16">
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {countries.map((c, i) => {

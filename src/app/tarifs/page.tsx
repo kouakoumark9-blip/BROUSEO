@@ -52,6 +52,26 @@ export default function Page() {
           <div><h3 className="text-lg font-medium text-ink">Paiement</h3><p className="mt-2 text-sm">Orange Money, MTN Money, Moov Money, Wave ou virement, avec acompte à la commande et facturation claire.</p></div>
           <div><h3 className="text-lg font-medium text-ink">Sans engagement caché</h3><p className="mt-2 text-sm">Le devis détaille ce qui est inclus. Je ne promets pas de position garantie sur Google : je m'engage sur la méthode et le suivi.</p></div>
         </div>
+        <section className="mt-16" aria-labelledby="choisir">
+          <h2 id="choisir" className="text-3xl font-normal text-ink">Quelle formule choisir ?</h2>
+          <div className="mt-6 grid gap-6 text-slate-700 md:grid-cols-3">
+            <div><h3 className="text-lg font-medium text-ink">Vous démarrez en ligne</h3><p className="mt-2 text-sm">Commencez par « Audit & fiche Google » : une fiche Maps complète et un plan d'action clair donnent souvent les gains les plus rapides pour un commerce local.</p></div>
+            <div><h3 className="text-lg font-medium text-ink">Vous avez déjà un site</h3><p className="mt-2 text-sm">La formule « SEO local mensuel » améliore progressivement le site, les contenus et la fiche Maps, avec un suivi régulier des résultats.</p></div>
+            <div><h3 className="text-lg font-medium text-ink">Vous voulez vendre en ligne</h3><p className="mt-2 text-sm">« Site & boutique » met en place une boutique rapide avec paiement mobile, prête pour Google. Le suivi SEO peut s'ajouter ensuite.</p></div>
+          </div>
+        </section>
+        <section className="mt-16" aria-labelledby="deroule">
+          <h2 id="deroule" className="text-3xl font-normal text-ink">De la demande à la mise en œuvre</h2>
+          <ol className="mt-6 grid gap-6 md:grid-cols-4">
+            {[["1. Votre demande", "Vous décrivez votre activité et votre objectif par WhatsApp ou formulaire."], ["2. Cadrage", "Je vous pose les questions utiles et j'examine votre présence actuelle."], ["3. Devis détaillé", "Vous recevez les actions incluses, le calendrier et le prix, sans ligne cachée."], ["4. Démarrage", "Après acompte et validation, le travail commence et vous suivez l'avancement."]].map(([t, d]) => (<li key={t} className="rounded-xl bg-sand p-6"><h3 className="font-medium text-ink">{t}</h3><p className="mt-2 text-sm text-slate-700">{d}</p></li>))}
+          </ol>
+        </section>
+        <section className="mt-16" aria-labelledby="options">
+          <h2 id="options" className="text-3xl font-normal text-ink">Services pouvant s'ajouter à une formule</h2>
+          <ul className="mt-6 grid gap-3 text-slate-700 sm:grid-cols-2">
+            {["Campagnes Google Ads, avec budget publicitaire versé directement à Google", "Développement de logiciel ou d'outil sur mesure après atelier de cadrage", "Rédaction d'articles de blog et de pages locales", "Configuration de Google Merchant Center et du flux produits", "Formation de votre équipe à la mise à jour du site et de la fiche Google", "Suivi et reporting avancé avec Google Search Console et Analytics"].map((x) => (<li key={x} className="flex gap-3 rounded-xl border border-slate-200 p-4 text-sm"><Icon name="check" className="mt-0.5 w-4 h-4 shrink-0" />{x}</li>))}
+          </ul>
+        </section>
         <section className="mt-16" aria-labelledby="faq">
           <h2 id="faq" className="text-3xl font-normal text-ink">Questions sur les tarifs</h2>
           <div className="mt-6 divide-y divide-slate-200 border-y border-slate-200">

@@ -17,6 +17,10 @@ export default function Page() {
     <>
       <Crumbs items={[{ name: "Référencement par ville", path: "/referencement-google" }]} />
       <PageHero crumb="Référencement par ville" title="Un consultant SEO près de chez vous, partout en Afrique de l'Ouest" intro="Pages dédiées aux grandes villes de Côte d'Ivoire et de 15 autres pays : marché local, secteurs, quartiers desservis et questions fréquentes." />
+      <section className="mx-auto max-w-4xl px-4 pt-14 text-lg leading-relaxed text-slate-700">
+        <p>Les clients cherchent d'abord près d'eux : « pharmacie à Cocody », « hôtel à Saint-Louis », « grossiste à Kano ». Une page dédiée à chaque ville explique le marché local, les secteurs actifs, les quartiers desservis et la façon de gagner en visibilité sur Google et Google Maps.</p>
+        <p className="mt-4">Choisissez votre pays puis votre ville, ou consultez <Link href="/pays" className="underline">la liste par pays</Link>.</p>
+      </section>
       <section className="mx-auto max-w-7xl space-y-10 px-4 py-16">
         {[...groups.entries()].map(([country, list]) => (
           <div key={country}>
