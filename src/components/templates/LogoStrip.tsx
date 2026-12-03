@@ -17,9 +17,9 @@ export function LogoStrip() {
     <section aria-labelledby="tools" className="border-y border-slate-200 bg-white px-4 py-16">
       <div className="mx-auto max-w-7xl">
         <h2 id="tools" className="text-center text-sm font-medium uppercase tracking-wider text-slate-500">Les outils et plateformes que je maîtrise</h2>
-        <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-12 gap-y-10">
+        <ul className="mt-10 mx-auto flex max-w-xs flex-col items-center gap-10">
           {LOGOS.map(([f, alt, w, h]) => (
-            <li key={f} className="flex h-24 w-36 items-center justify-center sm:w-44">
+            <li key={f} className="flex h-24 w-full items-center justify-center">
               <Image src={`/logos/${f}.webp`} alt={alt} width={w} height={h} className="max-h-24 w-auto max-w-full object-contain" />
             </li>
           ))}
