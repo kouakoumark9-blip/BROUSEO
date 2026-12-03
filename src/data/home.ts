@@ -17,7 +17,7 @@ export const HOME_PAGE: ServicePage = {
   benefits: [
     { title: "Faites découvrir ce que vous vendez", text: "Attirez les acheteurs qui recherchent vos produits. Vos articles populaires sont mis en avant dans Google et sur votre site." },
     { title: "Offrez plusieurs façons d'acheter", text: "Commande en ligne, WhatsApp, appel, retrait ou livraison : chaque option est visible dès la recherche." },
-    { title: "Transformez les acheteurs en clients fidèles", text: "Avis, actualités et offres pour que votre présence en ligne devienne votre seconde vitrine." },
+    { title: "Transformez les acheteurs en clients fidèles", text: "Avis, actualités et offres pour que votre présence en ligne devienne votre seconde vitrine.", img: { src: "/clients-fideles.webp", alt: "Poignée de main entre un consultant et une cliente après un accord" } },
   ],
   result: { quote: "Mon site e-commerce est passé en première page sur mes produits phares en quatre mois. Les commandes par WhatsApp ont doublé.", author: "Gérante d'une boutique de mode, Marcory", stat: "x2 commandes" },
   insights: {

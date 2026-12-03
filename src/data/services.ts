@@ -1,4 +1,4 @@
-export type Card = { title: string; text: string };
+export type Card = { title: string; text: string; img?: { src: string; alt: string } };
 export type ServicePage = {
   slug: string; metaTitle: string; metaDesc: string; tag: string; h1: string; intro: string; cta: string;
   features: Card[]; benefits: Card[];

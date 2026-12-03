@@ -48,21 +48,15 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <ul className="mx-auto mt-10 flex max-w-7xl snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4">
           {p.features.map((f, i) => (
             <li key={f.title} className={`${PASTEL[i % 4]} min-w-[85%] snap-center rounded-[2rem] p-8 sm:min-w-[60%] lg:min-w-[48%]`}>
+              {f.img && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={f.img.src} alt={f.img.alt} width={1672} height={941} loading="lazy" className="mb-6 aspect-video w-full rounded-3xl object-cover" />
+              )}
               <h3 className="text-2xl font-semibold text-slate-900">{f.title}</h3>
               <p className="mt-3 max-w-md text-slate-800">{f.text}</p>
             </li>
           ))}
         </ul>
-      </section>
-
-      {/* Faites découvrir ce que vous vendez */}
-      <section className="px-4 py-16">
-        <h2 className="mx-auto max-w-4xl text-center text-3xl font-bold text-slate-900 sm:text-5xl">Faites découvrir ce que vous vendez</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-slate-600">Produits, prix et services visibles directement sur Google : vos clients choisissent avant même de vous appeler, puis commandent en un clic sur WhatsApp.</p>
-        <div className="mx-auto mt-10 max-w-6xl overflow-hidden rounded-[2.5rem]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/produits-maps.webp" alt="Fiche Google d'une boutique de pagnes wax avec produits, prix, services et bouton Commander sur WhatsApp" width={1672} height={941} loading="lazy" className="h-auto w-full min-h-[22rem] object-cover object-center sm:min-h-0" />
-        </div>
       </section>
 
       {/* Section sombre à onglets + exemple de réussite */}
