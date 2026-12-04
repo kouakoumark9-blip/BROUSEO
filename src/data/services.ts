@@ -111,7 +111,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "google-search-console": {
     slug: "google-search-console", metaTitle: "Google Search Console : installation et suivi SEO", metaDesc: "Installation de Google Search Console, envoi du sitemap, correction des erreurs d'indexation et suivi mensuel pour améliorer votre référencement Google.",
     tag: "Google Search Console", h1: "Pilotez votre référencement avec Google Search Console",
-    intro: "Search Console est l'outil gratuit de Google qui montre comment votre site est vu. Je le configure, corrige les erreurs d'indexation et transforme les données en actions concrètes.", cta: "Configurer Search Console",
+    intro: "Je vérifie votre site, soumets le sitemap, repère les pages que Google n'indexe pas et vous remets une liste de corrections classées par priorité, avec un rapport mensuel.", cta: "Configurer Search Console",
     features: [
       { title: "Installation et vérification", text: "Propriété du site validée et sitemap soumis correctement." },
       { title: "Indexation des pages", text: "Je détecte pourquoi certaines pages ne sont pas dans Google." },
@@ -136,7 +136,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "google-merchant-center": {
     slug: "google-merchant-center", metaTitle: "Google Merchant Center : flux produits et Shopping", metaDesc: "Configuration de Google Merchant Center et du flux produits pour afficher votre boutique en ligne dans Google Shopping, selon l'éligibilité de votre pays.",
     tag: "Google Merchant Center", h1: "Affichez vos produits directement dans Google",
-    intro: "Avec Google Merchant Center, vos produits apparaissent avec photo, prix et stock dans les résultats de recherche. Je configure votre compte et votre flux produits pour vendre davantage en ligne.", cta: "Connecter ma boutique à Google",
+    intro: "Je crée et valide votre compte Merchant Center, je corrige votre flux produits (titres, images, prix, stock) et je traite les refus. Délai indicatif : 2 à 4 semaines.", cta: "Connecter ma boutique à Google",
     features: [
       { title: "Compte et validation", text: "Merchant Center configuré, site vérifié et politiques respectées." },
       { title: "Flux produits propre", text: "Titres, images, prix et disponibilité optimisés pour chaque produit." },
@@ -161,7 +161,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "google-ads": {
     slug: "google-ads", metaTitle: "Gestion Google Ads à Abidjan : campagnes Search", metaDesc: "Création et gestion de campagnes Google Ads à Abidjan : annonces Search et Maps, budget maîtrisé, suivi des appels, messages WhatsApp et demandes de devis.",
     tag: "Google Ads", h1: "Apparaissez en haut de Google dès que vos clients vous cherchent",
-    intro: "Avec Google Ads, votre annonce s'affiche au moment précis où une personne cherche ce que vous proposez. Je crée, règle et suis vos campagnes pour que chaque franc dépensé serve à générer des appels, des messages et des demandes de devis.", cta: "Demander un devis Google Ads",
+    intro: "Je crée vos campagnes Google Ads, règle le suivi des appels, des messages WhatsApp et des devis, puis j'ajuste chaque semaine. Budget plafonné par vous, versé directement à Google.", cta: "Demander un devis Google Ads",
     features: [
       { title: "Campagnes sur les bonnes recherches", text: "Mots-clés à forte intention d'achat, ville et quartiers ciblés, mots exclus pour éviter les clics inutiles." },
       { title: "Annonces claires et pages adaptées", text: "Textes d'annonces précis et page d'arrivée rapide sur mobile, avec appel et WhatsApp visibles." },
@@ -187,7 +187,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "creation-site-prestashop": {
     slug: "creation-site-prestashop", metaTitle: "Création site PrestaShop à Abidjan : boutique en ligne", metaDesc: "Création de site e-commerce PrestaShop à Abidjan : boutique sur mesure, paiement mobile, livraison et SEO. Freelance en Côte d'Ivoire et Afrique de l'Ouest",
     tag: "Création de site e-commerce PrestaShop", h1: "Créez votre boutique en ligne avec PrestaShop",
-    intro: "PrestaShop est une solution e-commerce libre, très personnalisable, que vous hébergez vous-même. Je conçois, configure et optimise votre boutique pour qu'elle soit rapide sur mobile, simple à gérer et visible sur Google.", cta: "Demander un devis PrestaShop",
+    intro: "Je crée votre boutique en ligne sur PrestaShop : catalogue importé, paiement et livraison configurés, pages rapides sur mobile et référencement de base. Délai indicatif : 4 à 8 semaines.", cta: "Demander un devis PrestaShop",
     features: [
       { title: "Boutique sur mesure", text: "Catalogue, déclinaisons de produits, modes de livraison et pages adaptés à votre activité et à votre marché." },
       { title: "Paiement et livraison locaux", text: "Intégration de modules de paiement compatibles avec votre pays (carte, Mobile Money selon disponibilité) et de zones de livraison par ville." },
@@ -213,7 +213,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "creation-boutique-shopify": {
     slug: "creation-boutique-shopify", metaTitle: "Création de boutique Shopify à Abidjan et en Afrique", metaDesc: "Création de boutique Shopify à Abidjan : design mobile, paiement et livraison adaptés, SEO et Google Merchant Center. Freelance Afrique de l'Ouest.",
     tag: "Création de boutique Shopify", h1: "Lancez votre boutique Shopify, prête à vendre",
-    intro: "Shopify est une plateforme e-commerce hébergée : vous vous concentrez sur vos produits, la technique est prise en charge. Je configure votre boutique, je l'adapte à votre marché et je la prépare pour Google.", cta: "Demander un devis Shopify",
+    intro: "Je lance votre boutique Shopify : thème adapté au mobile, produits importés, livraison et paiement vérifiés pour votre pays, connexion à Google. Délai indicatif : 2 à 5 semaines.", cta: "Demander un devis Shopify",
     features: [
       { title: "Lancement rapide", text: "Boutique configurée, thème personnalisé et produits importés, souvent en quelques semaines." },
       { title: "Adaptée à votre marché", text: "Devise, livraison par zone, pages légales et passerelles de paiement compatibles avec votre pays, vérifiées avant le démarrage." },
@@ -239,7 +239,7 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   "google-analytics": {
     slug: "google-analytics", metaTitle: "Google Analytics 4 à Abidjan : installation et suivi", metaDesc: "Installation de Google Analytics 4 et Tag Manager à Abidjan : suivi des visites, des appels, des clics WhatsApp et des ventes de votre site.",
     tag: "Google Analytics 4", h1: "Sachez ce que font vos visiteurs et ce qui rapporte",
-    intro: "Sans mesure, impossible de savoir quelles actions fonctionnent. J'installe et configure Google Analytics 4 et Google Tag Manager pour suivre les visites, les appels, les clics WhatsApp, les formulaires et les ventes.", cta: "Demander une configuration GA4",
+    intro: "J'installe Google Analytics 4 et Google Tag Manager et je règle le suivi des appels, des clics WhatsApp, des formulaires et des ventes, avec bandeau de consentement. Délai indicatif : 1 à 2 semaines.", cta: "Demander une configuration GA4",
     features: [
       { title: "Installation propre", text: "Google Analytics 4 et Google Tag Manager installés correctement, avec respect du consentement des visiteurs." },
       { title: "Événements utiles", text: "Suivi des appels, des clics WhatsApp, des formulaires, des ajouts au panier et des achats." },

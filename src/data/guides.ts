@@ -29,9 +29,6 @@ export const GUIDES: Record<string, Guide> = {
   "referencement-google-seo": {
     title: "Guide du référencement Google (SEO) pour votre entreprise",
     sections: [
-      { h: "Qu'est-ce que le SEO et à quoi sert-il ?", p: [
-        "Le SEO (Search Engine Optimization) désigne l'ensemble des actions qui améliorent la visibilité d'un site dans les résultats naturels de Google, c'est-à-dire ceux qui ne sont pas des publicités. Son objectif n'est pas seulement d'attirer des visiteurs, mais d'attirer des visiteurs qui cherchent exactement ce que vous proposez et qui sont prêts à vous contacter ou à acheter.",
-        "Un site bien référencé gagne en notoriété, en crédibilité et en demandes entrantes, sans payer chaque clic. C'est un investissement qui s'accumule : chaque page utile et chaque amélioration technique continue de travailler pour vous."] },
       { h: "Les quatre piliers de mon accompagnement", p: [
         "Je structure le travail autour de quatre piliers, dans cet ordre de priorité :"],
         ul: [
@@ -120,9 +117,6 @@ export const GUIDES: Record<string, Guide> = {
   "google-business-profile": {
     title: "Guide de la fiche Google Business Profile (Google Maps)",
     sections: [
-      { h: "Qu'est-ce qu'une fiche Google Business Profile ?", p: [
-        "La fiche Google Business Profile, auparavant appelée Google My Business, est la carte d'identité de votre établissement sur Google. C'est elle qui s'affiche dans Google Maps et dans le bloc de résultats locaux, avec votre nom, votre adresse, vos horaires, vos photos, vos avis et vos boutons d'action (appeler, itinéraire, site web).",
-        "Pour un commerce, un restaurant, un cabinet ou un prestataire de service, c'est souvent le premier contact avec un futur client. Une fiche complète et soignée inspire confiance avant même la première visite."] },
       { h: "Comment Google choisit les fiches à afficher", p: [
         "Pour les recherches locales, Google s'appuie surtout sur trois critères : la pertinence (votre fiche correspond-elle à ce que la personne cherche ?), la distance (êtes-vous proche de l'endroit où elle se trouve ?) et la notoriété (votre établissement est-il connu et bien noté ?).",
         "Vous ne pouvez pas changer la distance, mais vous pouvez agir sur la pertinence en complétant soigneusement la fiche, et sur la notoriété en obtenant des avis authentiques et en étant présent de manière cohérente sur le web."] },
@@ -151,9 +145,6 @@ export const GUIDES: Record<string, Guide> = {
   "google-search-console": {
     title: "Guide de Google Search Console pour piloter votre référencement",
     sections: [
-      { h: "À quoi sert Google Search Console ?", p: [
-        "Google Search Console est l'outil gratuit de Google qui vous montre comment votre site est vu et exploré. Il indique quelles recherches affichent votre site, combien de personnes cliquent, quelles pages sont indexées et quels problèmes techniques empêchent certaines pages d'apparaître.",
-        "Sans cet outil, vous naviguez à vue : vous ne savez pas si Google a bien trouvé vos nouvelles pages ni pourquoi une page ne reçoit aucune visite. C'est le tableau de bord de base de tout référencement sérieux."] },
       { h: "Ce que j'installe et configure", p: [
         "Je mets en place la propriété Search Console de votre site et je vérifie sa configuration complète :"],
         ul: [
@@ -180,9 +171,6 @@ export const GUIDES: Record<string, Guide> = {
   "google-merchant-center": {
     title: "Guide de Google Merchant Center pour les boutiques en ligne",
     sections: [
-      { h: "Que permet Google Merchant Center ?", p: [
-        "Google Merchant Center est l'outil dans lequel vous envoyez la liste de vos produits à Google : nom, photo, prix, disponibilité, description. Grâce à ces informations, vos produits peuvent apparaître dans l'onglet Shopping, dans les résultats de recherche et dans d'autres espaces de Google, avec leur image et leur prix.",
-        "C'est un moyen puissant de présenter vos articles à des personnes qui sont déjà en train de chercher à acheter, avec une information visuelle plus parlante qu'un simple lien texte."] },
       { h: "Éligibilité : vérifier avant de s'engager", p: [
         "La disponibilité des fonctionnalités Shopping dépend du pays de votre boutique et de celui de vos clients, ainsi que des règles de Google, qui évoluent. Avant tout travail, je vérifie l'éligibilité de votre situation et je vous indique clairement ce qui est possible aujourd'hui et ce qui ne l'est pas.",
         "Si votre pays n'est pas encore pris en charge, nous pouvons tout de même optimiser les fiches produits de votre site pour le référencement naturel et préparer le flux pour le jour où cela sera possible."] },
@@ -209,9 +197,6 @@ export const GUIDES: Record<string, Guide> = {
   "google-ads": {
     title: "Guide de Google Ads pour les entreprises locales",
     sections: [
-      { h: "Qu'est-ce que Google Ads ?", p: [
-        "Google Ads est la plateforme publicitaire de Google. Elle permet d'afficher une annonce en haut des résultats de recherche, dans Google Maps ou sur d'autres espaces, au moment où une personne tape une recherche qui correspond à votre activité. Vous ne payez en général que lorsqu'une personne clique sur votre annonce.",
-        "Pour une entreprise locale, c'est un moyen de gagner de la visibilité rapidement, par exemple pour un lancement, une offre limitée ou une période où la concurrence est forte."] },
       { h: "Les types de campagnes que j'utilise", p: ["Selon votre objectif, je choisis le format le plus adapté :"],
         ul: ["Campagnes Search : annonces texte sur les recherches précises de vos clients (« plombier Cocody », « traiteur mariage Abidjan »).",
           "Annonces locales et Maps : pour attirer des appels, des itinéraires et des visites en boutique.",
@@ -235,9 +220,6 @@ export const GUIDES: Record<string, Guide> = {
   "creation-site-prestashop": {
     title: "Guide : créer une boutique en ligne avec PrestaShop",
     sections: [
-      { h: "Qu'est-ce que PrestaShop ?", p: [
-        "PrestaShop est un logiciel e-commerce libre, utilisé dans le monde entier. Vous l'installez sur un hébergement choisi par vous, ce qui vous donne une grande liberté : thèmes, modules, fonctions sur mesure et accès complet aux données de votre boutique.",
-        "En contrepartie, la boutique demande un hébergement correct, des mises à jour régulières et une configuration soignée. C'est précisément ce que je prends en charge, pour que vous puissiez vous concentrer sur vos produits et vos clients."] },
       { h: "Pour quels projets est-il adapté ?", p: ["PrestaShop convient bien lorsque votre activité a des besoins particuliers ou que vous voulez garder la maîtrise de votre boutique :"],
         ul: ["Catalogues de plusieurs dizaines ou centaines de produits avec déclinaisons (tailles, couleurs, formats).", "Règles de livraison par ville ou par zone, retrait en boutique, paiement à la livraison.", "Besoin de fonctions sur mesure : devis, tarifs professionnels, vente en gros et au détail.", "Volonté d'éviter un abonnement mensuel à une plateforme fermée."] },
       { h: "Ce que comprend la création", p: [
@@ -255,8 +237,6 @@ export const GUIDES: Record<string, Guide> = {
   "creation-boutique-shopify": {
     title: "Guide : lancer une boutique Shopify adaptée à l'Afrique de l'Ouest",
     sections: [
-      { h: "Pourquoi choisir Shopify ?", p: [
-        "Shopify est une plateforme e-commerce hébergée : l'hébergement, la sécurité et les mises à jour sont gérés par la plateforme. Vous payez un abonnement mensuel et vous gagnez en simplicité. C'est une bonne option si vous voulez lancer rapidement et gérer vous-même votre boutique sans équipe technique."] },
       { h: "Ce qu'il faut vérifier avant de se lancer", p: ["Quelques points dépendent de votre pays et doivent être confirmés avant de construire la boutique :"],
         ul: ["Les passerelles de paiement disponibles pour votre pays et votre devise.", "Le mode d'encaissement (carte, Mobile Money via une application ou une passerelle tierce, paiement à la livraison).", "Les frais : abonnement, applications, commissions de paiement.", "La logistique : transporteurs ou livreurs, zones desservies, délais annoncés."] },
       { h: "Ce que je configure", p: [
@@ -273,9 +253,6 @@ export const GUIDES: Record<string, Guide> = {
   "google-analytics": {
     title: "Guide : comprendre et utiliser Google Analytics 4",
     sections: [
-      { h: "À quoi sert Google Analytics ?", p: [
-        "Google Analytics 4 mesure ce que font les visiteurs sur votre site : d'où ils viennent, quelles pages ils lisent, combien de temps ils restent et quelles actions ils réalisent. Cela permet de savoir si votre site, vos annonces et votre référencement produisent des résultats concrets.",
-        "Search Console, de son côté, montre votre visibilité dans Google avant le clic. Les deux outils se complètent et je les relie pour avoir une vision complète."] },
       { h: "Les actions que je mesure", p: ["Un bon suivi ne se limite pas au nombre de visites. Je configure les événements qui comptent pour votre activité :"],
         ul: ["Clics sur le numéro de téléphone et sur le bouton WhatsApp.", "Envois de formulaire de contact ou de demande de devis.", "Pour une boutique : vues de produit, ajouts au panier, début de commande et achats.", "Clics sur l'itinéraire ou l'adresse, si pertinent."] },
       { h: "Google Tag Manager et consentement", p: [

@@ -46,7 +46,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
       {/* Hero */}
       <section className="bg-sand">
         <div className="grid lg:grid-cols-2">
-          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14 lg:pl-10 xl:pl-16 2xl:pl-24">
+          <div className="flex flex-col justify-center px-4 py-10 lg:py-24 lg:pr-14 lg:pl-10 xl:pl-16 2xl:pl-24">
             <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-600">
               <ol className="flex flex-wrap items-center gap-2">
                 {crumbs.map((c, i) => (
@@ -66,7 +66,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
               <a href={whatsappLink(msg)} className={PILL_LINE}>WhatsApp</a>
             </div>
           </div>
-          <div className="relative min-h-[26rem] sm:min-h-[32rem] lg:min-h-[34rem]">
+          <div className="relative order-first min-h-[15rem] sm:min-h-[22rem] lg:order-none lg:min-h-[34rem]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/hero-maps.webp" alt={`Exemple de fiche Google Maps pour une entreprise ${p.inName}`} width={1672} height={941} className="absolute inset-0 h-full w-full object-cover object-center" fetchPriority="high" />
           </div>

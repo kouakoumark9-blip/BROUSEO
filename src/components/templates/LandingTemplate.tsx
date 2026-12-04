@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
 import { SERVICES, SITE, LOCAL_SERVICE_SLUGS, whatsappLink } from "@/lib/site";
 import { PLACES } from "@/data/places";
+import { SERVICE_INFO } from "@/data/service-info";
 
 
 export function LandingTemplate({ p }: { p: ServicePage }) {
@@ -31,7 +32,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
       {/* Hero : texte à gauche, grande image à droite */}
       <section className="bg-sand">
         <div className="grid lg:grid-cols-2">
-          <div className="flex flex-col justify-center px-4 py-14 lg:py-24 lg:pr-14 lg:pl-10 xl:pl-16 2xl:pl-24">
+          <div className="flex flex-col justify-center px-4 py-10 lg:py-24 lg:pr-14 lg:pl-10 xl:pl-16 2xl:pl-24">
             {!isHome && (
               <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-600">
                 <Link href="/" className="hover:underline">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
@@ -47,7 +48,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
               {["Devis sur mesure", "Réponse sous 24 h", "Paiement Mobile Money"].map((t) => (<li key={t} className="flex items-center gap-1.5"><Icon name="check" className="w-4 h-4" />{t}</li>))}
             </ul>
           </div>
-          <div className="relative min-h-[26rem] sm:min-h-[32rem] lg:min-h-[34rem]">
+          <div className="relative order-first min-h-[15rem] sm:min-h-[22rem] lg:order-none lg:min-h-[34rem]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/hero-maps.webp" alt="Fiche Google Maps d'un café avec avis, itinéraire et réservation" width={1672} height={941} className="absolute inset-0 h-full w-full object-cover object-center" fetchPriority="high" />
           </div>
@@ -62,6 +63,29 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         ["Tarif", "Sur devis, selon votre projet"],
         ["Délai de réponse", "Sous 24 h ouvrées"],
       ]} />
+
+      {SERVICE_INFO[p.slug] && (
+        <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="infos">
+          <h2 id="infos" className="text-3xl font-normal text-ink sm:text-4xl">Ce que vous recevez, en pratique</h2>
+          <div className="mt-10 grid gap-6 lg:grid-cols-[2fr_1fr]">
+            <div className="rounded-xl bg-white p-7 shadow-xl shadow-slate-300/50">
+              <h3 className="text-lg font-medium text-ink">Livrables</h3>
+              <ul className="mt-4 space-y-3">
+                {SERVICE_INFO[p.slug].livrables.map((x) => (<li key={x} className="flex gap-3 text-slate-800"><Icon name="check" className="mt-1 w-5 h-5 shrink-0" />{x}</li>))}
+              </ul>
+            </div>
+            <dl className="space-y-5 rounded-xl bg-sand p-7">
+              <div><dt className="text-sm font-medium text-ink">Délai</dt><dd className="mt-1 text-slate-700">{SERVICE_INFO[p.slug].delai}</dd></div>
+              <div><dt className="text-sm font-medium text-ink">Tarif</dt><dd className="mt-1 text-slate-700">{SERVICE_INFO[p.slug].tarif}</dd></div>
+            </dl>
+          </div>
+          <div className="mt-6 grid gap-6 md:grid-cols-3">
+            {([["Pour qui", SERVICE_INFO[p.slug].pourQui], ["Ce qu'il me faut de vous", SERVICE_INFO[p.slug].prerequis], ["Non inclus", SERVICE_INFO[p.slug].nonInclus]] as const).map(([t, l]) => (
+              <div key={t} className="rounded-xl border border-slate-200 p-6"><h3 className="font-medium text-ink">{t}</h3><ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-slate-700">{l.map((x) => <li key={x}>{x}</li>)}</ul></div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Ce que je mets en place */}
       <section className="px-4 py-20">
