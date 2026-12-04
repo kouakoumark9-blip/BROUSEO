@@ -34,14 +34,14 @@ export function Header() {
   const services = SERVICES.map((s) => ({ href: `/${s.slug}`, label: s.title.replace(/ \(.*\)/, "") }));
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2.5">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 lg:py-4">
         <Logo />
-        <nav className="hidden lg:flex items-center gap-7 text-sm" aria-label="Navigation principale">
+        <nav className="hidden lg:flex items-center gap-7 text-base xl:gap-9 xl:text-lg" aria-label="Navigation principale">
           <Link href="/" className="hover:text-brand">Accueil</Link>
           <Dropdown label="Services" items={services} />
           <Dropdown label="Zones d'intervention" items={ZONES} />
           {NAV.slice(1).map((n) => <Link key={n.href} href={n.href} className="hover:text-brand">{n.label}</Link>)}
-          <Link href="/contact" className="inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 font-medium hover:bg-ink hover:text-white">Demander un devis <Icon name="whatsapp" className="w-4 h-4" /></Link>
+          <Link href="/contact" className="inline-flex items-center gap-2 rounded-full border border-ink px-7 py-3.5 font-medium hover:bg-ink hover:text-white">Demander un devis <Icon name="whatsapp" className="w-5 h-5" /></Link>
         </nav>
       </div>
     </header>

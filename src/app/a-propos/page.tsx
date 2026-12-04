@@ -44,7 +44,7 @@ export default function Page() {
             <li>Suivi : indicateurs mensuels clairs et ajustements.</li>
           </ul>
           <h2>Où j'interviens</h2>
-          <p>Basé à Abidjan, j'accompagne des entreprises dans toute la Côte d'Ivoire et dans les seize pays d'Afrique de l'Ouest, à distance, par WhatsApp et visioconférence. Retrouvez les pages dédiées à votre <Link href="/referencement-google">ville</Link> ou à votre <Link href="/pays">pays</Link>.</p>
+          <p>Basé à Abidjan, j'accompagne des entreprises dans toute la Côte d'Ivoire et dans 14 pays francophones d'Afrique de l'Ouest et centrale, à distance, par WhatsApp et visioconférence. Retrouvez les pages dédiées à votre <Link href="/referencement-google">ville</Link> ou à votre <Link href="/pays">pays</Link>.</p>
           <h2>Ce que je ne fais pas</h2>
           <ul>
             <li>Je ne promets pas de position garantie sur Google.</li>

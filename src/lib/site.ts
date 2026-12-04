@@ -32,7 +32,5 @@ export const LOCAL_SERVICE_SLUGS = ["creation-site-prestashop", "creation-boutiq
 export const NAV = [
   { href: "/", label: "Accueil" },
   { href: "/realisations", label: "Réalisations" },
-  { href: "/tarifs", label: "Tarifs" },
-  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];

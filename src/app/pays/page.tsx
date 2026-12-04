@@ -4,8 +4,8 @@ import { PageHero, Crumbs } from "@/components/templates/PageShell";
 import { cityPlaces, countryPlaces, placeUrl } from "@/data/places";
 
 export const metadata: Metadata = {
-  title: { absolute: "Consultant SEO en Afrique de l'Ouest : SEO par pays" },
-  description: "Consultant SEO freelance : référencement Google, Google Maps et sites web dans 16 pays d'Afrique de l'Ouest, avec les grandes villes de chaque pays.",
+  title: { absolute: "Consultant SEO en Afrique francophone : SEO par pays" },
+  description: "Consultant SEO freelance : référencement Google, Maps et sites web dans 14 pays francophones d'Afrique de l'Ouest et centrale, avec leurs villes.",
   alternates: { canonical: "/pays" },
 };
 

@@ -15,18 +15,23 @@ import * as cap2 from "./cap-2";
 import * as pays1 from "./pays-1";
 import * as pays2 from "./pays-2";
 import { VILLES_AFRIQUE } from "./villes-afrique";
+import { PAYS_CENTRALE } from "./pays-centrale";
+
+/** Le site cible les pays francophones : les pays anglophones et lusophones sont écartés. */
+const EXCLUS = ["ghana", "nigeria", "gambie", "sierra-leone", "liberia", "guinee-bissau", "cap-vert"];
 
 const all = (m: Record<string, unknown>) => Object.values(m) as Place[];
 
 /** Ajouter une ville ou un pays = créer un fichier de données et l'exporter dans l'un de ces modules. */
-export const PLACES: Place[] = [
+const ALL: Place[] = [
   abidjan, bouake, dakar, senegal,
   ...all(ci1), ...all(ci2), ...all(ci3), ...all(ci4),
   ...all(com1), ...all(com2), ...all(com3),
   ...all(cap1), ...all(cap2),
   ...all(pays1), ...all(pays2),
-  ...VILLES_AFRIQUE,
+  ...VILLES_AFRIQUE, ...PAYS_CENTRALE,
 ];
+export const PLACES: Place[] = ALL.filter((p) => !EXCLUS.includes(p.countrySlug));
 
 export const getPlace = (slug: string) => PLACES.find((p) => p.slug === slug);
 export const cityPlaces = () => PLACES.filter((p) => p.kind !== "pays");
