@@ -122,7 +122,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
       <section className="bg-sand px-4 py-20">
         <div className="mx-auto max-w-7xl">
           <h2 className="max-w-3xl text-3xl font-normal text-ink sm:text-5xl">Ce que vous y gagnez</h2>
-          <ul className="mt-12 grid items-start gap-6 md:grid-cols-3">
+          <ul className={`mt-12 grid items-start gap-6 ${p.benefits.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
             {p.benefits.map((b) => (
               <li key={b.title} className="flex flex-col overflow-hidden rounded-xl bg-white">
                 {b.img && (

@@ -17,7 +17,6 @@ export const HOME_PAGE: ServicePage = {
   benefits: [
     { title: "Mettez vos produits en vitrine sur Google", text: "Vos articles les plus demandés apparaissent dans les résultats et sur votre site, avec photos et prix.", img: { src: "/produits-maps.webp", alt: "Fiche Google d'une boutique de pagnes wax avec produits, prix, services et bouton Commander sur WhatsApp" } },
     { title: "Un client, plusieurs façons de commander", text: "Commande en ligne, WhatsApp, appel, retrait ou livraison : chaque option est visible dès la recherche." },
-    { title: "Gardez le contact après la vente", text: "Avis, nouveautés et offres : votre présence en ligne continue de travailler après le premier achat.", img: { src: "/clients-fideles.webp", alt: "Poignée de main entre un consultant et une cliente après un accord" } },
   ],
   result: { quote: "Mon site e-commerce est passé en première page sur mes produits phares en quatre mois. Les commandes par WhatsApp ont doublé.", author: "Scénario illustratif · Gérante d'une boutique de mode, Marcory", stat: "x2 commandes" },
   insights: {
