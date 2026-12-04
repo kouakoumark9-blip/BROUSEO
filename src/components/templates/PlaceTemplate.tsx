@@ -32,7 +32,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
   const msg = `Bonjour Brou SEO, je souhaite un devis pour le référencement Google ${p.inName}.`;
 
   const ld = [
-    { "@context": "https://schema.org", "@type": "ProfessionalService", name: `${SITE.name} - Consultant SEO ${p.inName}`, url, description: p.intro[0], email: SITE.email,
+    { "@context": "https://schema.org", "@type": "ProfessionalService", name: `${SITE.name} - Consultant SEO ${p.inName}`, url, description: p.intro[1] ?? p.intro[0], email: SITE.email,
       areaServed: { "@type": p.kind === "pays" ? "Country" : "City", name: p.name }, address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" } },
     { "@context": "https://schema.org", "@type": "Service", serviceType: "Référencement Google (SEO)", name: `Référencement Google ${p.inName}`, url, areaServed: p.name, provider: { "@type": "ProfessionalService", name: SITE.name, url: SITE.url } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
@@ -59,7 +59,7 @@ export function PlaceTemplate({ p }: { p: Place }) {
             </nav>
             <h1 className="text-4xl font-normal leading-[1.08] text-ink sm:text-5xl">Consultant SEO et référencement Google {p.inName}</h1>
             <div className="mt-6 max-w-xl space-y-4 text-lg text-slate-700">
-              {p.intro.map((t) => <p key={t.slice(0, 30)}>{t}</p>)}
+              {(p.intro.length > 1 ? p.intro.slice(1) : p.intro).map((t) => <p key={t.slice(0, 30)}>{t}</p>)}
             </div>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link href="/contact" className={PILL_DARK}>Demander un devis</Link>
@@ -105,13 +105,8 @@ export function PlaceTemplate({ p }: { p: Place }) {
       <section className="bg-sand px-4 py-20">
         <div className="mx-auto max-w-7xl">
           <h2 className="max-w-4xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Pourquoi le référencement local {p.inName}</h2>
-          <div className="mt-8 grid gap-8 text-lg text-slate-700 lg:grid-cols-2">
-            <p>{p.economy}</p>
-            <p>{p.searchHabits}</p>
-          </div>
-          <dl className="mt-12 grid gap-8 sm:grid-cols-3">
-            {p.figures.map((f) => (<div key={f.l}><dt className="text-3xl font-light text-ink sm:text-4xl">{f.v}</dt><dd className="mt-2 text-sm text-slate-600">{f.l}</dd></div>))}
-          </dl>
+          <p className="mt-8 max-w-4xl text-lg text-slate-700">{p.searchHabits}</p>
+          
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {p.whyLocal.map((w, i) => (
               <article key={w.title} className={`${["bg-white", "bg-sage", "bg-ink text-white"][i % 3]} rounded-xl p-8`}>

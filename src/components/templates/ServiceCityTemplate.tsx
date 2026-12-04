@@ -70,10 +70,8 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
 
       <section className="mx-auto max-w-7xl px-4 py-20" aria-labelledby="contexte">
         <h2 id="contexte" className="max-w-4xl text-3xl font-normal leading-tight text-ink sm:text-5xl">{sp.tag} {p.inName} : le contexte local</h2>
-        <p className="mt-8 max-w-4xl text-lg text-slate-700">{k < 2 ? p.economy : p.searchHabits}</p>
-        <dl className="mt-10 grid gap-8 sm:grid-cols-3">
-          {p.figures.map((f) => (<div key={f.l}><dt className="text-3xl font-light text-ink sm:text-4xl">{f.v}</dt><dd className="mt-2 text-sm text-slate-600">{f.l}</dd></div>))}
-        </dl>
+        <p className="mt-8 max-w-4xl text-lg text-slate-700">{p.searchHabits}</p>
+        
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {rot(p.whyLocal, 2).map((w, i) => (<article key={w.title} className={`${["bg-sand", "bg-sage"][i % 2]} rounded-xl p-8`}><h3 className="text-xl font-medium text-ink">{w.title}</h3><p className="mt-3 text-slate-700">{w.text}</p></article>))}
         </div>
