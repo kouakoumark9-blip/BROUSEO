@@ -104,6 +104,72 @@ export const POSTS: Post[] = [
       { h: "Les combiner intelligemment", p: ["Le SEO et la publicité se complètent. Les données de la publicité (requêtes qui convertissent) alimentent le contenu du site, et un site bien référencé réduit la dépendance aux annonces. Je vous aide à répartir l'effort selon votre situation."] },
     ],
   },
+  {
+    slug: "geo-visibilite-reponses-ia",
+    title: "GEO : être cité par ChatGPT, Gemini et Google",
+    desc: "Comment structurer votre site pour que les moteurs et assistants IA citent votre entreprise : réponses courtes, FAQ, données structurées, sources claires.",
+    date: "2026-12-04", read: "6 min",
+    body: [
+      { h: "Ce que change la recherche par IA", p: ["De plus en plus de personnes posent leur question à un assistant ou lisent un résumé généré en haut des résultats. Ces réponses s'appuient sur des pages que les systèmes jugent claires, précises et fiables. Être cité demande donc un travail proche du SEO, avec quelques exigences en plus. Personne ne peut garantir d'être cité : on maximise ses chances."] },
+      { h: "Répondre en une phrase, puis détailler", p: ["Placez en tête de chaque page une réponse courte et factuelle : qui vous êtes, ce que vous faites, où, pour qui, à quel délai. Les blocs « En bref » de ce site suivent ce principe. Détaillez ensuite, avec des titres qui reprennent les vraies questions des clients."] },
+      { h: "Les éléments qui aident", p: ["Quelques pratiques reviennent systématiquement :"], ul: ["Une FAQ avec des questions réelles et des réponses précises, marquée en données structurées FAQPage", "Des données structurées Organization, Service et BreadcrumbList cohérentes avec le contenu visible", "Des coordonnées identiques sur le site, la fiche Google et les annuaires", "Des pages par ville et par service avec du contenu utile, pas un texte copié-collé", "Le fichier robots.txt qui n'interdit pas les robots d'exploration que vous acceptez", "Un fichier llms.txt qui résume le site et ses pages principales"] },
+      { h: "Éviter les promesses invérifiables", p: ["Les systèmes de réponse recoupent les sources. Des chiffres inventés, des témoignages non réels ou des superlatifs sans preuve affaiblissent la confiance. Mieux vaut peu d'affirmations, mais vérifiables."] },
+      { h: "Mesurer", p: ["Surveillez dans Search Console les requêtes en forme de question et notez, une fois par mois, si votre entreprise apparaît dans les résumés pour vos requêtes clés. Les outils de mesure de visibilité IA évoluent vite : privilégiez les constats que vous pouvez reproduire."] },
+    ],
+  },
+  {
+    slug: "premiere-place-garantie-google-arnaque",
+    title: "Première place garantie sur Google : pourquoi s'en méfier",
+    desc: "Aucun prestataire ne peut garantir la première place sur Google. Les signaux d'alerte, les questions à poser et ce qu'un engagement sérieux contient.",
+    date: "2026-12-04", read: "5 min",
+    body: [
+      { h: "Pourquoi cette promesse est fausse", p: ["Google décide seul du classement, en fonction de centaines de signaux et de la concurrence du moment. Aucune agence ni aucun freelance ne contrôle ce classement. Une « première place garantie » est soit un mensonge, soit une garantie sur une requête sans intérêt commercial."] },
+      { h: "Les signaux d'alerte", p: ["Méfiez-vous si le prestataire :"], ul: ["Promet une position précise ou un délai exact", "Refuse de dire quelles actions il va réaliser", "Ne vous donne pas accès à Search Console et aux comptes de votre site", "Achète des liens en masse ou crée des pages en série", "Demande un paiement total à l'avance sans livrable intermédiaire"] },
+      { h: "Les questions à poser", p: ["Demandez quelles requêtes seront ciblées et pourquoi, quelles actions seront réalisées chaque mois, quels indicateurs seront rapportés et comment, et si vous restez propriétaire du site et des comptes. Un prestataire sérieux répond précisément."] },
+      { h: "Ce qu'un engagement sérieux contient", p: ["Il décrit une méthode (audit, plan d'action, mise en œuvre, suivi), des livrables, un calendrier réaliste et des indicateurs. Il précise ce qui n'est pas inclus, par exemple le budget publicitaire. Il ne promet pas de résultat précis."] },
+    ],
+  },
+  {
+    slug: "refonte-site-garder-referencement",
+    title: "Refonte de site : garder son référencement Google",
+    desc: "Refondre un site sans perdre son trafic : inventaire des pages, redirections 301, balises, vitesse mobile et suivi après la mise en ligne.",
+    date: "2026-12-04", read: "6 min",
+    body: [
+      { h: "Le risque d'une refonte mal préparée", p: ["Changer de design ou de plateforme modifie souvent les adresses des pages. Sans précaution, Google ne retrouve plus les anciennes pages et le trafic chute. Une refonte bien préparée conserve, voire améliore, la visibilité."] },
+      { h: "Avant : l'inventaire", p: ["Listez toutes les pages actuelles, celles qui reçoivent des visites et celles qui sont bien placées (Search Console). Gardez leurs titres, leurs contenus utiles et leurs adresses quand c'est possible."] },
+      { h: "Pendant : redirections et structure", p: ["Quand une adresse change, mettez une redirection permanente (301) vers la nouvelle page équivalente. Conservez les titres, descriptions et titres de section pertinents, et vérifiez le plan du site et le fichier robots.txt avant la mise en ligne."] },
+      { h: "Après : surveiller", p: ["Soumettez le nouveau plan du site, contrôlez dans Search Console les erreurs 404 et les pages non indexées, et comparez les clics avant et après sur deux à quatre semaines. Corrigez vite les redirections oubliées."] },
+      { h: "Profiter de la refonte", p: ["C'est le bon moment pour alléger les pages mobiles, créer une page par service et par ville, ajouter une FAQ et installer Google Analytics 4 avec un suivi des appels et des clics WhatsApp."] },
+    ],
+  },
+  {
+    slug: "shopify-ou-prestashop-afrique-de-l-ouest",
+    title: "Shopify ou PrestaShop en Afrique de l'Ouest : que choisir",
+    desc: "Comparer Shopify et PrestaShop pour vendre en Afrique de l'Ouest : coûts, paiement mobile, livraison, maintenance et critères de choix.",
+    date: "2026-12-04", read: "6 min",
+    body: [
+      { h: "Le critère n°1 : le paiement", p: ["Avant de choisir la plateforme, vérifiez comment vos clients paieront : carte, paiement à la livraison, Mobile Money. Les passerelles disponibles varient selon le pays et la plateforme. Sur Shopify, cela passe souvent par des applications ou passerelles tierces ; sur PrestaShop, par des modules. Confirmez la compatibilité avec votre pays avant de vous engager."] },
+      { h: "Coûts : abonnement ou hébergement", p: ["Shopify facture un abonnement mensuel, plus d'éventuelles applications et commissions. PrestaShop est libre, mais demande un hébergement, un nom de domaine, parfois des modules payants et plus de maintenance. Comparez le coût sur 12 à 24 mois, pas seulement au lancement."] },
+      { h: "Facilité de gestion", p: ["Shopify est conçu pour être géré sans développeur, avec sécurité et mises à jour inclus. PrestaShop offre plus de liberté, mais les mises à jour et la sécurité sont à votre charge ou à celle de votre prestataire."] },
+      { h: "Catalogue et besoins spécifiques", ul: ["Peu de produits, lancement rapide : Shopify convient souvent bien", "Catalogue important, déclinaisons, règles de livraison par ville, besoins sur mesure : PrestaShop peut être plus adapté", "Vente en gros et au détail avec tarifs différents : à étudier au cas par cas"], p: ["Aucun choix n'est universel : il dépend de votre catalogue, de votre équipe et de votre budget."] },
+      { h: "Et pour le référencement ?", p: ["Les deux plateformes peuvent être bien référencées si les pages produits et catégories sont soignées, rapides sur mobile et dotées de données structurées. Le résultat dépend surtout du travail éditorial et technique, pas de la plateforme."] },
+    ],
+  },
+  {
+    slug: "google-analytics-4-evenements-pme",
+    title: "Google Analytics 4 : 6 actions à suivre pour une PME",
+    desc: "Les six événements à configurer dans Google Analytics 4 pour une PME : appels, clics WhatsApp, formulaires, panier, achats et itinéraires.",
+    date: "2026-12-04", read: "5 min",
+    body: [
+      { h: "1. Les appels", p: ["Suivez les clics sur le numéro de téléphone du site. C'est souvent la première source de contacts d'un commerce local."] },
+      { h: "2. Les clics WhatsApp", p: ["Configurez un événement sur le bouton WhatsApp, pour savoir combien de contacts le site génère et depuis quelles pages."] },
+      { h: "3. Les formulaires envoyés", p: ["Mesurez les envois du formulaire de contact ou de devis. Distinguez les pages qui produisent des demandes de celles qui n'en produisent pas."] },
+      { h: "4. Les ajouts au panier et débuts de commande", p: ["Pour une boutique, ces deux étapes montrent où les visiteurs abandonnent : produit, panier ou paiement."] },
+      { h: "5. Les achats", p: ["Mesurez les commandes et leur montant. Reliez-les à la source de trafic (recherche, annonces, réseaux) pour savoir ce qui rapporte."] },
+      { h: "6. Les clics d'itinéraire", p: ["Si vous avez un point de vente, suivez les clics vers l'adresse ou la carte. Complétez avec les statistiques de votre fiche Google Business Profile."] },
+      { h: "Respecter le consentement", p: ["La mesure doit suivre le choix du visiteur : un bandeau de consentement déclenche Analytics seulement après acceptation."] },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => POSTS.find((p) => p.slug === slug);

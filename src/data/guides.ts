@@ -51,6 +51,12 @@ export const GUIDES: Record<string, Guide> = {
           "Un site invisible sur mobile ou difficile à utiliser au pouce.",
           "Des coordonnées différentes d'un site, d'une fiche Google ou d'un réseau social à l'autre.",
           "L'achat de liens douteux, qui expose le site à des pénalités." ] },
+      { h: "Être visible aussi dans les réponses des IA (GEO)", p: [
+        "Les assistants et les résumés générés en haut de Google citent des pages claires et fiables. Je structure vos pages avec une réponse courte en tête (bloc « En bref »), une FAQ réelle, des données structurées cohérentes, des coordonnées identiques partout, un fichier robots.txt qui laisse passer les robots utiles et un fichier llms.txt. Personne ne peut garantir d'être cité : on augmente les chances avec un contenu précis et vérifiable."] },
+      { h: "Refonte de site, pages d'atterrissage et pages locales", p: [
+        "Si votre site existe déjà, je fais l'inventaire des pages qui comptent, je prépare les redirections 301 et je conserve ce qui est bien placé avant toute refonte. Pour une offre, une promotion ou une campagne publicitaire, je crée des pages d'atterrissage rapides sur mobile, avec appel et WhatsApp visibles. Pour plusieurs villes, je crée une page utile par ville, jamais un texte copié-collé."] },
+      { h: "Se méfier des promesses de première place", p: [
+        "Aucun prestataire ne contrôle le classement de Google. Une « première place garantie » est un signal d'alerte. Ce que je m'engage à fournir : une méthode, des actions décrites, des livrables, un calendrier réaliste et des indicateurs vérifiables dans votre propre Search Console."] },
       { h: "Suivi, rapports et délais réalistes", p: [
         "Je mets en place Google Search Console et un outil d'analyse d'audience dès le départ. Vous recevez un rapport régulier avec des indicateurs concrets : requêtes sur lesquelles vous apparaissez, clics, pages les plus vues, appels et demandes de devis.",
         "Sur un site neuf ou peu travaillé, les premiers mouvements apparaissent en général au bout de quelques semaines et les résultats se consolident sur plusieurs mois. Les délais varient selon le secteur, la concurrence et l'état de départ. Je vous donne toujours une estimation honnête, jamais une promesse de position."] },

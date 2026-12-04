@@ -31,6 +31,8 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
       { q: "Garantissez-vous la première place ?", a: "Personne ne peut la garantir honnêtement. Je garantis une méthode transparente et un suivi chiffré." },
       { q: "Le SEO est-il adapté à une petite entreprise ?", a: "Oui, le SEO local est souvent le meilleur investissement pour une PME à Abidjan ou en région." },
       { q: "Quel budget prévoir ?", a: "Mes formules démarrent à un tarif mensuel accessible. Demandez un devis adapté à votre secteur." },
+      { q: "Faut-il aussi optimiser pour ChatGPT, Gemini et les résumés IA ?", a: "Oui, c'est le GEO : réponses courtes en tête de page, FAQ, données structurées, coordonnées cohérentes. Cela complète le SEO. Aucun prestataire ne peut garantir d'être cité." },
+      { q: "Que faire si j'ai déjà un site ?", a: "Je commence par l'inventaire de vos pages bien placées, puis j'améliore ou je refonds sans perdre votre référencement, avec des redirections 301 si les adresses changent." },
     ],
   },
   "creation-site-web": {
