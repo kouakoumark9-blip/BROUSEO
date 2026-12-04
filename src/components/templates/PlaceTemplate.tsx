@@ -11,6 +11,7 @@ const FALLBACK = (i: number, inName: string) => [
   `Installation de Google Analytics 4 et Tag Manager ${inName} : suivi des appels, clics WhatsApp, demandes et ventes.`,
 ][i - 6] ?? "";
 import { Icon } from "@/components/ui/Icon";
+import { ServiceCard } from "@/components/ui/ServiceCard";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
@@ -88,15 +89,9 @@ export function PlaceTemplate({ p }: { p: Place }) {
           <h2 className="max-w-3xl text-3xl font-normal leading-tight text-ink sm:text-5xl">Mes {SERVICES.length} services {p.inName}</h2>
           <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
         </div>
-        <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
-            <li key={s.slug} className="flex gap-4">
-              <Icon name="arrow" className="mt-1 w-5 h-5 shrink-0 text-slate-400" />
-              <div>
-                <h3 className="text-xl font-medium text-ink"><Link href={(LOCAL_SERVICE_SLUGS as readonly string[]).includes(s.slug) ? `/${s.slug}/${p.slug}` : `/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
-                <p className="mt-2 text-slate-600">{p.services[i] ?? FALLBACK(i, p.inName)}</p>
-              </div>
-            </li>
+            <ServiceCard key={s.slug} slug={s.slug} title={s.title.replace(/ \(.*\)/, "")} text={p.services[i] ?? FALLBACK(i, p.inName)} href={(LOCAL_SERVICE_SLUGS as readonly string[]).includes(s.slug) ? `/${s.slug}/${p.slug}` : `/${s.slug}`} />
           ))}
         </ul>
       </section>

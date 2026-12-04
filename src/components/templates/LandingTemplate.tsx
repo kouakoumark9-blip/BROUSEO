@@ -4,6 +4,7 @@ import { EnBref } from "@/components/seo/EnBref";
 import type { ServicePage } from "@/data/services";
 import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { Icon } from "@/components/ui/Icon";
+import { ServiceCard, ServiceMark } from "@/components/ui/ServiceCard";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "@/components/home/ContactForm";
 import { SERVICES, SITE, LOCAL_SERVICE_SLUGS, whatsappLink } from "@/lib/site";
@@ -38,6 +39,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
                 <Link href="/" className="hover:underline">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
               </nav>
             )}
+            {!isHome && <div className="mb-5"><ServiceMark slug={p.slug} size={64} /></div>}
             <h1 className="text-4xl font-normal leading-[1.08] text-ink sm:text-6xl">{p.h1}</h1>
             <p className="mt-6 max-w-xl text-lg text-slate-700">{p.intro}</p>
             <div className="mt-9 flex flex-wrap gap-3">
@@ -146,15 +148,9 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
             <Link href="/contact" className={PILL_LINE}>Prendre rendez-vous</Link>
           </div>
           <p className="mt-5 max-w-2xl text-slate-600">Des leviers pour attirer des clients depuis Google et transformer vos visites en commandes.</p>
-          <ul className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((s) => (
-              <li key={s.slug} className="flex gap-4">
-                <Icon name="arrow" className="mt-1 w-5 h-5 shrink-0 text-slate-400" />
-                <div>
-                  <h3 className="text-xl font-medium text-ink"><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></h3>
-                  <p className="mt-2 text-slate-600">{s.short}</p>
-                </div>
-              </li>
+              <ServiceCard key={s.slug} slug={s.slug} title={s.title.replace(/ \(.*\)/, "")} text={s.short} href={`/${s.slug}`} />
             ))}
           </ul>
         </section>
