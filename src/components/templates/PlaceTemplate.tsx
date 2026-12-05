@@ -1,3 +1,4 @@
+import { FREELANCE } from "@/data/freelance";
 import Link from "next/link";
 import { EnBref } from "@/components/seo/EnBref";
 import type { Place } from "@/data/places/types";
@@ -215,12 +216,13 @@ export function PlaceTemplate({ p }: { p: Place }) {
 
       {/* Maillage interne */}
       <section className="mx-auto max-w-7xl px-4 py-16">
-        <div className="grid gap-10 md:grid-cols-3">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {nearby.length > 0 && (
             <div><h2 className="text-lg font-medium text-ink">Autres zones proches</h2><ul className="mt-4 space-y-2 text-sm">{nearby.map((n) => (<li key={n.slug}><Link href={placeUrl(n)} className="hover:underline">SEO {n.inName}</Link></li>))}</ul></div>
           )}
           <div><h2 className="text-lg font-medium text-ink">Mes services</h2><ul className="mt-4 space-y-2 text-sm">{SERVICES.map((s) => (<li key={s.slug}><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></li>))}</ul></div>
-          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href="/blog" className="hover:underline">Le blog SEO</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs</Link></li><li><Link href="/realisations" className="hover:underline">Réalisations</Link></li></ul></div>
+          <div><h2 className="text-lg font-medium text-ink">Freelance {p.inName}</h2><ul className="mt-4 space-y-2 text-sm">{SERVICES.map((s) => (<li key={s.slug}><Link href={`/freelance/${s.slug}/${p.slug}`} className="hover:underline">{FREELANCE[s.slug].short} {p.inName}</Link></li>))}</ul></div>
+          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href="/pays" className="hover:underline">Tous les pays</Link></li><li><Link href="/freelance" className="hover:underline">Freelance par service</Link></li><li><Link href="/blog" className="hover:underline">Le blog SEO</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs</Link></li><li><Link href="/realisations" className="hover:underline">Réalisations</Link></li></ul></div>
         </div>
       </section>
     </>

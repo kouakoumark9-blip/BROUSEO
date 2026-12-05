@@ -164,7 +164,7 @@ export function ServiceCityTemplate({ cfg, p }: { cfg: LocalCfg; p: Place }) {
             {others.map((s) => <li key={s}><Link href={`/${s}/${p.slug}`} className="hover:underline">{LOCAL[s].label} {p.inName}</Link></li>)}
           </ul></div>
           {nearby.length > 0 && <div><h2 className="text-lg font-medium text-ink">{cfg.label} dans d'autres zones</h2><ul className="mt-4 space-y-2 text-sm">{nearby.map((n) => <li key={n.slug}><Link href={`/${cfg.slug}/${n.slug}`} className="hover:underline">{cfg.label} {n.inName}</Link></li>)}</ul></div>}
-          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href={`/${cfg.slug}`} className="hover:underline">{sp.tag}</Link></li><li><Link href="/blog" className="hover:underline">Le blog SEO</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs</Link></li></ul></div>
+          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href={`/${cfg.slug}`} className="hover:underline">{sp.tag}</Link></li><li><Link href={`/freelance/${cfg.slug}/${p.slug}`} className="hover:underline">Freelance {cfg.label} {p.inName}</Link></li><li><Link href={placeUrl(p)} className="hover:underline">Consultant SEO {p.inName}</Link></li><li><Link href="/blog" className="hover:underline">Le blog SEO</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs</Link></li></ul></div>
         </div>
         <p className="sr-only">{whereOf(p)}</p>
       </section>

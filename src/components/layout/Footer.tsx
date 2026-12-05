@@ -5,7 +5,7 @@ import { PILL_LIGHT, PILL_LINE } from "../ui/pills";
 
 const VILLES = [["abidjan","Abidjan"],["yamoussoukro","Yamoussoukro"],["bouake","Bouaké"],["san-pedro","San-Pédro"],["korhogo","Korhogo"],["daloa","Daloa"]];
 const PAYS = [["senegal","Sénégal"],["mali","Mali"],["burkina-faso","Burkina Faso"],["togo","Togo"],["benin","Bénin"],["cameroun","Cameroun"],["rdc","RDC"]];
-const RESSOURCES = [["/realisations","Réalisations"],["/freelance","Freelance"],["/contact","Contact"]];
+const RESSOURCES = [["/realisations","Réalisations"],["/a-propos","À propos"],["/freelance","Freelance"],["/pays","Pays couverts"],["/blog","Blog SEO"],["/tarifs","Tarifs"],["/contact","Contact"]];
 
 export function Footer() {
   return (

@@ -8,9 +8,9 @@ import { PILL_DARK, PILL_LINE } from "@/components/ui/pills";
 import { SERVICE_PAGES } from "@/data/services";
 import { SERVICE_INFO } from "@/data/service-info";
 import { FREELANCE, FREELANCE_SLUGS, type FreelanceCfg } from "@/data/freelance";
-import { getPlace, PLACES } from "@/data/places";
+import { getPlace, PLACES, placeUrl } from "@/data/places";
 import type { Place } from "@/data/places/types";
-import { SITE, whatsappLink } from "@/lib/site";
+import { SITE, LOCAL_SERVICE_SLUGS, whatsappLink } from "@/lib/site";
 
 export function FreelanceTemplate({ cfg, p }: { cfg: FreelanceCfg; p: Place }) {
   const sp = SERVICE_PAGES[cfg.slug];
@@ -159,7 +159,7 @@ export function FreelanceTemplate({ cfg, p }: { cfg: FreelanceCfg; p: Place }) {
             {nearby.map((n) => <li key={n.slug}><Link href={`/freelance/${cfg.slug}/${n.slug}`} className="hover:underline">{cfg.short} {n.inName}</Link></li>)}
             <li><Link href={`/freelance/${cfg.slug}`} className="hover:underline">Toutes les villes</Link></li>
           </ul></div>
-          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href={`/${cfg.slug}`} className="hover:underline">{sp.tag}</Link></li><li><Link href="/freelance" className="hover:underline">Tous les services freelance</Link></li><li><Link href="/contact" className="hover:underline">Contact</Link></li></ul></div>
+          <div><h2 className="text-lg font-medium text-ink">Ressources</h2><ul className="mt-4 space-y-2 text-sm"><li><Link href={`/${cfg.slug}`} className="hover:underline">{sp.tag}</Link></li>{(LOCAL_SERVICE_SLUGS as readonly string[]).includes(cfg.slug) && <li><Link href={`/${cfg.slug}/${p.slug}`} className="hover:underline">{sp.tag} {p.inName}</Link></li>}<li><Link href={placeUrl(p)} className="hover:underline">Consultant SEO {p.inName}</Link></li><li><Link href="/blog" className="hover:underline">Le blog</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs</Link></li><li><Link href="/freelance" className="hover:underline">Tous les services freelance</Link></li><li><Link href="/contact" className="hover:underline">Contact</Link></li></ul></div>
         </div>
       </section>
     </>

@@ -10,6 +10,8 @@ import { ContactForm } from "@/components/home/ContactForm";
 import { SERVICES, SITE, LOCAL_SERVICE_SLUGS, whatsappLink } from "@/lib/site";
 import { PLACES } from "@/data/places";
 import { SERVICE_INFO } from "@/data/service-info";
+import { RELATED_SERVICES, postsForService } from "@/data/links";
+import { POSTS } from "@/data/blog";
 
 
 export function LandingTemplate({ p }: { p: ServicePage }) {
@@ -212,7 +214,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
         <section className="bg-white px-4 py-20" aria-labelledby="villes">
           <div className="mx-auto max-w-7xl">
             <h2 id="villes" className="text-3xl font-normal text-ink sm:text-4xl">{p.tag} : disponible dans toutes ces villes</h2>
-            <p className="mt-4 max-w-3xl text-slate-700">Je travaille dans tous les pays d'Afrique de l'Ouest, à distance ou sur place. Choisissez votre pays ou votre ville.</p>
+            <p className="mt-4 max-w-3xl text-slate-700">Je travaille dans les pays francophones d'Afrique, à distance ou sur place. Choisissez votre pays ou votre ville, ou consultez la version <Link href={`/freelance/${p.slug}`} className="underline">freelance</Link>.</p>
             <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {PLACES.filter((x) => x.kind === "pays").map((c) => (
                 <div key={c.slug}>
@@ -226,6 +228,21 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
           </div>
         </section>
       )}
+
+      {!isHome && (() => {
+        const rel = (RELATED_SERVICES[p.slug] ?? []).map((s) => SERVICES.find((x) => x.slug === s)).filter((x): x is (typeof SERVICES)[number] => !!x);
+        const posts = postsForService(p.slug).map((s) => POSTS.find((x) => x.slug === s)).filter((x): x is (typeof POSTS)[number] => !!x).slice(0, 3);
+        return (
+          <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="complements">
+            <h2 id="complements" className="text-2xl font-medium text-ink sm:text-3xl">À associer avec ce service</h2>
+            <div className="mt-8 grid gap-10 md:grid-cols-3">
+              <div><h3 className="font-medium text-ink">Services complémentaires</h3><ul className="mt-3 space-y-2 text-sm">{rel.map((s) => <li key={s.slug}><Link href={`/${s.slug}`} className="hover:underline">{s.title.replace(/ \(.*\)/, "")}</Link></li>)}</ul></div>
+              {posts.length > 0 && <div><h3 className="font-medium text-ink">À lire</h3><ul className="mt-3 space-y-2 text-sm">{posts.map((a) => <li key={a.slug}><Link href={`/blog/${a.slug}`} className="hover:underline">{a.title}</Link></li>)}</ul></div>}
+              <div><h3 className="font-medium text-ink">Pour aller plus loin</h3><ul className="mt-3 space-y-2 text-sm"><li><Link href={`/freelance/${p.slug}`} className="hover:underline">{p.tag} : freelance par pays et ville</Link></li><li><Link href="/tarifs" className="hover:underline">Tarifs et formules</Link></li><li><Link href="/realisations" className="hover:underline">Réalisations</Link></li><li><Link href="/pays" className="hover:underline">Pays et villes couverts</Link></li></ul></div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* FAQ */}
       <section className="px-4 py-20">
