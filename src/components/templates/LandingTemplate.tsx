@@ -39,7 +39,7 @@ export function LandingTemplate({ p }: { p: ServicePage }) {
                 <Link href="/" className="hover:underline">Accueil</Link> <span aria-hidden>›</span> <span>{p.tag}</span>
               </nav>
             )}
-            {!isHome && <div className="mb-5"><ServiceMark slug={p.slug} size={64} /></div>}
+            {!isHome && <div className="mb-5 flex justify-center"><ServiceMark slug={p.slug} size={96} /></div>}
             <h1 className="text-4xl font-normal leading-[1.08] text-ink sm:text-6xl">{p.h1}</h1>
             <p className="mt-6 max-w-xl text-lg text-slate-700">{p.intro}</p>
             <div className="mt-9 flex flex-wrap gap-3">

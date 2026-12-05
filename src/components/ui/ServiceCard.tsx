@@ -14,14 +14,14 @@ const LOGO: Record<string, [string, string, number, number]> = {
   "google-analytics": ["analytics", "Google Analytics", 360, 124],
 };
 
-export function ServiceMark({ slug, size = 56 }: { slug: string; size?: number }) {
+export function ServiceMark({ slug, size = 84 }: { slug: string; size?: number }) {
   const l = LOGO[slug];
   const icon = SERVICES.find((s) => s.slug === slug)?.icon ?? "check";
   return (
-    <span className="flex shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-2" style={{ width: size, height: size }}>
+    <span className="flex shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-3" style={{ width: size, height: size }}>
       {l
         ? <Image src={`/logos/${l[0]}.webp`} alt="" aria-hidden width={l[2]} height={l[3]} className="max-h-full w-auto max-w-full object-contain" />
-        : <Icon name={icon} className="h-7 w-7 text-ink" />}
+        : <Icon name={icon} className="h-10 w-10 text-ink" />}
     </span>
   );
 }
@@ -31,9 +31,9 @@ export function ServiceCard({ slug, title, text, href }: { slug: string; title: 
   const info = SERVICE_INFO[slug];
   return (
     <li>
-      <Link href={href} className="group flex h-full gap-4 rounded-xl border border-slate-200 bg-white p-5 transition hover:border-ink hover:shadow-lg">
-        <ServiceMark slug={slug} />
-        <span className="block min-w-0">
+      <Link href={href} className="group flex h-full flex-col items-center gap-4 rounded-xl border border-slate-200 bg-white p-5 transition hover:border-ink hover:shadow-lg">
+        <ServiceMark slug={slug} size={84} />
+        <span className="block w-full min-w-0">
           <span className="block text-xl font-medium text-ink group-hover:underline">{title}</span>
           <span className="mt-2 block text-slate-600">{text}</span>
           {info && (
