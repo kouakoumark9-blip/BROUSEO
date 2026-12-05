@@ -57,7 +57,7 @@ export function FreelanceTemplate({ cfg, p }: { cfg: FreelanceCfg; p: Place }) {
                 ))}
               </ol>
             </nav>
-            <div className="mb-5 flex justify-center"><ServiceMark slug={cfg.slug} size={96} /></div>
+            <div className="mb-5 flex justify-center"><ServiceMark slug={cfg.slug} size={144} /></div>
             <h1 className="text-4xl font-normal leading-[1.08] text-ink sm:text-5xl">{cfg.short} {p.inName} : {cfg.tail}</h1>
             <div className="mt-6 max-w-xl space-y-4 text-lg text-slate-700">{cfg.intro(p).map((t) => <p key={t.slice(0, 30)}>{t}</p>)}</div>
             <div className="mt-9 flex flex-wrap gap-3">
